@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindtific - Manifesto</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        black: '#000000',
+                        charcoal: '#121212',
+                        borderGray: '#333333',
+                        textGray: '#B3B3B3',
+                        cyan: '#00D1FF',
+                        orange: '#FF4D00',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    letterSpacing: {
+                        tightest: '-0.02em',
+                        widest: '0.1em',
+                        open: '0.01em',
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .glass-card {
+                @apply bg-charcoal border border-borderGray backdrop-blur-sm;
+            }
+        }
+        body {
+            @apply bg-black text-white font-sans antialiased tracking-open;
+        }
+    </style>
+</head>
+
+<body class="bg-black text-white">
+
+    <!-- NAVBAR_START -->
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-borderGray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="index.html"
+                        class="text-white font-bold text-xl tracking-widest hover:text-cyan transition-colors duration-300">MINDTIFIC</a>
+                </div>
+
+                <!-- Desktop Links -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="science.html"
+                            class="text-textGray hover:text-white transition-colors duration-300 text-sm font-medium">Methodology</a>
+                        <a href="tech.html"
+                            class="text-textGray hover:text-white transition-colors duration-300 text-sm font-medium">The
+                            Tech</a>
+                        <a href="about.html"
+                            class="text-textGray hover:text-white transition-colors duration-300 text-sm font-medium">Manifesto</a>
+                    </div>
+                </div>
+
+                <!-- Launch Button -->
+                <div class="hidden md:block">
+                    <a href="https://app.mindtific.com"
+                        class="border border-white text-white px-6 py-2 rounded-full text-sm font-medium hover:bg-white hover:text-black transition-all duration-300">
+                        Launch Parent App
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button"
+                        class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none"
+                        aria-controls="mobile-menu" aria-expanded="false"
+                        onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-charcoal border-b border-borderGray" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="science.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-textGray hover:text-white hover:bg-white/5">Methodology</a>
+                <a href="tech.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-textGray hover:text-white hover:bg-white/5">The
+                    Tech</a>
+                <a href="about.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-textGray hover:text-white hover:bg-white/5">Manifesto</a>
+                <a href="https://app.mindtific.com"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-cyan hover:text-cyan/80">Launch Parent
+                    App</a>
+            </div>
+        </div>
+    </nav>
+    <!-- NAVBAR_END -->
+
+    <!-- HEADER -->
+    <section class="min-h-screen flex items-center justify-center px-4 -mt-20">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-bold tracking-tightest mb-6 leading-tight">THE LAST DEFENSE</h1>
+            <h2 class="text-xl md:text-2xl text-textGray mb-12">Protecting the human spark.</h2>
+
+            <div class="bg-charcoal border border-borderGray p-8 md:p-12 rounded-2xl max-w-3xl mx-auto text-left">
+                <h3 class="text-2xl font-bold mb-6 text-white uppercase tracking-widest">The Screen-Free Revolution</h3>
+                <p class="text-lg text-textGray leading-relaxed mb-8">
+                    We believe the most "high-tech" education for the next generation is surprisingly low-tech:
+                    Conversation. Eye contact. Physical creation.
+                </p>
+                <div class="h-px bg-borderGray w-full mb-8"></div>
+                <blockquote class="text-xl md:text-2xl font-medium text-white text-center italic">
+                    "We use AI to facilitate human connection, not replace it."
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER_START -->
+    <footer class="bg-black border-t border-borderGray pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                <a href="index.html" class="text-white font-bold text-xl tracking-widest mb-4 md:mb-0">MINDTIFIC</a>
+                <div class="flex space-x-6">
+                    <a href="science.html"
+                        class="text-textGray hover:text-white text-sm transition-colors">Methodology</a>
+                    <a href="tech.html" class="text-textGray hover:text-white text-sm transition-colors">The Tech</a>
+                    <a href="https://app.mindtific.com"
+                        class="text-textGray hover:text-white text-sm transition-colors">Login</a>
+                </div>
+            </div>
+            <div class="border-t border-borderGray pt-8 text-center">
+                <p class="text-textGray text-sm">© 2026 Mindtific. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- FOOTER_END -->
+
+</body>
+
+</html>
