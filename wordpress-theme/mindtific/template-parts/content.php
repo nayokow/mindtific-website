@@ -45,12 +45,8 @@
             <?php echo esc_html( get_the_excerpt() ); ?>
         </p>
 
-        <!-- Author & Date -->
+        <!-- Date -->
         <div class="post-card-footer">
-            <div class="post-card-author">
-                <?php echo get_avatar( get_the_author_meta( 'ID' ), 32, '', '', array( 'class' => 'post-card-avatar' ) ); ?>
-                <span class="post-card-author-name"><?php the_author(); ?></span>
-            </div>
             <time class="post-card-date" datetime="<?php echo esc_attr( get_the_date( 'c' ) ); ?>">
                 <?php echo esc_html( get_the_date( 'M j, Y' ) ); ?>
             </time>

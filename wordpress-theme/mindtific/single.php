@@ -43,13 +43,6 @@ get_header();
 
                 <!-- Meta Row -->
                 <div class="article-meta">
-                    <div class="article-author">
-                        <?php echo get_avatar( get_the_author_meta( 'ID' ), 40, '', '', array( 'class' => 'article-author-avatar' ) ); ?>
-                        <div class="article-author-info">
-                            <span class="article-author-name"><?php the_author(); ?></span>
-                            <span class="article-author-role"><?php echo esc_html( get_the_author_meta( 'description' ) ? get_the_author_meta( 'description' ) : __( 'Author', 'mindtific' ) ); ?></span>
-                        </div>
-                    </div>
                     <div class="article-meta-details">
                         <span class="article-date">
                             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
@@ -98,20 +91,8 @@ get_header();
                     </div>
                 <?php endif; ?>
 
-                <!-- Share / Divider -->
+                <!-- Divider -->
                 <div class="article-divider"></div>
-
-                <!-- Author Bio -->
-                <div class="author-bio-card">
-                    <?php echo get_avatar( get_the_author_meta( 'ID' ), 64, '', '', array( 'class' => 'author-bio-avatar' ) ); ?>
-                    <div class="author-bio-content">
-                        <p class="author-bio-label"><?php esc_html_e( 'Written by', 'mindtific' ); ?></p>
-                        <h3 class="author-bio-name"><?php the_author(); ?></h3>
-                        <?php if ( get_the_author_meta( 'description' ) ) : ?>
-                            <p class="author-bio-description"><?php echo esc_html( get_the_author_meta( 'description' ) ); ?></p>
-                        <?php endif; ?>
-                    </div>
-                </div>
 
                 <!-- Comments -->
                 <?php
