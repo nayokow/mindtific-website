@@ -74,12 +74,12 @@ export function MethodologyPage() {
     },
   ];
 
-  // Activity snapshot data
+  // Skill growth data
   const activityData = [
-    { name: "Story Time", value: 85, color: "#E8846B" },
-    { name: "Motor Skills", value: 65, color: "#7CB98B" },
-    { name: "Sound Play", value: 75, color: "#9B86F5" },
-    { name: "Creative Art", value: 90, color: "#F5A623" },
+    { name: "Creativity", value: 85, color: "#E8846B" },
+    { name: "Adaptability", value: 65, color: "#7CB98B" },
+    { name: "Critical Thinking", value: 75, color: "#152A6E" },
+    { name: "EQ", value: 80, color: "#9B86F5" },
   ];
 
   return (
@@ -327,9 +327,9 @@ export function MethodologyPage() {
                 style={{ boxShadow: '0 4px 24px rgba(21, 42, 110, 0.08)' }}
               >
                 <div className="flex items-center justify-between mb-6">
-                  <h4 className="text-lg font-bold text-[#2D3436]">Weekly Activity Snapshot</h4>
+                  <h4 className="text-lg font-bold text-[#2D3436]">Skill Growth</h4>
                   <span className="text-xs font-semibold text-[#7CB98B] bg-[#E8F5E9] px-3 py-1 rounded-full">
-                    ACTIVE
+                    TRACKING
                   </span>
                 </div>
 
@@ -359,7 +359,7 @@ export function MethodologyPage() {
                 </div>
 
                 <p className="text-xs text-[#6B7280] text-center mt-4 italic">
-                  Data adapts to your child's unique interests and pace
+                  Track your child's growth across the skills that matter most
                 </p>
               </motion.div>
             </div>
