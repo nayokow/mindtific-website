@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { BookOpen, Smartphone, TrendingUp, ArrowRight } from "lucide-react";
+import { BookOpen, AlertCircle, MessageCircle, ArrowRight } from "lucide-react";
 import { Link } from "react-router";
 
 export function MethodologySection() {
@@ -7,22 +7,22 @@ export function MethodologySection() {
     {
       icon: BookOpen,
       number: "01",
-      title: "Physical First",
-      description: "Start with hands-on activities and physical books that build real-world understanding and strengthen parent-child bonds.",
+      title: "Kid works through the workbook",
+      description: "Your child works through physical activity booklets designed to build critical thinking — no screens involved.",
       gradient: "from-[#152A6E] to-[#5B7BC4]",
     },
     {
-      icon: Smartphone,
+      icon: AlertCircle,
       number: "02",
-      title: "Digital Support",
-      description: "Extend learning with carefully designed digital activities that reinforce concepts through interactive play.",
+      title: "You get an alert when they're stuck",
+      description: "The workbook detects struggle points and sends you a real-time notification: \"Emma is stuck on problem 3.\"",
       gradient: "from-[#E8846B] to-[#F5A623]",
     },
     {
-      icon: TrendingUp,
+      icon: MessageCircle,
       number: "03",
-      title: "Track Growth",
-      description: "Monitor progress with thoughtful insights that help you understand and support your child's unique journey.",
+      title: "The app tells you what to say",
+      description: "You get a short coaching script — exactly what to ask so your child thinks through it themselves, without you giving the answer.",
       gradient: "from-[#7CB98B] to-[#5A9E6F]",
     },
   ];
@@ -43,12 +43,12 @@ export function MethodologySection() {
           </div>
 
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D3436] mb-6">
-            A Proven Approach to<br />
-            <span className="text-[#E8846B]">Meaningful Learning</span>
+            Here's How<br />
+            <span className="text-[#E8846B]">It Works</span>
           </h2>
-          
+
           <p className="text-lg md:text-xl text-[#6B7280] max-w-3xl mx-auto">
-            Our methodology seamlessly blends physical activities with digital learning, putting parents at the center of their child's educational journey.
+            The workbook detects when kids are struggling. The app tells parents exactly what to say. You coach your child through it in 5 seconds.
           </p>
         </motion.div>
 

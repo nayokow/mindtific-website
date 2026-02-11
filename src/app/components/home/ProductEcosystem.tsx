@@ -1,26 +1,26 @@
 import { motion } from "motion/react";
 import { useRef } from "react";
-import { Book, Smartphone, Users, ArrowRight, BookOpen, Calendar, Heart, Star, Play, CheckCircle } from "lucide-react";
+import { Book, Smartphone, Users, ArrowRight, BookOpen, Heart, Star, Play, CheckCircle } from "lucide-react";
 
 const products = [
   {
     id: 1,
-    title: "The Analog Books",
-    description: "Tactile, physical curriculum designed for deep focus and hands-on learning. Beautiful activities that build real connections.",
+    title: "The Workbooks",
+    description: "Physical activity booklets that build critical thinking and problem-solving. Designed to detect when your child is struggling so you can step in at the right moment.",
     icon: Book,
     gradient: "from-[#152A6E] to-[#7CB98B]",
   },
   {
     id: 2,
-    title: "The Parent App",
-    description: "Gentle guidance and warm insights into your child's growth journey. Track wonderful moments and receive supportive nudges.",
+    title: "The Parent Coaching App",
+    description: "Get real-time alerts when your child is stuck, with a short script telling you exactly what to ask. No guesswork — just the right question at the right time.",
     icon: Smartphone,
     gradient: "from-[#E8846B] to-[#F5A623]",
   },
   {
     id: 3,
-    title: "The Learning Companion",
-    description: "A thoughtfully designed companion that grows with your family. Warm technology that supports, never replaces, human connection.",
+    title: "AI Home Device (Coming Soon)",
+    description: "A privacy-focused device that runs entirely in your home — no data sent to the cloud. More sophisticated coaching guidance while keeping your family's information private.",
     icon: Users,
     gradient: "from-[#7CB98B] to-[#152A6E]",
   },
@@ -122,62 +122,62 @@ function ParentAppVisual() {
             
             {/* Header */}
             <div className="px-6 py-4 bg-gradient-to-br from-[#152A6E] to-[#2E4A8E]">
-              <div className="text-white/70 text-xs mb-1">Today's Journey</div>
-              <div className="text-white font-bold text-lg">Welcome Back! 👋</div>
+              <div className="text-white/70 text-xs mb-1">Coaching Alert</div>
+              <div className="text-white font-bold text-lg">Emma needs you</div>
             </div>
-            
+
             {/* Content */}
             <div className="p-4 space-y-3">
-              {/* Activity card */}
+              {/* Alert card */}
               <motion.div
                 initial={{ x: -20, opacity: 0 }}
                 whileInView={{ x: 0, opacity: 1 }}
                 transition={{ delay: 0.2, duration: 0.5 }}
-                className="bg-white rounded-[16px] p-4 shadow-sm"
+                className="bg-gradient-to-br from-[#FEF3E2] to-[#F5D4CB] rounded-[16px] p-4"
               >
                 <div className="flex items-start gap-3">
                   <div className="w-10 h-10 rounded-[12px] bg-gradient-to-br from-[#E8846B] to-[#D67358] flex items-center justify-center flex-shrink-0">
-                    <Play className="w-5 h-5 text-white" />
+                    <span className="text-white text-sm font-bold">!</span>
                   </div>
                   <div className="flex-1">
-                    <div className="font-semibold text-[#2D3436] text-sm mb-1">Story Time</div>
-                    <div className="text-xs text-[#6B7280]">15 minutes together</div>
-                  </div>
-                  <div className="w-6 h-6 rounded-full bg-[#7CB98B] flex items-center justify-center">
-                    <CheckCircle className="w-4 h-4 text-white" />
+                    <div className="font-semibold text-[#2D3436] text-sm mb-1">Stuck on Problem 3</div>
+                    <div className="text-xs text-[#6B7280]">Pattern recognition activity</div>
                   </div>
                 </div>
               </motion.div>
-              
-              {/* Progress card */}
+
+              {/* Script card */}
               <motion.div
                 initial={{ x: -20, opacity: 0 }}
                 whileInView={{ x: 0, opacity: 1 }}
                 transition={{ delay: 0.3, duration: 0.5 }}
-                className="bg-gradient-to-br from-[#E8F5E9] to-[#E8ECF4] rounded-[16px] p-4"
+                className="bg-white rounded-[16px] p-4 shadow-sm"
               >
-                <div className="flex items-center justify-between mb-2">
-                  <div className="text-xs font-semibold text-[#2D3436]">This Week</div>
-                  <Calendar className="w-4 h-4 text-[#7CB98B]" />
-                </div>
-                <div className="flex gap-1 mb-2">
-                  {[1, 1, 1, 1, 0.6, 0.3, 0.3].map((opacity, i) => (
-                    <div key={i} className="flex-1 h-8 bg-[#7CB98B] rounded-sm" style={{ opacity }} />
-                  ))}
-                </div>
-                <div className="text-xs text-[#6B7280]">4 activities completed</div>
+                <div className="text-xs font-semibold text-[#7CB98B] mb-2">Try saying:</div>
+                <div className="text-sm text-[#2D3436] italic">"Can you show me what you tried first?"</div>
               </motion.div>
-              
-              {/* Quick action */}
+
+              {/* Second script */}
               <motion.div
                 initial={{ x: -20, opacity: 0 }}
                 whileInView={{ x: 0, opacity: 1 }}
                 transition={{ delay: 0.4, duration: 0.5 }}
                 className="bg-white rounded-[16px] p-4 shadow-sm"
               >
+                <div className="text-xs font-semibold text-[#7CB98B] mb-2">Then ask:</div>
+                <div className="text-sm text-[#2D3436] italic">"What do you notice about these two shapes?"</div>
+              </motion.div>
+
+              {/* Success indicator */}
+              <motion.div
+                initial={{ x: -20, opacity: 0 }}
+                whileInView={{ x: 0, opacity: 1 }}
+                transition={{ delay: 0.5, duration: 0.5 }}
+                className="bg-gradient-to-br from-[#E8F5E9] to-[#E8ECF4] rounded-[16px] p-4"
+              >
                 <div className="flex items-center gap-3">
-                  <Heart className="w-5 h-5 text-[#E8846B]" />
-                  <div className="flex-1 text-sm text-[#2D3436]">Log a special moment</div>
+                  <CheckCircle className="w-5 h-5 text-[#7CB98B]" />
+                  <div className="flex-1 text-sm text-[#2D3436] font-medium">Emma solved it herself</div>
                 </div>
               </motion.div>
             </div>
@@ -311,10 +311,10 @@ export function ProductEcosystem() {
           className="text-center mb-12 md:mb-16"
         >
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D3436] mb-4">
-            A Complete Learning Ecosystem
+            What You Get
           </h2>
           <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
-            Everything you need to build quality moments together
+            Workbooks for your child, coaching for you — so every struggle becomes a learning moment instead of a frustration
           </p>
         </motion.div>
 
@@ -411,10 +411,10 @@ export function ProductEcosystem() {
         >
           <div className="bg-gradient-to-br from-[#E8ECF4] to-[#E8F5E9] rounded-[24px] p-8 md:p-12 max-w-3xl mx-auto">
             <h3 className="text-2xl md:text-3xl font-semibold text-[#2D3436] mb-3">
-              Ready to start your journey?
+              Stop guessing. Start coaching.
             </h3>
             <p className="text-lg text-[#6B7280] mb-6">
-              Join thousands of families building deeper connections
+              Give your child the skills AI can't replace — with the guidance you need to help them get there
             </p>
             <motion.button
               whileHover={{ scale: 1.02, y: -2 }}

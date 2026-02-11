@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { Heart, BookOpen, Users, ArrowRight } from "lucide-react";
+import { Heart, BookOpen, Smartphone, ArrowRight } from "lucide-react";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 
 export function HeroSection() {
@@ -21,16 +21,16 @@ export function HeroSection() {
               className="inline-flex items-center gap-2 bg-[#E8F5E9] px-4 py-2 rounded-full"
             >
               <span className="w-2 h-2 bg-[#7CB98B] rounded-full animate-pulse" />
-              <span className="text-sm font-semibold text-[#2D3436]">Research-Backed Learning</span>
+              <span className="text-sm font-semibold text-[#2D3436]">Workbooks + Parent Coaching App</span>
             </motion.div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#2D3436] leading-tight">
-              Where Learning Meets<br />
-              <span className="text-[#E8846B]">Quality Time</span>
+              Smart Workbooks That<br />
+              <span className="text-[#E8846B]">Help Parents Help Their Kids</span>
             </h1>
-            
+
             <p className="text-lg md:text-xl text-[#6B7280] leading-relaxed max-w-xl">
-              Transform screen time into meaningful moments. Our comprehensive platform combines physical activities, digital learning, and parental guidance to nurture well-rounded development.
+              Physical workbooks for kids, paired with an AI app for parents. When your child gets stuck, the app tells you exactly what to say to guide them through it — no expertise required.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
@@ -54,35 +54,35 @@ export function HeroSection() {
               </motion.button>
             </div>
 
-            {/* Trust Indicators */}
-            <div className="flex items-center gap-8 pt-6 flex-wrap">
+            {/* Key differentiators */}
+            <div className="flex items-center gap-6 pt-6 flex-wrap">
               <div className="flex items-center gap-3">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#E8846B] to-[#F5A623] flex items-center justify-center">
-                  <Heart className="w-6 h-6 text-white" fill="white" />
-                </div>
-                <div>
-                  <div className="text-lg font-bold text-[#2D3436]">10,000+</div>
-                  <div className="text-sm text-[#6B7280]">Happy Families</div>
-                </div>
-              </div>
-              
-              <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#152A6E] to-[#7CB98B] flex items-center justify-center">
                   <BookOpen className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <div className="text-lg font-bold text-[#2D3436]">500+</div>
-                  <div className="text-sm text-[#6B7280]">Activities</div>
+                  <div className="text-sm font-bold text-[#2D3436]">Physical Workbooks</div>
+                  <div className="text-sm text-[#6B7280]">Not another screen</div>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-3">
+                <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#152A6E] to-[#7CB98B] flex items-center justify-center">
+                  <Smartphone className="w-6 h-6 text-white" />
+                </div>
+                <div>
+                  <div className="text-sm font-bold text-[#2D3436]">AI Coaching for Parents</div>
+                  <div className="text-sm text-[#6B7280]">Not for kids</div>
                 </div>
               </div>
 
               <div className="flex items-center gap-3">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#7CB98B] to-[#5A9E6F] flex items-center justify-center">
-                  <Users className="w-6 h-6 text-white" />
+                  <Heart className="w-6 h-6 text-white" fill="white" />
                 </div>
                 <div>
-                  <div className="text-lg font-bold text-[#2D3436]">4.9/5</div>
-                  <div className="text-sm text-[#6B7280]">Parent Rating</div>
+                  <div className="text-sm font-bold text-[#2D3436]">5-Second Scripts</div>
+                  <div className="text-sm text-[#6B7280]">Know what to say</div>
                 </div>
               </div>
             </div>
@@ -115,7 +115,7 @@ export function HeroSection() {
               />
             </motion.div>
 
-            {/* Floating stat card - top right */}
+            {/* Floating card - alert notification */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -123,17 +123,17 @@ export function HeroSection() {
               className="absolute -top-4 -right-4 bg-white rounded-2xl p-4 shadow-xl z-10"
             >
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#7CB98B] to-[#5A9E6F] flex items-center justify-center">
-                  <span className="text-white text-lg font-bold">✓</span>
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#E8846B] to-[#F5A623] flex items-center justify-center">
+                  <Smartphone className="w-5 h-5 text-white" />
                 </div>
                 <div>
-                  <div className="text-xs text-[#6B7280]">Today's Progress</div>
-                  <div className="text-sm font-bold text-[#2D3436]">3 Activities</div>
+                  <div className="text-xs text-[#6B7280]">Parent Alert</div>
+                  <div className="text-sm font-bold text-[#2D3436]">Emma is stuck on #3</div>
                 </div>
               </div>
             </motion.div>
 
-            {/* Floating stat card - bottom left */}
+            {/* Floating card - coaching script */}
             <motion.div
               initial={{ opacity: 0, y: -20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -141,12 +141,12 @@ export function HeroSection() {
               className="absolute -bottom-4 -left-4 bg-white rounded-2xl p-4 shadow-xl z-10"
             >
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#E8846B] to-[#F5A623] flex items-center justify-center">
-                  <Heart className="w-5 h-5 text-white" fill="white" />
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#7CB98B] to-[#5A9E6F] flex items-center justify-center">
+                  <span className="text-white text-lg font-bold">💬</span>
                 </div>
                 <div>
-                  <div className="text-xs text-[#6B7280]">Quality Time</div>
-                  <div className="text-sm font-bold text-[#2D3436]">45 min today</div>
+                  <div className="text-xs text-[#6B7280]">Try saying</div>
+                  <div className="text-sm font-bold text-[#2D3436]">"What did you try first?"</div>
                 </div>
               </div>
             </motion.div>

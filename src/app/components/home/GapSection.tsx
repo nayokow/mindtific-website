@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { BookOpen, Heart } from "lucide-react";
+import { Heart } from "lucide-react";
 
 export function GapSection() {
   return (
@@ -24,31 +24,31 @@ export function GapSection() {
           </motion.div>
 
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D3436] mb-6 leading-tight">
-            While AI teaches syntax,<br />
-            <span className="text-[#152A6E]">we nurture sentiment</span>
+            Parents want to help,<br />
+            <span className="text-[#152A6E]">but don't know how</span>
           </h2>
-          
+
           <p className="text-lg md:text-xl text-[#6B7280] leading-relaxed max-w-2xl mx-auto mb-12">
-            In a world of algorithms, the most human skills matter most. Mindtific helps parents cultivate emotional intelligence, creativity, and connection through hands-on learning.
+            It's 6 PM, you're exhausted from work, and your kid is stuck on a problem. You either give them the answer, hand them a tablet, or get frustrated. None of those build real thinking skills.
           </p>
 
           {/* Feature highlights */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
             {[
-              { 
-                icon: "🌱", 
-                title: "Physical Learning", 
-                description: "Tactile activities that build real-world understanding" 
+              {
+                icon: "😩",
+                title: "Give them the answer",
+                description: "They finish fast, but they don't actually learn anything"
               },
-              { 
-                icon: "❤️", 
-                title: "Deeper Bonds", 
-                description: "Quality time that strengthens parent-child connection" 
+              {
+                icon: "📱",
+                title: "Hand them a screen",
+                description: "Buys you time, but builds dependency instead of skills"
               },
-              { 
-                icon: "🧠", 
-                title: "Critical Thinking", 
-                description: "Skills that prepare children for an AI-powered future" 
+              {
+                icon: "😤",
+                title: "Get frustrated",
+                description: "You want to help, but you don't know the right way to guide them"
               },
             ].map((feature, index) => (
               <motion.div
