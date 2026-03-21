@@ -33,7 +33,7 @@ export function GapSection() {
           </p>
 
           {/* Feature highlights */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
             {[
               {
                 icon: "😩",
@@ -49,6 +49,11 @@ export function GapSection() {
                 icon: "😤",
                 title: "Get frustrated",
                 description: "You want to help, but you don't know the right way to guide them"
+              },
+              {
+                icon: "📲",
+                title: "Download another app",
+                description: "Your child uses it alone — you're still on the outside looking in"
               },
             ].map((feature, index) => (
               <motion.div

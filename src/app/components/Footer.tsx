@@ -16,7 +16,7 @@ export function Footer() {
               MINDTIFIC
             </h3>
             <p className="text-white/70 text-sm leading-relaxed max-w-xs">
-              Embracing the analog-backed digital play that weaves family bonds with thoughtful, pedagogically-rooted EdTech.
+              The platform parents trust to raise curious, resilient kids.
             </p>
           </div>
 
@@ -25,18 +25,28 @@ export function Footer() {
             <h4 className="text-white font-semibold text-sm mb-4">Quick Links</h4>
             <ul className="space-y-3">
               <li>
-                <Link to="/methodology" onClick={scrollToTop} className="text-white/70 hover:text-white transition-colors text-sm">
-                  Methodology
+                <Link to="/our-approach" onClick={scrollToTop} className="text-white/70 hover:text-white transition-colors text-sm">
+                  Our Approach
                 </Link>
               </li>
               <li>
-                <a href="/blog" className="text-white/70 hover:text-white transition-colors text-sm">
-                  Blog
+                <Link to="/how-it-works" onClick={scrollToTop} className="text-white/70 hover:text-white transition-colors text-sm">
+                  How It Works
+                </Link>
+              </li>
+              <li>
+                <a href="/insights" className="text-white/70 hover:text-white transition-colors text-sm">
+                  Insights
                 </a>
               </li>
               <li>
-                <Link to="/philosophy" onClick={scrollToTop} className="text-white/70 hover:text-white transition-colors text-sm">
-                  Philosophy
+                <Link to="/about" onClick={scrollToTop} className="text-white/70 hover:text-white transition-colors text-sm">
+                  About
+                </Link>
+              </li>
+              <li>
+                <Link to="/quiz" onClick={scrollToTop} className="text-white/70 hover:text-white transition-colors text-sm">
+                  Philosophy Quiz
                 </Link>
               </li>
             </ul>
@@ -70,7 +80,7 @@ export function Footer() {
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-white/60 text-sm">
-            © 2026 Mindtific Edutech Inc. All rights reserved.
+            &copy; 2026 Mindtific Edutech Inc. All rights reserved.
           </p>
           <div className="flex items-center gap-2">
             <Heart className="w-4 h-4 text-[#E8846B]" fill="#E8846B" />

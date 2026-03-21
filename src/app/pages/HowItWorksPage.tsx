@@ -1,0 +1,293 @@
+import { motion } from "motion/react";
+import { ArrowRight, Smartphone, Compass, Award, Calendar, Users, Camera, BarChart3, Sparkles } from "lucide-react";
+import { useState } from "react";
+
+const timeline = [
+  {
+    period: "Your First Day",
+    icon: Smartphone,
+    gradient: "from-[#152A6E] to-[#5B7BC4]",
+    steps: [
+      "Download the app and create your family profile",
+      "Take the 2-minute philosophy quiz to discover your parenting style",
+      "Receive your first Spark mission — a quick activity tailored to your values",
+      "Experience your first coaching script when your child gets stuck",
+    ],
+  },
+  {
+    period: "Your First Week",
+    icon: Compass,
+    gradient: "from-[#E8846B] to-[#F5A623]",
+    steps: [
+      "Daily coaching moments that fit naturally into your routine",
+      "Earn your first badge for consistent engagement",
+      "Build the habit of guided struggle — 5 minutes a day",
+      "See your child start to ask better questions",
+    ],
+  },
+  {
+    period: "Your First Month",
+    icon: Award,
+    gradient: "from-[#7CB98B] to-[#5A9E6F]",
+    steps: [
+      "Weekly Bond rituals — deeper activities designed for weekend quality time",
+      "Join a Curiosity Circle of 15 parents with similar values",
+      "See developmental progress across six domains on your dashboard",
+      "Share your first Memory Card — a snapshot of a breakthrough moment",
+    ],
+  },
+  {
+    period: "Your Family's Journey",
+    icon: Calendar,
+    gradient: "from-[#9333EA] to-[#E8846B]",
+    steps: [
+      "Seasonal badges and challenges that grow with your child",
+      "Year-in-review showing your family's growth story",
+      "Memory Card archive — a collection of moments that matter",
+      "Growth arcs across developmental stages",
+    ],
+  },
+];
+
+const features = [
+  {
+    title: "Mission Types",
+    icon: Compass,
+    description: "Spark missions (5 min), Bond rituals (weekend), and Challenge quests (monthly) — all personalized to your child's developmental stage.",
+  },
+  {
+    title: "Badge System",
+    icon: Award,
+    description: "Earn badges for consistency, breakthroughs, and milestones. Celebrate your parenting practice, not perfection.",
+  },
+  {
+    title: "Memory Cards",
+    icon: Camera,
+    description: "Capture breakthrough moments with photos and coaching context. Build a keepsake of your family's growth journey.",
+  },
+  {
+    title: "Curiosity Circles",
+    icon: Users,
+    description: "Groups of 15 parents with shared values, monthly goals, and an Activity Wall. Real community, not a content feed.",
+  },
+  {
+    title: "Co-Play Mode",
+    icon: Sparkles,
+    description: "Activities designed for parent and child together. The app guides you both through collaborative problem-solving.",
+  },
+  {
+    title: "Progress Dashboard",
+    icon: BarChart3,
+    description: "Track growth across cognitive, emotional, social, creative, physical, and linguistic domains. No rankings — just your family's journey.",
+  },
+];
+
+export function HowItWorksPage() {
+  const [activeFeature, setActiveFeature] = useState(0);
+
+  return (
+    <div className="bg-[#FDFBF7] min-h-screen">
+      {/* Hero */}
+      <section className="pt-24 md:pt-32 pb-16 md:pb-24 bg-gradient-to-b from-white to-[#FDFBF7]">
+        <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16 text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, ease: "easeOut" }}
+          >
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ delay: 0.2, duration: 0.5 }}
+              className="inline-flex items-center gap-2 bg-[#E8F5E9] px-4 py-2 rounded-full mb-6"
+            >
+              <span className="text-sm font-semibold text-[#2D3436]">How It Works</span>
+            </motion.div>
+
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#2D3436] leading-tight mb-6 max-w-4xl mx-auto">
+              From your first day to{" "}
+              <span className="text-[#E8846B]">your family's journey</span>
+            </h1>
+
+            <p className="text-lg md:text-xl text-[#6B7280] max-w-2xl mx-auto leading-relaxed">
+              Mindtific grows with you. Here's what your practice looks like over time.
+            </p>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* Timeline */}
+      <section className="py-16 md:py-24 bg-white">
+        <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
+          <div className="space-y-12">
+            {timeline.map((phase, phaseIndex) => (
+              <motion.div
+                key={phase.period}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: phaseIndex * 0.1 }}
+                className="bg-[#FDFBF7] rounded-[24px] p-8 md:p-10"
+                style={{ boxShadow: 'var(--shadow-card)' }}
+              >
+                <div className="flex items-start gap-6">
+                  <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${phase.gradient} flex items-center justify-center flex-shrink-0`}>
+                    <phase.icon className="w-8 h-8 text-white" />
+                  </div>
+
+                  <div className="flex-1">
+                    <h3 className="text-2xl md:text-3xl font-bold text-[#2D3436] mb-6">
+                      {phase.period}
+                    </h3>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      {phase.steps.map((step, stepIndex) => (
+                        <motion.div
+                          key={stepIndex}
+                          initial={{ opacity: 0, x: -10 }}
+                          whileInView={{ opacity: 1, x: 0 }}
+                          viewport={{ once: true }}
+                          transition={{ delay: 0.2 + stepIndex * 0.1, duration: 0.4 }}
+                          className="flex items-start gap-3"
+                        >
+                          <div className={`w-6 h-6 rounded-full bg-gradient-to-br ${phase.gradient} flex items-center justify-center flex-shrink-0 mt-0.5`}>
+                            <span className="text-white text-xs font-bold">{stepIndex + 1}</span>
+                          </div>
+                          <p className="text-[#6B7280] leading-relaxed">{step}</p>
+                        </motion.div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Product Deep-Dive */}
+      <section className="py-16 md:py-24 bg-[#FDFBF7]">
+        <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center mb-12 md:mb-16"
+          >
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D3436] mb-4">
+              Everything in your toolkit
+            </h2>
+            <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
+              Each feature is designed to deepen your connection with your child.
+            </p>
+          </motion.div>
+
+          {/* Desktop: Tab-style layout */}
+          <div className="hidden md:block">
+            <div className="flex gap-2 mb-8 flex-wrap">
+              {features.map((feature, index) => (
+                <button
+                  key={feature.title}
+                  onClick={() => setActiveFeature(index)}
+                  className={`px-5 py-3 rounded-2xl text-sm font-semibold transition-all ${
+                    activeFeature === index
+                      ? "bg-[#152A6E] text-white"
+                      : "bg-white text-[#6B7280] hover:text-[#152A6E]"
+                  }`}
+                  style={activeFeature === index ? { boxShadow: 'var(--shadow-button)' } : { boxShadow: 'var(--shadow-card)' }}
+                >
+                  {feature.title}
+                </button>
+              ))}
+            </div>
+
+            <motion.div
+              key={activeFeature}
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.3 }}
+              className="bg-white rounded-[24px] p-8 md:p-12"
+              style={{ boxShadow: 'var(--shadow-card)' }}
+            >
+              <div className="flex items-start gap-6">
+                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#152A6E] to-[#7CB98B] flex items-center justify-center flex-shrink-0">
+                  {(() => {
+                    const Icon = features[activeFeature].icon;
+                    return <Icon className="w-8 h-8 text-white" />;
+                  })()}
+                </div>
+                <div>
+                  <h3 className="text-2xl font-bold text-[#2D3436] mb-3">
+                    {features[activeFeature].title}
+                  </h3>
+                  <p className="text-lg text-[#6B7280] leading-relaxed">
+                    {features[activeFeature].description}
+                  </p>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+
+          {/* Mobile: Stacked cards */}
+          <div className="md:hidden space-y-4">
+            {features.map((feature, index) => (
+              <motion.div
+                key={feature.title}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.1, duration: 0.5 }}
+                className="bg-white rounded-[20px] p-6"
+                style={{ boxShadow: 'var(--shadow-card)' }}
+              >
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#152A6E] to-[#7CB98B] flex items-center justify-center flex-shrink-0">
+                    <feature.icon className="w-6 h-6 text-white" />
+                  </div>
+                  <div>
+                    <h3 className="text-lg font-bold text-[#2D3436] mb-1">{feature.title}</h3>
+                    <p className="text-sm text-[#6B7280] leading-relaxed">{feature.description}</p>
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="py-16 md:py-24">
+        <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="bg-gradient-to-br from-[#152A6E] via-[#2E4A8E] to-[#152A6E] rounded-[30px] p-8 md:p-16 text-center relative overflow-hidden"
+          >
+            <div className="absolute top-0 right-0 w-64 h-64 bg-[#E8846B]/10 rounded-full blur-3xl" />
+            <div className="absolute bottom-0 left-0 w-64 h-64 bg-[#7CB98B]/10 rounded-full blur-3xl" />
+
+            <div className="relative z-10">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
+                Start Your Practice
+              </h2>
+              <p className="text-lg md:text-xl text-white/80 mb-10 max-w-2xl mx-auto">
+                Join families who are building confidence, connection, and curiosity — one coaching moment at a time.
+              </p>
+              <motion.button
+                whileHover={{ scale: 1.05, y: -2 }}
+                whileTap={{ scale: 0.95 }}
+                className="bg-[#E8846B] text-white px-10 py-4 rounded-2xl font-semibold hover:bg-[#D67358] transition-all inline-flex items-center gap-2 text-lg"
+                style={{ boxShadow: '0 8px 24px rgba(232, 132, 107, 0.3)' }}
+                onClick={() => window.location.href = 'https://app.mindtific.com'}
+              >
+                Get the App
+                <ArrowRight className="w-5 h-5" />
+              </motion.button>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+    </div>
+  );
+}
