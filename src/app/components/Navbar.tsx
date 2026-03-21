@@ -8,7 +8,7 @@ export function Navbar() {
 
   return (
     <>
-      <motion.nav 
+      <motion.nav
         className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-[#E8ECF4]"
         style={{ boxShadow: 'var(--shadow-nav)' }}
         initial={{ y: -100 }}
@@ -23,36 +23,49 @@ export function Navbar() {
 
           {/* Center Links - Desktop Only */}
           <div className="hidden md:flex items-center gap-8 lg:gap-12">
-            <Link 
-              to="/methodology" 
+            <Link
+              to="/our-approach"
               className="text-[#6B7280] hover:text-[#152A6E] transition-colors text-sm font-medium"
             >
-              Methodology
+              Our Approach
+            </Link>
+            <Link
+              to="/how-it-works"
+              className="text-[#6B7280] hover:text-[#152A6E] transition-colors text-sm font-medium"
+            >
+              How It Works
             </Link>
             <a
-              href="/blog"
+              href="/insights"
+              className="text-[#6B7280] hover:text-[#152A6E] transition-colors text-sm font-medium"
+            >
+              Insights
+            </a>
+            <Link
+              to="/about"
+              className="text-[#6B7280] hover:text-[#152A6E] transition-colors text-sm font-medium"
+            >
+              About
+            </Link>
+            <a
+              href="https://mindtific.com/blog/"
               className="text-[#6B7280] hover:text-[#152A6E] transition-colors text-sm font-medium"
             >
               Blog
             </a>
-            <Link 
-              to="/philosophy" 
-              className="text-[#6B7280] hover:text-[#152A6E] transition-colors text-sm font-medium"
-            >
-              Philosophy
-            </Link>
           </div>
 
-          {/* Get Started Button - Desktop */}
-          <motion.button 
-            whileHover={{ scale: 1.02, y: -1 }}
-            whileTap={{ scale: 0.98 }}
-            className="hidden md:block bg-[#152A6E] text-white px-6 py-3 rounded-2xl hover:bg-[#2E4A8E] transition-all font-semibold text-sm"
-            style={{ boxShadow: 'var(--shadow-button)' }}
-            onClick={() => window.location.href = 'https://app.mindtific.com'}
-          >
-            Get Started
-          </motion.button>
+          {/* Login Button - Desktop */}
+          <a href="https://app.mindtific.com" className="hidden md:block">
+            <motion.button
+              whileHover={{ scale: 1.02, y: -1 }}
+              whileTap={{ scale: 0.98 }}
+              className="bg-[#152A6E] text-white px-6 py-3 rounded-2xl hover:bg-[#2E4A8E] transition-all font-semibold text-sm"
+              style={{ boxShadow: 'var(--shadow-button)' }}
+            >
+              Login
+            </motion.button>
+          </a>
 
           {/* Mobile Menu Button */}
           <button
@@ -74,45 +87,61 @@ export function Navbar() {
           className="fixed inset-0 z-40 bg-white md:hidden pt-16"
         >
           <div className="flex flex-col items-center justify-center h-full gap-6 px-8 pb-20">
-            <Link 
+            <Link
               to="/"
               onClick={() => setMobileMenuOpen(false)}
               className="text-[#152A6E] hover:text-[#2E4A8E] transition-colors text-2xl font-semibold"
             >
               Home
             </Link>
-            <Link 
-              to="/methodology"
+            <Link
+              to="/our-approach"
               onClick={() => setMobileMenuOpen(false)}
               className="text-[#152A6E] hover:text-[#2E4A8E] transition-colors text-2xl font-semibold"
             >
-              Methodology
+              Our Approach
+            </Link>
+            <Link
+              to="/how-it-works"
+              onClick={() => setMobileMenuOpen(false)}
+              className="text-[#152A6E] hover:text-[#2E4A8E] transition-colors text-2xl font-semibold"
+            >
+              How It Works
             </Link>
             <a
-              href="/blog"
+              href="/insights"
+              onClick={() => setMobileMenuOpen(false)}
+              className="text-[#152A6E] hover:text-[#2E4A8E] transition-colors text-2xl font-semibold"
+            >
+              Insights
+            </a>
+            <Link
+              to="/about"
+              onClick={() => setMobileMenuOpen(false)}
+              className="text-[#152A6E] hover:text-[#2E4A8E] transition-colors text-2xl font-semibold"
+            >
+              About
+            </Link>
+            <a
+              href="https://mindtific.com/blog/"
               onClick={() => setMobileMenuOpen(false)}
               className="text-[#152A6E] hover:text-[#2E4A8E] transition-colors text-2xl font-semibold"
             >
               Blog
             </a>
-            <Link 
-              to="/philosophy"
+            <a
+              href="https://app.mindtific.com"
               onClick={() => setMobileMenuOpen(false)}
-              className="text-[#152A6E] hover:text-[#2E4A8E] transition-colors text-2xl font-semibold"
+              className="w-full max-w-xs"
             >
-              Philosophy
-            </Link>
-            <motion.button 
-              whileTap={{ scale: 0.95 }}
-              className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl hover:bg-[#2E4A8E] transition-all font-semibold mt-8 w-full max-w-xs"
-              style={{ boxShadow: 'var(--shadow-button)' }}
-              onClick={() => {
-                setMobileMenuOpen(false);
-                window.location.href = 'https://app.mindtific.com';
-              }}
-            >
-              Get Started
-            </motion.button>
+              <motion.button
+                whileTap={{ scale: 0.95 }}
+                className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl hover:bg-[#2E4A8E] transition-all font-semibold mt-8 w-full"
+                style={{ boxShadow: 'var(--shadow-button)' }}
+              >
+                Login
+              </motion.button>
+            </a>
           </div>
         </motion.div>
       )}

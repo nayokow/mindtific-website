@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
-import { Lightbulb, Heart, Palette, Target } from "lucide-react";
+import { Lightbulb, Heart, Palette, Target, ArrowRight } from "lucide-react";
+import { Link } from "react-router";
 
 const pillars = [
   {
@@ -98,17 +99,17 @@ export function PillarsSection() {
           transition={{ delay: 0.4 }}
           className="text-center mt-16"
         >
-          <motion.button
-            whileHover={{ scale: 1.02, y: -2 }}
-            whileTap={{ scale: 0.98 }}
-            className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl font-semibold hover:bg-[#2E4A8E] transition-all inline-flex items-center gap-2"
-            style={{ boxShadow: 'var(--shadow-button)' }}
-          >
-            See the Workbooks
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-            </svg>
-          </motion.button>
+          <Link to="/our-approach">
+            <motion.button
+              whileHover={{ scale: 1.02, y: -2 }}
+              whileTap={{ scale: 0.98 }}
+              className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl font-semibold hover:bg-[#2E4A8E] transition-all inline-flex items-center gap-2"
+              style={{ boxShadow: 'var(--shadow-button)' }}
+            >
+              Explore Our Approach
+              <ArrowRight className="w-5 h-5" />
+            </motion.button>
+          </Link>
         </motion.div>
       </div>
     </section>

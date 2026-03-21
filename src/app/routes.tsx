@@ -1,9 +1,11 @@
-import { createBrowserRouter } from "react-router";
+import { createBrowserRouter, Navigate } from "react-router";
 import { RootLayout } from "@/app/components/RootLayout";
 import { HomePage } from "@/app/pages/HomePage";
-import { MethodologyPage } from "@/app/pages/MethodologyPage";
-import { PhilosophyPage } from "@/app/pages/PhilosophyPage";
-import { RedirectToPhilosophy } from "@/app/components/RedirectToPhilosophy";
+import { OurApproachPage } from "@/app/pages/OurApproachPage";
+import { HowItWorksPage } from "@/app/pages/HowItWorksPage";
+import { PhilosophyQuizPage } from "@/app/pages/PhilosophyQuizPage";
+import { AboutPage } from "@/app/pages/AboutPage";
+import { InsightsPage } from "@/app/pages/InsightsPage";
 import { TermsOfServicePage } from "@/app/pages/TermsOfServicePage";
 import { PrivacyPolicyPage } from "@/app/pages/PrivacyPolicyPage";
 
@@ -13,12 +15,17 @@ export const router = createBrowserRouter([
     Component: RootLayout,
     children: [
       { index: true, Component: HomePage },
-      { path: "methodology", Component: MethodologyPage },
-      { path: "philosophy", Component: PhilosophyPage },
+      { path: "our-approach", Component: OurApproachPage },
+      { path: "how-it-works", Component: HowItWorksPage },
+      { path: "quiz", Component: PhilosophyQuizPage },
+      { path: "about", Component: AboutPage },
+      { path: "insights", Component: InsightsPage },
       { path: "terms-of-service", Component: TermsOfServicePage },
       { path: "privacy-policy", Component: PrivacyPolicyPage },
-      // Redirect old manifesto route to philosophy
-      { path: "manifesto", Component: RedirectToPhilosophy },
+      // Redirects for old routes
+      { path: "methodology", element: <Navigate to="/our-approach" replace /> },
+      { path: "philosophy", element: <Navigate to="/our-approach" replace /> },
+      { path: "manifesto", element: <Navigate to="/our-approach" replace /> },
     ],
   },
 ]);

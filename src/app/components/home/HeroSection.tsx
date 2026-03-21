@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
-import { Heart, BookOpen, Smartphone, ArrowRight } from "lucide-react";
+import { Heart, BarChart3, Fingerprint, ArrowRight, Smartphone } from "lucide-react";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
+import { Link } from "react-router";
 
 export function HeroSection() {
   return (
@@ -21,58 +22,61 @@ export function HeroSection() {
               className="inline-flex items-center gap-2 bg-[#E8F5E9] px-4 py-2 rounded-full"
             >
               <span className="w-2 h-2 bg-[#7CB98B] rounded-full animate-pulse" />
-              <span className="text-sm font-semibold text-[#2D3436]">Workbooks + Parent Coaching App</span>
+              <span className="text-sm font-semibold text-[#2D3436]">The Trusted Platform for Parents</span>
             </motion.div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#2D3436] leading-tight">
-              Smart Workbooks That<br />
-              <span className="text-[#E8846B]">Help Parents Help Their Kids</span>
+              The platform parents trust to raise<br />
+              <span className="text-[#E8846B]">curious, resilient kids.</span>
             </h1>
 
             <p className="text-lg md:text-xl text-[#6B7280] leading-relaxed max-w-xl">
-              Physical workbooks for kids, paired with an AI app for parents. When your child gets stuck, the app tells you exactly what to say to guide them through it — no expertise required.
+              Data-driven coaching personalized to your family. Hands-on workbooks. Daily rituals. A community of families on the same path.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <motion.button
-                whileHover={{ scale: 1.05, y: -2 }}
-                whileTap={{ scale: 0.95 }}
-                className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl font-semibold hover:bg-[#2E4A8E] transition-all inline-flex items-center justify-center gap-2"
-                style={{ boxShadow: 'var(--shadow-button)' }}
-                onClick={() => window.location.href = 'https://app.mindtific.com'}
-              >
-                Get Started Today
-                <ArrowRight className="w-5 h-5" />
-              </motion.button>
-              
-              <motion.button
-                whileHover={{ scale: 1.02, y: -2 }}
-                whileTap={{ scale: 0.98 }}
-                className="bg-white text-[#152A6E] px-8 py-4 rounded-2xl font-semibold border-2 border-[#E8ECF4] hover:border-[#152A6E] transition-all"
-              >
-                Watch Demo
-              </motion.button>
+              <Link to="/quiz">
+                <motion.button
+                  whileHover={{ scale: 1.05, y: -2 }}
+                  whileTap={{ scale: 0.95 }}
+                  className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl font-semibold hover:bg-[#2E4A8E] transition-all inline-flex items-center justify-center gap-2 w-full sm:w-auto"
+                  style={{ boxShadow: 'var(--shadow-button)' }}
+                >
+                  Discover Your Parenting Style
+                  <ArrowRight className="w-5 h-5" />
+                </motion.button>
+              </Link>
+
+              <Link to="/how-it-works">
+                <motion.button
+                  whileHover={{ scale: 1.02, y: -2 }}
+                  whileTap={{ scale: 0.98 }}
+                  className="bg-white text-[#152A6E] px-8 py-4 rounded-2xl font-semibold border-2 border-[#E8ECF4] hover:border-[#152A6E] transition-all w-full sm:w-auto"
+                >
+                  See How It Works
+                </motion.button>
+              </Link>
             </div>
 
             {/* Key differentiators */}
             <div className="flex items-center gap-6 pt-6 flex-wrap">
               <div className="flex items-center gap-3">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#E8846B] to-[#F5A623] flex items-center justify-center">
-                  <BookOpen className="w-6 h-6 text-white" />
+                  <BarChart3 className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <div className="text-sm font-bold text-[#2D3436]">Physical Workbooks</div>
-                  <div className="text-sm text-[#6B7280]">Not another screen</div>
+                  <div className="text-sm font-bold text-[#2D3436]">Data-Driven Coaching</div>
+                  <div className="text-sm text-[#6B7280]">Personalized to your family</div>
                 </div>
               </div>
 
               <div className="flex items-center gap-3">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#152A6E] to-[#7CB98B] flex items-center justify-center">
-                  <Smartphone className="w-6 h-6 text-white" />
+                  <Fingerprint className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <div className="text-sm font-bold text-[#2D3436]">AI Coaching for Parents</div>
-                  <div className="text-sm text-[#6B7280]">Not for kids</div>
+                  <div className="text-sm font-bold text-[#2D3436]">Personalized to Your Values</div>
+                  <div className="text-sm text-[#6B7280]">Philosophy-first approach</div>
                 </div>
               </div>
 

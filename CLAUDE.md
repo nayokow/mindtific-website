@@ -87,11 +87,14 @@ All design tokens are defined in `src/styles/theme.css` (React) and duplicated a
 │   │   │   └── ui/                # Radix-based UI primitives (shadcn)
 │   │   └── pages/
 │   │       ├── HomePage.tsx
-│   │       ├── MethodologyPage.tsx
-│   │       ├── PhilosophyPage.tsx
-│   │       ├── BlogPage.tsx        # Placeholder (blog lives in WordPress)
+│   │       ├── OurApproachPage.tsx  # Merged methodology + philosophy
+│   │       ├── HowItWorksPage.tsx   # Temporal journey through the product
+│   │       ├── PhilosophyQuizPage.tsx # Interactive parenting style quiz
+│   │       ├── AboutPage.tsx        # Founder story
+│   │       ├── InsightsPage.tsx     # Blog listing with category filters
 │   │       ├── PrivacyPolicyPage.tsx
-│   │       └── TermsOfServicePage.tsx
+│   │       ├── TermsOfServicePage.tsx
+│   │       └── _archive/           # Old pages kept for reference
 │   └── styles/
 │       ├── index.css               # Global imports
 │       ├── tailwind.css            # Tailwind v4 config
@@ -128,12 +131,17 @@ All design tokens are defined in `src/styles/theme.css` (React) and duplicated a
 | Path | Page |
 |---|---|
 | `/` | HomePage |
-| `/methodology` | MethodologyPage |
-| `/philosophy` | PhilosophyPage |
-| `/blog` | BlogPage (placeholder — actual blog is WordPress at `/blog`) |
+| `/our-approach` | OurApproachPage (merged methodology + philosophy) |
+| `/how-it-works` | HowItWorksPage |
+| `/quiz` | PhilosophyQuizPage (primary conversion funnel) |
+| `/about` | AboutPage (founder story) |
+| `/insights` | InsightsPage (blog listing) |
 | `/privacy-policy` | PrivacyPolicyPage |
 | `/terms-of-service` | TermsOfServicePage |
-| `/manifesto` | Redirects to `/philosophy` |
+| `/methodology` | Redirects to `/our-approach` |
+| `/philosophy` | Redirects to `/our-approach` |
+| `/manifesto` | Redirects to `/our-approach` |
+| `/blog` | WordPress (external, not React Router) |
 
 ## Coding Rules
 

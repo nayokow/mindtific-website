@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.mentava.com)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nRewrite homepage copy to clearly explain the product\n\nReplace vague buzzwords with concrete messaging based on the pitch deck.\nHero now leads with \"Smart Workbooks That Help Parents Help Their Kids\",\nproblem section shows the 3 bad defaults parents fall into, how-it-works\nshows the actual product flow \\(workbook → alert → coaching script\\),\nand product descriptions match what we''re actually building.\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git push:*)",
+      "Bash(lftp -u \"claude123@mindtific.com,m_rcenHs7c\" hig.fyd.mybluehost.me -e \"set ssl:verify-certificate no; mirror -R --exclude blog/ --exclude .well-known/ --exclude cgi-bin/ --parallel=5 dist/ public_html/; quit\")",
+      "Bash(lftp -u \"claude123@mindtific.com,m_rcenHs7c\" hig.fyd.mybluehost.me -e \"set ssl:verify-certificate no; put -O public_html/ .htaccess; quit\")",
+      "Bash(lftp -u \"claude123@mindtific.com,m_rcenHs7c\" hig.fyd.mybluehost.me -e \"set ssl:verify-certificate no; ls public_html/assets/; quit\")",
+      "Bash(npm run build:*)",
+      "Bash(lftp -u \"claude123@mindtific.com,m_rcenHs7c\" hig.fyd.mybluehost.me -e \"set ssl:verify-certificate no; mirror -R --overwrite --parallel=5 dist/ public_html/; quit\")",
+      "Bash(curl:*)",
+      "Bash(lftp -u \"claude123@mindtific.com,m_rcenHs7c\" hig.fyd.mybluehost.me -e \"set ssl:verify-certificate no; ls public_html/; quit\")",
+      "Bash(lftp -u \"claude123@mindtific.com,m_rcenHs7c\" hig.fyd.mybluehost.me -e \"set ssl:verify-certificate no; cat public_html/assets/index-NUmkRVoA.js | head -c 200; quit\")",
+      "Bash(lftp -u \"claude123@mindtific.com,m_rcenHs7c\" hig.fyd.mybluehost.me -e \"set ssl:verify-certificate no; cat public_html/assets/index-NUmkRVoA.js\")",
+      "Bash(lftp -u \"claude123@mindtific.com,m_rcenHs7c\" hig.fyd.mybluehost.me -e \"set ssl:verify-certificate no; put -O public_html/ \"\"/Users/nayoko/Documents/Personal Files/Career/Current Projects/Mindtific/Workspace/Code/Mindtific-Website/.htaccess\"\"; quit\")",
+      "Bash(lftp -u \"claude123@mindtific.com,m_rcenHs7c\" hig.fyd.mybluehost.me -e \"set ssl:verify-certificate no; ls /; quit\")",
+      "Bash(lftp -u \"claude123@mindtific.com,m_rcenHs7c\" hig.fyd.mybluehost.me -e \"set ssl:verify-certificate no; mirror -R --overwrite --exclude blog/ --exclude .well-known/ --exclude cgi-bin/ --exclude public_html/ --exclude .ftpquota --parallel=5 dist/ /; put .htaccess -o /.htaccess; quit\")",
+      "Bash(lftp -u \"claude123@mindtific.com,m_rcenHs7c\" hig.fyd.mybluehost.me -e \"set ssl:verify-certificate no; cat /assets/index-NUmkRVoA.js\")",
+      "Bash(lftp -u \"claude123@mindtific.com,m_rcenHs7c\" hig.fyd.mybluehost.me -e \"set ssl:verify-certificate no; mirror -R --overwrite --exclude blog/ --exclude .well-known/ --exclude cgi-bin/ --exclude public_html/ --exclude .ftpquota dist/ /; put .htaccess -o /.htaccess; quit\")",
+      "Bash(git commit:*)",
+      "Bash(pnpm run build:*)",
+      "Bash(lftp:*)",
+      "Bash(GIT_EDITOR=true git rebase --continue)",
+      "Bash(GIT_EDITOR=\"true\" EDITOR=\"true\" VISUAL=\"true\" git -c core.editor=true rebase --continue)"
+    ]
+  }
+}
