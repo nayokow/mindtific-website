@@ -39,9 +39,9 @@
                     </a>
                 </div>
 
-                <!-- Login Button (Desktop) -->
-                <a href="https://app.mindtific.com" class="navbar-cta" target="_blank" rel="noopener noreferrer">
-                    <?php esc_html_e( 'Login', 'mindtific' ); ?>
+                <!-- Sign Up Button (Desktop) -->
+                <a href="<?php echo esc_url( mindtific_main_site_url() ); ?>" class="navbar-cta">
+                    <?php esc_html_e( 'Sign Up', 'mindtific' ); ?>
                 </a>
 
                 <!-- Mobile Menu Toggle -->
@@ -77,8 +77,8 @@
                 <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="mobile-menu-link mobile-menu-link--active">
                     <?php esc_html_e( 'Blog', 'mindtific' ); ?>
                 </a>
-                <a href="https://app.mindtific.com" class="mobile-menu-cta" target="_blank" rel="noopener noreferrer">
-                    <?php esc_html_e( 'Login', 'mindtific' ); ?>
+                <a href="<?php echo esc_url( mindtific_main_site_url() ); ?>" class="mobile-menu-cta">
+                    <?php esc_html_e( 'Sign Up', 'mindtific' ); ?>
                 </a>
             </div>
         </div>

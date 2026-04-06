@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
 import { ArrowRight, Clock } from "lucide-react";
 import { useState, useEffect } from "react";
+import { SignUpDialog } from "@/app/components/SignUpDialog";
 
 type Category = "all" | "coaching" | "science" | "founder" | "community";
 
@@ -188,16 +189,17 @@ export function InsightsPage() {
             <p className="text-lg text-[#6B7280] mb-6 max-w-2xl mx-auto">
               Join our community and receive practical parenting insights you can use today.
             </p>
-            <motion.button
-              whileHover={{ scale: 1.02, y: -2 }}
-              whileTap={{ scale: 0.98 }}
-              className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl font-semibold hover:bg-[#2E4A8E] transition-all inline-flex items-center gap-2"
-              style={{ boxShadow: 'var(--shadow-button)' }}
-              onClick={() => window.location.href = 'https://app.mindtific.com'}
-            >
-              Join Mindtific
-              <ArrowRight className="w-5 h-5" />
-            </motion.button>
+            <SignUpDialog>
+              <motion.button
+                whileHover={{ scale: 1.02, y: -2 }}
+                whileTap={{ scale: 0.98 }}
+                className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl font-semibold hover:bg-[#2E4A8E] transition-all inline-flex items-center gap-2 cursor-pointer"
+                style={{ boxShadow: 'var(--shadow-button)' }}
+              >
+                Join Mindtific
+                <ArrowRight className="w-5 h-5" />
+              </motion.button>
+            </SignUpDialog>
           </motion.div>
         </div>
       </section>

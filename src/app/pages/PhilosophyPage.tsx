@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
 import { Heart, ArrowRight } from "lucide-react";
+import { SignUpDialog } from "@/app/components/SignUpDialog";
 
 const founderPhoto = "/founder.jpg";
 
@@ -203,16 +204,17 @@ export function PhilosophyPage() {
                 Join thousands of families choosing presence over productivity
               </p>
 
-              <motion.button
-                whileHover={{ scale: 1.05, y: -2 }}
-                whileTap={{ scale: 0.95 }}
-                className="bg-[#E8846B] text-white px-10 py-4 rounded-2xl font-semibold hover:bg-[#F5A623] transition-all inline-flex items-center gap-2 text-lg"
-                style={{ boxShadow: '0 8px 24px rgba(232, 132, 107, 0.3)' }}
-                onClick={() => window.location.href = 'https://app.mindtific.com'}
-              >
-                JOIN MINDTIFIC
-                <ArrowRight className="w-5 h-5" />
-              </motion.button>
+              <SignUpDialog>
+                <motion.button
+                  whileHover={{ scale: 1.05, y: -2 }}
+                  whileTap={{ scale: 0.95 }}
+                  className="bg-[#E8846B] text-white px-10 py-4 rounded-2xl font-semibold hover:bg-[#F5A623] transition-all inline-flex items-center gap-2 text-lg cursor-pointer"
+                  style={{ boxShadow: '0 8px 24px rgba(232, 132, 107, 0.3)' }}
+                >
+                  JOIN MINDTIFIC
+                  <ArrowRight className="w-5 h-5" />
+                </motion.button>
+              </SignUpDialog>
             </div>
           </motion.div>
         </div>

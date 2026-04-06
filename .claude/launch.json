@@ -3,8 +3,8 @@
   "configurations": [
     {
       "name": "Vite Dev Server",
-      "runtimeExecutable": "npx",
-      "runtimeArgs": ["vite"],
+      "runtimeExecutable": "/Users/nayokokho/.nvm/versions/node/v20.20.1/bin/node",
+      "runtimeArgs": ["node_modules/.bin/vite"],
       "port": 5173
     }
   ]

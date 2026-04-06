@@ -2,6 +2,7 @@ import { motion } from "motion/react";
 import { BookOpen, Heart, Users, TrendingUp, Clock, Target, Play, CheckCircle2 } from "lucide-react";
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, ResponsiveContainer, Cell } from "recharts";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
+import { SignUpDialog } from "@/app/components/SignUpDialog";
 
 export function MethodologyPage() {
   const steps = [
@@ -114,15 +115,16 @@ export function MethodologyPage() {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                <motion.button
-                  whileHover={{ scale: 1.05, y: -2 }}
-                  whileTap={{ scale: 0.95 }}
-                  className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl font-semibold hover:bg-[#2E4A8E] transition-all"
-                  style={{ boxShadow: 'var(--shadow-button)' }}
-                  onClick={() => window.location.href = 'https://app.mindtific.com'}
-                >
-                  Get Started Today
-                </motion.button>
+                <SignUpDialog>
+                  <motion.button
+                    whileHover={{ scale: 1.05, y: -2 }}
+                    whileTap={{ scale: 0.95 }}
+                    className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl font-semibold hover:bg-[#2E4A8E] transition-all cursor-pointer"
+                    style={{ boxShadow: 'var(--shadow-button)' }}
+                  >
+                    Get Early Access
+                  </motion.button>
+                </SignUpDialog>
                 
                 <motion.button
                   whileHover={{ scale: 1.02, y: -2 }}

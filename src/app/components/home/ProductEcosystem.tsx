@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
 import { useRef } from "react";
 import { Book, Smartphone, Users, ArrowRight, BookOpen, Heart, Star, Play, CheckCircle } from "lucide-react";
+import { SignUpDialog } from "@/app/components/SignUpDialog";
 
 const products = [
   {
@@ -416,16 +417,17 @@ export function ProductEcosystem() {
             <p className="text-lg text-[#6B7280] mb-6">
               Give your child the skills AI can't replace — with the guidance you need to help them get there
             </p>
-            <motion.button
-              whileHover={{ scale: 1.02, y: -2 }}
-              whileTap={{ scale: 0.98 }}
-              className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl font-semibold hover:bg-[#2E4A8E] transition-all inline-flex items-center gap-2"
-              style={{ boxShadow: 'var(--shadow-button)' }}
-              onClick={() => window.location.href = 'https://app.mindtific.com'}
-            >
-              Get Started Today
-              <ArrowRight className="w-5 h-5" />
-            </motion.button>
+            <SignUpDialog>
+              <motion.button
+                whileHover={{ scale: 1.02, y: -2 }}
+                whileTap={{ scale: 0.98 }}
+                className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl font-semibold hover:bg-[#2E4A8E] transition-all inline-flex items-center gap-2 cursor-pointer"
+                style={{ boxShadow: 'var(--shadow-button)' }}
+              >
+                Get Early Access
+                <ArrowRight className="w-5 h-5" />
+              </motion.button>
+            </SignUpDialog>
           </div>
         </motion.div>
       </div>

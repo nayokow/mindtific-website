@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
 import { ArrowRight, ArrowLeft, Share2, Sparkles } from "lucide-react";
 import { useState, useEffect } from "react";
+import { SignUpDialog } from "@/app/components/SignUpDialog";
 
 const values = [
   { id: "curiosity", label: "Curiosity", emoji: "🔍", description: "Following your child's questions wherever they lead" },
@@ -277,16 +278,17 @@ export function PhilosophyQuizPage() {
                 </div>
 
                 <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
-                  <motion.button
-                    whileHover={{ scale: 1.05, y: -2 }}
-                    whileTap={{ scale: 0.95 }}
-                    className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl font-semibold hover:bg-[#2E4A8E] transition-all inline-flex items-center justify-center gap-2"
-                    style={{ boxShadow: 'var(--shadow-button)' }}
-                    onClick={() => window.location.href = 'https://app.mindtific.com'}
-                  >
-                    Get Your Full Profile
-                    <ArrowRight className="w-5 h-5" />
-                  </motion.button>
+                  <SignUpDialog>
+                    <motion.button
+                      whileHover={{ scale: 1.05, y: -2 }}
+                      whileTap={{ scale: 0.95 }}
+                      className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl font-semibold hover:bg-[#2E4A8E] transition-all inline-flex items-center justify-center gap-2 cursor-pointer"
+                      style={{ boxShadow: 'var(--shadow-button)' }}
+                    >
+                      Get Your Full Profile
+                      <ArrowRight className="w-5 h-5" />
+                    </motion.button>
+                  </SignUpDialog>
 
                   <motion.button
                     whileHover={{ scale: 1.02, y: -2 }}

@@ -2,6 +2,7 @@ import { Link } from "react-router";
 import { motion } from "motion/react";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import { SignUpDialog } from "@/app/components/SignUpDialog";
 
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -55,17 +56,17 @@ export function Navbar() {
             </a>
           </div>
 
-          {/* Login Button - Desktop */}
-          <a href="https://app.mindtific.com" className="hidden md:block">
+          {/* Sign Up Button - Desktop */}
+          <SignUpDialog>
             <motion.button
               whileHover={{ scale: 1.02, y: -1 }}
               whileTap={{ scale: 0.98 }}
-              className="bg-[#152A6E] text-white px-6 py-3 rounded-2xl hover:bg-[#2E4A8E] transition-all font-semibold text-sm"
+              className="hidden md:block bg-[#152A6E] text-white px-6 py-3 rounded-2xl hover:bg-[#2E4A8E] transition-all font-semibold text-sm cursor-pointer"
               style={{ boxShadow: 'var(--shadow-button)' }}
             >
-              Login
+              Sign Up
             </motion.button>
-          </a>
+          </SignUpDialog>
 
           {/* Mobile Menu Button */}
           <button
@@ -129,19 +130,15 @@ export function Navbar() {
             >
               Blog
             </a>
-            <a
-              href="https://app.mindtific.com"
-              onClick={() => setMobileMenuOpen(false)}
-              className="w-full max-w-xs"
-            >
+            <SignUpDialog onSuccess={() => setMobileMenuOpen(false)}>
               <motion.button
                 whileTap={{ scale: 0.95 }}
-                className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl hover:bg-[#2E4A8E] transition-all font-semibold mt-8 w-full"
+                className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl hover:bg-[#2E4A8E] transition-all font-semibold mt-8 w-full max-w-xs cursor-pointer"
                 style={{ boxShadow: 'var(--shadow-button)' }}
               >
-                Login
+                Sign Up
               </motion.button>
-            </a>
+            </SignUpDialog>
           </div>
         </motion.div>
       )}
