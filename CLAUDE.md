@@ -6,7 +6,7 @@ Mindtific is a parenting EdTech company. This repo contains the main marketing w
 
 Two co-existing apps deployed to Bluehost:
 
-- **React SPA** at root (`/`) — built with Vite, deployed to FTP root (`/`, NOT `public_html/`)
+- **React SPA** at root (`/`) — built with Vite, deployed to FTP root (`/`, which maps to `public_html/website_b21ee937/`)
 - **WordPress blog** at `/blog` — uses the custom `mindtific` theme in `wordpress-theme/mindtific/`
 - `.htaccess` handles routing: existing files served directly, everything else falls back to `index.html` (React Router)
 - WordPress has its own `.htaccess` inside `/blog`
@@ -178,7 +178,7 @@ All design tokens are defined in `src/styles/theme.css` (React) and duplicated a
 ### Build & Deploy
 - `npm run build` / `pnpm run build` — outputs to `dist/`
 - **FTP host:** `hig.fyd.mybluehost.me` (user: `claude123@mindtific.com`)
-- **Document root is the FTP root `/`**, NOT `/public_html/` — the `public_html/` directory is a subdirectory that the web server does NOT serve from
+- **Document root:** `/home3/higfydmy/public_html/website_b21ee937/` (FTP user `claude123@mindtific.com` is chrooted here, so FTP `/` = this path)
 - Upload `dist/` contents to FTP root `/` (excluding `blog/`, `.well-known/`, `cgi-bin/`)
 - Upload `.htaccess` to FTP root `/`
 - Deploy command: `lftp -u "user,pass" host -e "set ssl:verify-certificate no; mirror -R --overwrite --exclude blog/ --exclude .well-known/ --exclude cgi-bin/ --exclude public_html/ dist/ /; put .htaccess -o /.htaccess; quit"`

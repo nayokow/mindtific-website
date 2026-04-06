@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { ArrowRight, Smartphone, Compass, Award, Calendar, Users, Camera, BarChart3, Sparkles } from "lucide-react";
+import { ArrowRight, Smartphone, Compass, Award, Calendar, Users, Camera, BarChart3, Sparkles, Gamepad2, Wind, Layers } from "lucide-react";
 import { useState } from "react";
 
 const timeline = [
@@ -9,9 +9,9 @@ const timeline = [
     gradient: "from-[#152A6E] to-[#5B7BC4]",
     steps: [
       "Download the app and create your family profile",
-      "Take the 2-minute philosophy quiz to discover your parenting style",
-      "Receive your first Spark mission — a quick activity tailored to your values",
-      "Experience your first coaching script when your child gets stuck",
+      "Take the philosophy quiz to discover your parenting style",
+      "Complete a quick 20-question diagnostic to understand your child's starting point",
+      "Receive your first mission — personalized to your child's needs and your values",
     ],
   },
   {
@@ -19,10 +19,10 @@ const timeline = [
     icon: Compass,
     gradient: "from-[#E8846B] to-[#F5A623]",
     steps: [
-      "Daily coaching moments that fit naturally into your routine",
-      "Earn your first badge for consistent engagement",
-      "Build the habit of guided struggle — 5 minutes a day",
-      "See your child start to ask better questions",
+      "Build your child's baseline across 16 developmental sub-domains over four short sessions",
+      "Experience your first coaching script after a mission — tailored to what you observed",
+      "Start the habit of observe, reflect, coach — 5 to 15 minutes a day",
+      "See your child's initial developmental profile take shape",
     ],
   },
   {
@@ -30,10 +30,10 @@ const timeline = [
     icon: Award,
     gradient: "from-[#7CB98B] to-[#5A9E6F]",
     steps: [
-      "Weekly Bond rituals — deeper activities designed for weekend quality time",
-      "Join a Curiosity Circle of 15 parents with similar values",
-      "See developmental progress across six domains on your dashboard",
-      "Share your first Memory Card — a snapshot of a breakthrough moment",
+      "Weekly Bond missions — deeper activities designed for weekend quality time",
+      "Earn badges for consistency and developmental breakthroughs",
+      "See honest progress across four pillars on your dashboard — including plateaus",
+      "Capture breakthrough moments with photos and coaching context",
     ],
   },
   {
@@ -41,44 +41,44 @@ const timeline = [
     icon: Calendar,
     gradient: "from-[#9333EA] to-[#E8846B]",
     steps: [
-      "Seasonal badges and challenges that grow with your child",
-      "Year-in-review showing your family's growth story",
-      "Memory Card archive — a collection of moments that matter",
-      "Growth arcs across developmental stages",
+      "Unlock growth insights as observations accumulate — real patterns, not platitudes",
+      "Join a Curiosity Circle of parents with shared values and real accountability",
+      "Seasonal challenges that grow with your child's developmental stage",
+      "Year-in-review showing your family's growth story across all four pillars",
     ],
   },
 ];
 
 const features = [
   {
-    title: "Mission Types",
-    icon: Compass,
-    description: "Spark missions (5 min), Bond rituals (weekend), and Challenge quests (monthly) — all personalized to your child's developmental stage.",
+    title: "Mission Formats",
+    icon: Layers,
+    description: "Six activity formats — Choice Cards, Story Paths, Calm Quests, Flashcard Flips, Sort Its, and Classic guided activities. Each designed to develop specific pillars through hands-on engagement, not screen time.",
   },
   {
-    title: "Badge System",
-    icon: Award,
-    description: "Earn badges for consistency, breakthroughs, and milestones. Celebrate your parenting practice, not perfection.",
-  },
-  {
-    title: "Memory Cards",
-    icon: Camera,
-    description: "Capture breakthrough moments with photos and coaching context. Build a keepsake of your family's growth journey.",
-  },
-  {
-    title: "Curiosity Circles",
-    icon: Users,
-    description: "Groups of 15 parents with shared values, monthly goals, and an Activity Wall. Real community, not a content feed.",
-  },
-  {
-    title: "Co-Play Mode",
+    title: "Smart Coaching",
     icon: Sparkles,
-    description: "Activities designed for parent and child together. The app guides you both through collaborative problem-solving.",
+    description: "After each mission, you share what you observed — your child's mood, moments of struggle or connection. The system matches your input to a personalized coaching script based on the pillar, your reflections, and your child's current state.",
   },
   {
     title: "Progress Dashboard",
     icon: BarChart3,
-    description: "Track growth across cognitive, emotional, social, creative, physical, and linguistic domains. No rankings — just your family's journey.",
+    description: "Track growth across Emotional Intelligence, Critical Thinking, Adaptability, and Creativity — each with four sub-domains. Scores reflect recent behavior through weighted observations, and they can go up or down. Honest data, not flattering curves.",
+  },
+  {
+    title: "Badge System",
+    icon: Award,
+    description: "Earn badges for consistency (weekly streaks), growth (reaching new skill tiers), and cross-pillar development. Badges celebrate your parenting practice and your child's real progress — not perfection.",
+  },
+  {
+    title: "Photo Reflections",
+    icon: Camera,
+    description: "Capture moments during missions — a photo of your child working through a problem, a candid breakthrough. Paired with your coaching notes, these become a rich record of your family's growth journey.",
+  },
+  {
+    title: "Curiosity Circles",
+    icon: Users,
+    description: "Small groups of parents with shared values, monthly goals, and an Activity Wall. Real community and accountability — not a content feed or comparison engine.",
   },
 ];
 
@@ -178,7 +178,7 @@ export function HowItWorksPage() {
               Everything in your toolkit
             </h2>
             <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
-              Each feature is designed to deepen your connection with your child.
+              Each feature is designed to deepen your connection with your child and make growth visible.
             </p>
           </motion.div>
 

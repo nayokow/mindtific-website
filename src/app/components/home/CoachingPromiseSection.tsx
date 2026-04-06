@@ -6,25 +6,25 @@ const promises = [
   {
     icon: MessageCircle,
     when: "When your child is stuck",
-    promise: "You'll know exactly what to say — in 5 seconds, personalized to your child and your values.",
+    promise: "You'll know exactly what to say — in 5 seconds, personalized to your child's mood and your parenting values.",
     gradient: "from-[#152A6E] to-[#7CB98B]",
   },
   {
     icon: Compass,
     when: "When weekends feel aimless",
-    promise: "You'll have a mission designed for your family's values and your child's developmental stage.",
+    promise: "You'll have a mission designed for your family's values and your child's developmental needs — across six different activity formats.",
     gradient: "from-[#E8846B] to-[#F5A623]",
   },
   {
     icon: TrendingUp,
     when: "When you wonder if it's working",
-    promise: "You'll see growth across six developmental domains — no rankings, just your family's journey.",
+    promise: "You'll see honest growth across four developmental pillars and 16 sub-domains — including plateaus, not just highlights.",
     gradient: "from-[#7CB98B] to-[#5A9E6F]",
   },
   {
     icon: Users,
     when: "When you feel alone in this",
-    promise: "You'll have a circle of 15 parents on the same path, with shared goals and real accountability.",
+    promise: "You'll have a circle of parents on the same path, with shared values and real accountability.",
     gradient: "from-[#9333EA] to-[#E8846B]",
   },
 ];

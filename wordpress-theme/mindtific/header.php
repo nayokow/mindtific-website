@@ -22,20 +22,26 @@
 
                 <!-- Desktop Navigation Links -->
                 <div class="navbar-links" role="menubar">
-                    <a href="<?php echo esc_url( mindtific_main_site_url( 'methodology' ) ); ?>" class="navbar-link" role="menuitem">
-                        <?php esc_html_e( 'Methodology', 'mindtific' ); ?>
+                    <a href="<?php echo esc_url( mindtific_main_site_url( 'our-approach' ) ); ?>" class="navbar-link" role="menuitem">
+                        <?php esc_html_e( 'Our Approach', 'mindtific' ); ?>
+                    </a>
+                    <a href="<?php echo esc_url( mindtific_main_site_url( 'how-it-works' ) ); ?>" class="navbar-link" role="menuitem">
+                        <?php esc_html_e( 'How It Works', 'mindtific' ); ?>
+                    </a>
+                    <a href="<?php echo esc_url( mindtific_main_site_url( 'insights' ) ); ?>" class="navbar-link" role="menuitem">
+                        <?php esc_html_e( 'Insights', 'mindtific' ); ?>
+                    </a>
+                    <a href="<?php echo esc_url( mindtific_main_site_url( 'about' ) ); ?>" class="navbar-link" role="menuitem">
+                        <?php esc_html_e( 'About', 'mindtific' ); ?>
                     </a>
                     <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="navbar-link navbar-link--active" role="menuitem">
                         <?php esc_html_e( 'Blog', 'mindtific' ); ?>
                     </a>
-                    <a href="<?php echo esc_url( mindtific_main_site_url( 'philosophy' ) ); ?>" class="navbar-link" role="menuitem">
-                        <?php esc_html_e( 'Philosophy', 'mindtific' ); ?>
-                    </a>
                 </div>
 
-                <!-- Get Started Button (Desktop) -->
+                <!-- Login Button (Desktop) -->
                 <a href="https://app.mindtific.com" class="navbar-cta" target="_blank" rel="noopener noreferrer">
-                    <?php esc_html_e( 'Get Started', 'mindtific' ); ?>
+                    <?php esc_html_e( 'Login', 'mindtific' ); ?>
                 </a>
 
                 <!-- Mobile Menu Toggle -->
@@ -56,17 +62,23 @@
         <!-- Mobile Menu Overlay -->
         <div id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="<?php esc_attr_e( 'Mobile Navigation', 'mindtific' ); ?>">
             <div class="mobile-menu-content">
-                <a href="<?php echo esc_url( mindtific_main_site_url( 'methodology' ) ); ?>" class="mobile-menu-link">
-                    <?php esc_html_e( 'Methodology', 'mindtific' ); ?>
+                <a href="<?php echo esc_url( mindtific_main_site_url( 'our-approach' ) ); ?>" class="mobile-menu-link">
+                    <?php esc_html_e( 'Our Approach', 'mindtific' ); ?>
+                </a>
+                <a href="<?php echo esc_url( mindtific_main_site_url( 'how-it-works' ) ); ?>" class="mobile-menu-link">
+                    <?php esc_html_e( 'How It Works', 'mindtific' ); ?>
+                </a>
+                <a href="<?php echo esc_url( mindtific_main_site_url( 'insights' ) ); ?>" class="mobile-menu-link">
+                    <?php esc_html_e( 'Insights', 'mindtific' ); ?>
+                </a>
+                <a href="<?php echo esc_url( mindtific_main_site_url( 'about' ) ); ?>" class="mobile-menu-link">
+                    <?php esc_html_e( 'About', 'mindtific' ); ?>
                 </a>
                 <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="mobile-menu-link mobile-menu-link--active">
                     <?php esc_html_e( 'Blog', 'mindtific' ); ?>
                 </a>
-                <a href="<?php echo esc_url( mindtific_main_site_url( 'philosophy' ) ); ?>" class="mobile-menu-link">
-                    <?php esc_html_e( 'Philosophy', 'mindtific' ); ?>
-                </a>
                 <a href="https://app.mindtific.com" class="mobile-menu-cta" target="_blank" rel="noopener noreferrer">
-                    <?php esc_html_e( 'Get Started', 'mindtific' ); ?>
+                    <?php esc_html_e( 'Login', 'mindtific' ); ?>
                 </a>
             </div>
         </div>

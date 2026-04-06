@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { Heart, ArrowRight, BookOpen, AlertCircle, MessageCircle, Lightbulb, Target, Palette, Sparkles, Shield, Users } from "lucide-react";
+import { Heart, ArrowRight, BookOpen, AlertCircle, MessageCircle, Lightbulb, Target, Palette, Sparkles, Shield, Users, Brain, Zap, Eye, RefreshCw, TrendingUp, Layers } from "lucide-react";
 import { Link } from "react-router";
 
 const founderPhoto = "/founder.jpg";
@@ -27,59 +27,96 @@ const commitments = [
 
 const coachingLoop = [
   {
-    icon: BookOpen,
+    icon: Target,
     number: "1",
-    title: "Workbook activity begins",
-    description: "Your child works through a hands-on activity designed to build critical thinking.",
+    title: "Mission begins",
+    description: "Your child starts a hands-on activity — chosen based on their developmental needs and your family's values.",
     gradient: "from-[#152A6E] to-[#5B7BC4]",
   },
   {
-    icon: AlertCircle,
+    icon: Eye,
     number: "2",
-    title: "Struggle detected",
-    description: "The system identifies a productive struggle moment — your child needs guidance, not answers.",
+    title: "You observe and reflect",
+    description: "After the activity, you share what you noticed — mood, behavior, moments of struggle or connection.",
     gradient: "from-[#E8846B] to-[#F5A623]",
   },
   {
     icon: MessageCircle,
     number: "3",
-    title: "Parent gets a coaching script",
-    description: "You receive exactly what to say — personalized to your child's situation and your parenting values.",
+    title: "Coaching meets the moment",
+    description: "Based on what you observed, you receive a coaching script — personalized to the pillar, your child's mood, and your reflections.",
     gradient: "from-[#7CB98B] to-[#5A9E6F]",
   },
   {
-    icon: Sparkles,
+    icon: TrendingUp,
     number: "4",
-    title: "Breakthrough moment",
-    description: "Your child works through it with your guidance. You both grow — together.",
+    title: "Growth becomes visible",
+    description: "Each observation feeds into your child's developmental profile. Over time, you see honest trajectories — including plateaus.",
     gradient: "from-[#9333EA] to-[#E8846B]",
   },
 ];
 
 const pillars = [
   {
-    icon: Target,
-    title: "Critical Thinking",
-    description: "AI can find answers instantly. Your child needs to learn how to ask the right questions and think through problems from scratch.",
-    gradient: "from-[#152A6E] to-[#7CB98B]",
-  },
-  {
     icon: Heart,
-    title: "Handling Frustration",
-    description: "When kids struggle and push through with the right support, they build resilience. That's a skill no app can teach them directly.",
+    title: "Emotional Intelligence",
+    subDomains: "Self-Regulation, Empathy, Emotion Vocabulary, Conflict & Repair",
+    description: "Can your child name what they're feeling? Can they recover connection after a disagreement? We measure emotional skill under real conditions — not just when things are calm.",
     gradient: "from-[#E8846B] to-[#F5A623]",
   },
   {
-    icon: Lightbulb,
-    title: "Asking Good Questions",
-    description: "Our activities are designed so kids practice forming questions, not just finding answers. The coaching scripts help parents reinforce this.",
-    gradient: "from-[#7CB98B] to-[#152A6E]",
+    icon: Target,
+    title: "Critical Thinking",
+    subDomains: "Questioning Assumptions, Evaluating Evidence, Logical Reasoning, Independent Judgment",
+    description: "Does your child question instructions before following them? Can they spot when something doesn't add up? We look for thinking that challenges, not just thinking that complies.",
+    gradient: "from-[#152A6E] to-[#7CB98B]",
   },
   {
-    icon: Palette,
-    title: "Problem-Solving From Scratch",
-    description: "No multiple choice. No hints on screen. Kids work through problems with their hands, and parents guide them through the hard parts.",
+    icon: RefreshCw,
+    title: "Adaptability",
+    subDomains: "Bounce-Back Speed, Accepting Constraints, Navigating New Situations, Flexible Problem-Solving",
+    description: "How quickly does your child shift from frustration to problem-solving when the rules change? We measure resilience when things break — not when everything goes smoothly.",
+    gradient: "from-[#7CB98B] to-[#5A9E6F]",
+  },
+  {
+    icon: Lightbulb,
+    title: "Creativity",
+    subDomains: "Generating Ideas, Combining Concepts, Thriving Under Limits, Originality",
+    description: "Do limitations spark your child's imagination or stall it? We track creative capacity under real constraints — because true creativity doesn't need a blank canvas.",
     gradient: "from-[#9333EA] to-[#E8846B]",
+  },
+];
+
+const sciencePrinciples = [
+  {
+    icon: Layers,
+    title: "Scaffolded Challenge",
+    description: "Activities are matched to your child's current ability — not too easy, not overwhelming. As they grow, the challenge grows with them. This is how lasting skill development works: just beyond reach, with support.",
+  },
+  {
+    icon: Zap,
+    title: "Measurement Under Disruption",
+    description: "We don't measure how your child performs when everything goes smoothly. We measure what happens when the plan breaks — when rules change, resources disappear, or something unexpected happens. That's where real growth shows.",
+  },
+  {
+    icon: Eye,
+    title: "Observation-Based Assessment",
+    description: "No standardized tests. No child-facing screens scoring answers. Instead, you observe your child's real behavior across everyday situations, and those observations build a developmental picture over time.",
+  },
+  {
+    icon: TrendingUp,
+    title: "Honest Progress",
+    description: "Scores can go up and down. Plateaus are normal and visible. We show you your child's actual trajectory, not an artificially upward curve. Because honest data builds better parenting instincts than flattering data.",
+  },
+  {
+    icon: RefreshCw,
+    title: "Transfer Over Performance",
+    description: "A mission that goes well matters less than whether your child's behavior changes at the playground, at school, or at the dinner table. We check for real-world transfer — not just in-app success.",
+  },
+  {
+    icon: Brain,
+    title: "Parent as Practitioner",
+    description: "You're not following a script blindly. The coaching adapts to what you observe, what you feel, and how your child is showing up that day. Over time, you internalize the patterns — the app becomes less necessary, not more.",
   },
 ];
 
@@ -94,13 +131,13 @@ const values = [
     icon: "🌱",
     title: "Growth Over Perfection",
     description: "Every child develops at their own pace, and that's beautiful.",
-    behavior: "Progress tracking shows growth trajectories, never rankings or comparisons.",
+    behavior: "Progress tracking shows honest trajectories — including plateaus — never rankings.",
   },
   {
     icon: "🤲",
     title: "Tactile Over Digital",
     description: "Physical activities create lasting neural connections and cherished memories.",
-    behavior: "Workbooks are hands-on by design. The app coaches you, not your child.",
+    behavior: "Missions are hands-on by design. The app coaches you, not your child.",
   },
   {
     icon: "🔒",
@@ -118,7 +155,7 @@ const values = [
     icon: "🫱🏽‍🫲🏻",
     title: "Partnership Over Platform",
     description: "We're here to support your intuition and walk alongside your family's journey.",
-    behavior: "Curiosity Circles connect you with real parents, not content feeds.",
+    behavior: "Coaching adapts to your reflections and observations — it learns from you, not just about your child.",
   },
 ];
 
@@ -143,12 +180,12 @@ export function OurApproachPage() {
             </motion.div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#2D3436] leading-tight mb-6 max-w-4xl mx-auto">
-              Coaching that starts from your values, delivers in the moment, and{" "}
-              <span className="text-[#E8846B]">shows the growth.</span>
+              Coaching that starts from your values, measures what matters, and{" "}
+              <span className="text-[#E8846B]">shows the honest truth.</span>
             </h1>
 
             <p className="text-lg md:text-xl text-[#6B7280] max-w-2xl mx-auto leading-relaxed">
-              We believe parents are the most powerful force in a child's development. Our approach equips you with the right words at the right time.
+              We believe parents are the most powerful force in a child's development. Our approach equips you with the right words at the right time — and tracks growth the way it actually happens.
             </p>
           </motion.div>
         </div>
@@ -191,8 +228,49 @@ export function OurApproachPage() {
         </div>
       </section>
 
-      {/* The Coaching Loop */}
+      {/* The Four Pillars */}
       <section className="py-16 md:py-24 bg-[#FDFBF7]">
+        <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center mb-12 md:mb-16"
+          >
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D3436] mb-4">
+              Four Pillars of Development
+            </h2>
+            <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
+              We track growth across four core pillars — each broken into four sub-domains — giving you a 360° view of your child's development where it matters most.
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+            {pillars.map((pillar, index) => (
+              <motion.div
+                key={pillar.title}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.1, duration: 0.5 }}
+                whileHover={{ y: -4 }}
+                className="bg-white rounded-[20px] p-8 lg:p-10"
+                style={{ boxShadow: 'var(--shadow-card)' }}
+              >
+                <div className={`inline-flex w-14 h-14 items-center justify-center rounded-2xl bg-gradient-to-br ${pillar.gradient} mb-6`}>
+                  <pillar.icon className="w-7 h-7 text-white" strokeWidth={2} />
+                </div>
+                <h3 className="text-xl md:text-2xl font-semibold text-[#2D3436] mb-2">{pillar.title}</h3>
+                <p className="text-sm text-[#E8846B] font-medium mb-3">{pillar.subDomains}</p>
+                <p className="text-[#6B7280] leading-relaxed">{pillar.description}</p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* The Coaching Loop */}
+      <section className="py-16 md:py-24 bg-white">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -204,7 +282,7 @@ export function OurApproachPage() {
               The Coaching Loop
             </h2>
             <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
-              Every breakthrough follows the same pattern — struggle, support, discovery.
+              Every session follows the same pattern — activity, observation, coaching, growth.
             </p>
           </motion.div>
 
@@ -216,7 +294,7 @@ export function OurApproachPage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.15, duration: 0.5 }}
-                className="relative bg-white rounded-[20px] p-8"
+                className="relative bg-[#FDFBF7] rounded-[20px] p-8"
                 style={{ boxShadow: 'var(--shadow-card)' }}
               >
                 <div className="absolute -top-4 -left-4 w-10 h-10 rounded-xl bg-white border-2 border-[#E8ECF4] flex items-center justify-center shadow-md">
@@ -233,8 +311,8 @@ export function OurApproachPage() {
         </div>
       </section>
 
-      {/* The Four Skills */}
-      <section className="py-16 md:py-24 bg-white">
+      {/* Grounded in Developmental Science */}
+      <section className="py-16 md:py-24 bg-[#FDFBF7]">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -243,66 +321,71 @@ export function OurApproachPage() {
             className="text-center mb-12 md:mb-16"
           >
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D3436] mb-4">
-              The Skills AI Can't Replace
+              Grounded in Developmental Science
             </h2>
-            <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
-              AI can code, write, and answer questions. These are the skills your child actually needs to develop.
+            <p className="text-lg text-[#6B7280] max-w-3xl mx-auto">
+              Our approach synthesizes decades of research in developmental psychology, cognitive science, and learning theory into a system that works for real families in real moments.
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-            {pillars.map((pillar, index) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+            {sciencePrinciples.map((principle, index) => (
               <motion.div
-                key={pillar.title}
+                key={principle.title}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1, duration: 0.5 }}
-                whileHover={{ y: -4 }}
-                className="bg-[#FDFBF7] rounded-[20px] p-8 lg:p-10"
+                className="bg-white rounded-[20px] p-8"
                 style={{ boxShadow: 'var(--shadow-card)' }}
               >
-                <div className={`inline-flex w-14 h-14 items-center justify-center rounded-2xl bg-gradient-to-br ${pillar.gradient} mb-6`}>
-                  <pillar.icon className="w-7 h-7 text-white" strokeWidth={2} />
+                <div className="inline-flex w-12 h-12 items-center justify-center rounded-xl bg-gradient-to-br from-[#152A6E] to-[#2E4A8E] mb-5">
+                  <principle.icon className="w-6 h-6 text-white" strokeWidth={2} />
                 </div>
-                <h3 className="text-xl md:text-2xl font-semibold text-[#2D3436] mb-3">{pillar.title}</h3>
-                <p className="text-[#6B7280] leading-relaxed">{pillar.description}</p>
+                <h3 className="text-lg font-bold text-[#2D3436] mb-3">{principle.title}</h3>
+                <p className="text-sm text-[#6B7280] leading-relaxed">{principle.description}</p>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* The Science Behind It */}
-      <section className="py-16 md:py-24 bg-[#FDFBF7]">
+      {/* The Assessment System */}
+      <section className="py-16 md:py-24 bg-white">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="bg-white rounded-[30px] p-8 md:p-12"
+            className="bg-[#FDFBF7] rounded-[30px] p-8 md:p-12"
             style={{ boxShadow: 'var(--shadow-card)' }}
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-[#2D3436] mb-8">
-              The Science Behind It
+            <h2 className="text-3xl md:text-4xl font-bold text-[#2D3436] mb-4">
+              How We Measure Growth
             </h2>
+            <p className="text-lg text-[#6B7280] max-w-3xl mb-10">
+              No one-time test. No child-facing quizzes. Our assessment unfolds naturally over the first week and deepens with every session.
+            </p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {[
                 {
-                  stat: "60%",
-                  title: "Deeper Retention",
-                  description: "Studies show mixed-media learning increases retention by 60% compared to screens alone.",
+                  step: "Phase 1",
+                  title: "Diagnostic",
+                  description: "A quick assessment when you create your child's profile — 5 questions per pillar, age-adapted. Gives us an initial read on where to focus.",
+                  stat: "20 questions",
                 },
                 {
-                  stat: "3x",
-                  title: "Parent Involvement Impact",
-                  description: "Children with actively involved parents show 3x faster developmental progress in key cognitive domains.",
+                  step: "Phase 2",
+                  title: "Baseline",
+                  description: "Over four short sessions across your first week, we build a detailed baseline across all 16 sub-domains. This sets the foundation for tracking real change.",
+                  stat: "4 sessions",
                 },
                 {
-                  stat: "6",
-                  title: "Developmental Domains",
-                  description: "We track growth across cognitive, emotional, social, creative, physical, and linguistic domains.",
+                  step: "Phase 3",
+                  title: "Ongoing Observation",
+                  description: "After missions, you answer brief observation questions about what you noticed. These feed into a weighted system that reflects recent behavior — not a single snapshot.",
+                  stat: "Continuous",
                 },
               ].map((item, index) => (
                 <motion.div
@@ -311,8 +394,10 @@ export function OurApproachPage() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1, duration: 0.5 }}
+                  className="relative"
                 >
-                  <div className="text-4xl font-bold text-[#152A6E] mb-2">{item.stat}</div>
+                  <div className="text-sm font-bold text-[#E8846B] mb-2">{item.step}</div>
+                  <div className="text-3xl font-bold text-[#152A6E] mb-2">{item.stat}</div>
                   <h3 className="text-lg font-bold text-[#2D3436] mb-2">{item.title}</h3>
                   <p className="text-sm text-[#6B7280] leading-relaxed">{item.description}</p>
                 </motion.div>
@@ -323,7 +408,7 @@ export function OurApproachPage() {
       </section>
 
       {/* Six Values in Practice */}
-      <section className="py-16 md:py-24 bg-white">
+      <section className="py-16 md:py-24 bg-[#FDFBF7]">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -347,7 +432,7 @@ export function OurApproachPage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="bg-[#FDFBF7] rounded-[24px] p-8 hover:shadow-lg transition-shadow"
+                className="bg-white rounded-[24px] p-8 hover:shadow-lg transition-shadow"
               >
                 <div className="text-5xl mb-4">{value.icon}</div>
                 <h3 className="text-xl font-bold text-[#2D3436] mb-3">{value.title}</h3>
@@ -362,7 +447,7 @@ export function OurApproachPage() {
       </section>
 
       {/* Founder Story Preview */}
-      <section className="py-16 md:py-24 bg-[#FDFBF7]">
+      <section className="py-16 md:py-24 bg-white">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <motion.div
