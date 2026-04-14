@@ -2,6 +2,7 @@ import { motion } from "motion/react";
 import { ArrowRight, Smartphone, Compass, Award, Calendar, Users, Camera, BarChart3, Sparkles, Gamepad2, Wind, Layers } from "lucide-react";
 import { useState } from "react";
 import { SignUpDialog } from "@/app/components/SignUpDialog";
+import { AppShowcaseSection } from "@/app/components/home/AppShowcaseSection";
 
 const timeline = [
   {
@@ -166,8 +167,11 @@ export function HowItWorksPage() {
         </div>
       </section>
 
+      {/* App Showcase */}
+      <AppShowcaseSection />
+
       {/* Product Deep-Dive */}
-      <section className="py-16 md:py-24 bg-[#FDFBF7]">
+      <section className="py-16 md:py-24 bg-white">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
