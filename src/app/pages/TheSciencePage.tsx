@@ -546,8 +546,8 @@ export function TheSciencePage() {
                   background: `linear-gradient(135deg, ${card.gradient.replace("from-[", "").replace("] to-[", ", ").replace("]", "")})`,
                 }}
               >
-                <card.icon className="w-10 h-10 mb-5 opacity-80" />
-                <h3 className="text-xl font-bold mb-3">{card.title}</h3>
+                <card.icon className="w-10 h-10 mb-5 text-white opacity-80" />
+                <h3 className="text-xl font-bold mb-3 text-white">{card.title}</h3>
                 <p className="text-white/80 text-sm leading-relaxed">
                   {card.description}
                 </p>
