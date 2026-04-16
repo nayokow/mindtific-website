@@ -133,6 +133,7 @@ All design tokens are defined in `src/styles/theme.css` (React) and duplicated a
 | `/` | HomePage |
 | `/our-approach` | OurApproachPage (merged methodology + philosophy) |
 | `/how-it-works` | HowItWorksPage |
+| `/the-science` | TheSciencePage (algorithm explainability — consumer-facing, no secret sauce) |
 | `/quiz` | PhilosophyQuizPage (primary conversion funnel) |
 | `/about` | AboutPage (founder story) |
 | `/insights` | InsightsPage (blog listing) |

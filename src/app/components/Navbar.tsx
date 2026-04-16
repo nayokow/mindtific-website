@@ -1,8 +1,74 @@
 import { Link } from "react-router";
-import { motion } from "motion/react";
-import { Menu, X } from "lucide-react";
-import { useState } from "react";
+import { motion, AnimatePresence } from "motion/react";
+import { Menu, X, ChevronDown } from "lucide-react";
+import { useState, useRef } from "react";
 import { SignUpDialog } from "@/app/components/SignUpDialog";
+
+function ApproachDropdown() {
+  const [open, setOpen] = useState(false);
+  const timeout = useRef<ReturnType<typeof setTimeout>>(null);
+
+  const enter = () => {
+    if (timeout.current) clearTimeout(timeout.current);
+    setOpen(true);
+  };
+  const leave = () => {
+    timeout.current = setTimeout(() => setOpen(false), 150);
+  };
+
+  return (
+    <div className="relative" onMouseEnter={enter} onMouseLeave={leave}>
+      <button className="flex items-center gap-1 text-[#6B7280] hover:text-[#152A6E] transition-colors text-sm font-medium cursor-pointer">
+        Our Approach
+        <motion.span animate={{ rotate: open ? 180 : 0 }} transition={{ duration: 0.2 }}>
+          <ChevronDown className="w-3.5 h-3.5" />
+        </motion.span>
+      </button>
+
+      <AnimatePresence>
+        {open && (
+          <motion.div
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 8 }}
+            transition={{ duration: 0.2, ease: "easeOut" }}
+            className="absolute top-full left-1/2 -translate-x-1/2 pt-3"
+          >
+            <div
+              className="bg-white rounded-2xl py-2 min-w-[200px] border border-[#E8ECF4]"
+              style={{ boxShadow: "var(--shadow-modal)" }}
+            >
+              <Link
+                to="/our-approach"
+                className="flex items-start gap-3 px-4 py-3 hover:bg-[#FDFBF7] transition-colors rounded-xl mx-1"
+              >
+                <div className="w-8 h-8 rounded-lg bg-[#E8ECF4] flex items-center justify-center shrink-0 mt-0.5">
+                  <span className="text-xs font-bold text-[#152A6E]">M</span>
+                </div>
+                <div>
+                  <span className="text-sm font-semibold text-[#2D3436] block">Methodology</span>
+                  <span className="text-xs text-[#9CA3AF]">Philosophy & coaching principles</span>
+                </div>
+              </Link>
+              <Link
+                to="/the-science"
+                className="flex items-start gap-3 px-4 py-3 hover:bg-[#FDFBF7] transition-colors rounded-xl mx-1"
+              >
+                <div className="w-8 h-8 rounded-lg bg-[#F3E8FF] flex items-center justify-center shrink-0 mt-0.5">
+                  <span className="text-xs font-bold text-[#9333EA]">S</span>
+                </div>
+                <div>
+                  <span className="text-sm font-semibold text-[#2D3436] block">The Science</span>
+                  <span className="text-xs text-[#9CA3AF]">How our learning system works</span>
+                </div>
+              </Link>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+}
 
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -24,12 +90,7 @@ export function Navbar() {
 
           {/* Center Links - Desktop Only */}
           <div className="hidden md:flex items-center gap-8 lg:gap-12">
-            <Link
-              to="/our-approach"
-              className="text-[#6B7280] hover:text-[#152A6E] transition-colors text-sm font-medium"
-            >
-              Our Approach
-            </Link>
+            <ApproachDropdown />
             <Link
               to="/how-it-works"
               className="text-[#6B7280] hover:text-[#152A6E] transition-colors text-sm font-medium"
@@ -101,6 +162,13 @@ export function Navbar() {
               className="text-[#152A6E] hover:text-[#2E4A8E] transition-colors text-2xl font-semibold"
             >
               Our Approach
+            </Link>
+            <Link
+              to="/the-science"
+              onClick={() => setMobileMenuOpen(false)}
+              className="text-[#9333EA] hover:text-[#7928CA] transition-colors text-lg font-medium pl-4"
+            >
+              The Science
             </Link>
             <Link
               to="/how-it-works"

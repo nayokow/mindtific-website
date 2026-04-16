@@ -35,6 +35,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link to="/the-science" onClick={scrollToTop} className="text-white/70 hover:text-white transition-colors text-sm">
+                  The Science
+                </Link>
+              </li>
+              <li>
                 <a href="/insights" className="text-white/70 hover:text-white transition-colors text-sm">
                   Insights
                 </a>

@@ -8,6 +8,7 @@ import { AboutPage } from "@/app/pages/AboutPage";
 import { InsightsPage } from "@/app/pages/InsightsPage";
 import { TermsOfServicePage } from "@/app/pages/TermsOfServicePage";
 import { PrivacyPolicyPage } from "@/app/pages/PrivacyPolicyPage";
+import { TheSciencePage } from "@/app/pages/TheSciencePage";
 
 export const router = createBrowserRouter([
   {
@@ -17,6 +18,7 @@ export const router = createBrowserRouter([
       { index: true, Component: HomePage },
       { path: "our-approach", Component: OurApproachPage },
       { path: "how-it-works", Component: HowItWorksPage },
+      { path: "the-science", Component: TheSciencePage },
       { path: "quiz", Component: PhilosophyQuizPage },
       { path: "about", Component: AboutPage },
       { path: "insights", Component: InsightsPage },
