@@ -1,6 +1,5 @@
 import { motion } from "motion/react";
-import { Quote, ArrowRight } from "lucide-react";
-import { Link } from "react-router";
+import { Quote } from "lucide-react";
 
 const testimonials = [
   {
@@ -79,7 +78,7 @@ export function SocialProofSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="bg-white rounded-[24px] p-8 md:p-12 mb-12"
+          className="bg-white rounded-[24px] p-8 md:p-12"
           style={{ boxShadow: 'var(--shadow-card)' }}
         >
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
@@ -98,33 +97,6 @@ export function SocialProofSection() {
               </motion.div>
             ))}
           </div>
-        </motion.div>
-
-        {/* Archetype teaser */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="bg-gradient-to-br from-[#E8ECF4] to-[#E8F5E9] rounded-[24px] p-8 md:p-12 text-center"
-        >
-          <h3 className="text-2xl md:text-3xl font-bold text-[#2D3436] mb-3">
-            32% of Mindtific parents are Explorers — what are you?
-          </h3>
-          <p className="text-lg text-[#6B7280] mb-6 max-w-2xl mx-auto">
-            Discover your parenting philosophy and get coaching personalized to your values.
-          </p>
-          <Link to="/quiz">
-            <motion.button
-              whileHover={{ scale: 1.02, y: -2 }}
-              whileTap={{ scale: 0.98 }}
-              className="bg-[#E8846B] text-white px-8 py-4 rounded-2xl font-semibold hover:bg-[#D67358] transition-all inline-flex items-center gap-2"
-              style={{ boxShadow: '0 8px 24px rgba(232, 132, 107, 0.3)' }}
-            >
-              Discover Your Style
-              <ArrowRight className="w-5 h-5" />
-            </motion.button>
-          </Link>
         </motion.div>
       </div>
     </section>
