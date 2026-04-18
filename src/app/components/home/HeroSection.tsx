@@ -2,6 +2,7 @@ import { motion } from "motion/react";
 import { Heart, BarChart3, Fingerprint, ArrowRight, Smartphone } from "lucide-react";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { Link } from "react-router";
+import { AppStoreBadge, APP_STORE_QR_URL } from "@/app/components/AppStoreBadge";
 
 export function HeroSection() {
   return (
@@ -57,6 +58,27 @@ export function HeroSection() {
                 </motion.button>
               </Link>
             </div>
+
+            {/* App Store download */}
+            <motion.div
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.4, duration: 0.5 }}
+              className="flex items-center gap-5 pt-2"
+            >
+              <AppStoreBadge size="md" />
+              <div className="hidden md:flex items-center gap-3">
+                <img
+                  src={APP_STORE_QR_URL}
+                  alt="QR code to download Mindtific on the App Store"
+                  className="w-20 h-20 rounded-lg border border-[#E8ECF4]"
+                />
+                <div>
+                  <div className="text-xs font-semibold text-[#2D3436]">Scan to download</div>
+                  <div className="text-xs text-[#6B7280]">Free · iOS</div>
+                </div>
+              </div>
+            </motion.div>
 
             {/* Key differentiators */}
             <div className="flex items-center gap-6 pt-6 flex-wrap">

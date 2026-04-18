@@ -113,9 +113,24 @@ export function SignUpDialog({ children, onSuccess }: SignUpDialogProps) {
               </h3>
               <p className="text-[#6B7280] text-sm leading-relaxed max-w-xs">
                 {alreadySignedUp
-                  ? "We already have your email. We'll notify you as soon as the app is ready for download."
-                  : "Thanks for signing up! We'll email you as soon as the Mindtific app is ready for download."}
+                  ? "We already have your email. You'll get our latest parenting insights and updates."
+                  : "You're in! We'll send you parenting insights and updates."}
               </p>
+              <a
+                href="https://apps.apple.com/us/app/mindtific-parenting-os/id6761089282"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex items-center gap-2.5 bg-black text-white px-5 py-3 rounded-xl hover:bg-neutral-800 transition-colors"
+                aria-label="Download Mindtific on the App Store"
+              >
+                <svg viewBox="0 0 24 24" className="w-6 h-6 flex-shrink-0" fill="white">
+                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+                </svg>
+                <div className="text-left">
+                  <div className="text-[9px] leading-none mb-0.5 opacity-80">Download on the</div>
+                  <div className="text-sm font-semibold leading-none">App Store</div>
+                </div>
+              </a>
               <button
                 onClick={() => handleOpenChange(false)}
                 className="mt-6 text-[#152A6E] font-semibold text-sm hover:text-[#2E4A8E] transition-colors cursor-pointer"
@@ -133,10 +148,10 @@ export function SignUpDialog({ children, onSuccess }: SignUpDialogProps) {
             >
               <DialogHeader className="text-center mb-6">
                 <DialogTitle className="text-2xl font-bold text-[#152A6E]">
-                  Get Early Access
+                  Get Parenting Updates
                 </DialogTitle>
                 <DialogDescription className="text-[#6B7280] text-sm mt-2">
-                  Be the first to know when the Mindtific app launches. We'll send you a download link as soon as it's ready.
+                  Get parenting insights and updates from Mindtific. The app is live — download it free on iOS.
                 </DialogDescription>
               </DialogHeader>
               <form onSubmit={handleSubmit} className="space-y-4">

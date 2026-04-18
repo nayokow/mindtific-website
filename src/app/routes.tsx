@@ -9,6 +9,7 @@ import { InsightsPage } from "@/app/pages/InsightsPage";
 import { TermsOfServicePage } from "@/app/pages/TermsOfServicePage";
 import { PrivacyPolicyPage } from "@/app/pages/PrivacyPolicyPage";
 import { TheSciencePage } from "@/app/pages/TheSciencePage";
+import { DownloadPage } from "@/app/pages/DownloadPage";
 
 export const router = createBrowserRouter([
   {
@@ -24,6 +25,7 @@ export const router = createBrowserRouter([
       { path: "insights", Component: InsightsPage },
       { path: "terms-of-service", Component: TermsOfServicePage },
       { path: "privacy-policy", Component: PrivacyPolicyPage },
+      { path: "download", Component: DownloadPage },
       // Redirects for old routes
       { path: "methodology", element: <Navigate to="/our-approach" replace /> },
       { path: "philosophy", element: <Navigate to="/our-approach" replace /> },

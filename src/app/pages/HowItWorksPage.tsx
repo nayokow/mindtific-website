@@ -1,7 +1,7 @@
 import { motion } from "motion/react";
 import { ArrowRight, Smartphone, Compass, Award, Calendar, Users, Camera, BarChart3, Sparkles, Gamepad2, Wind, Layers } from "lucide-react";
 import { useState } from "react";
-import { SignUpDialog } from "@/app/components/SignUpDialog";
+import { AppStoreBadge } from "@/app/components/AppStoreBadge";
 import { AppShowcaseSection } from "@/app/components/home/AppShowcaseSection";
 
 const timeline = [
@@ -279,17 +279,7 @@ export function HowItWorksPage() {
               <p className="text-lg md:text-xl text-white/80 mb-10 max-w-2xl mx-auto">
                 Join families who are building confidence, connection, and curiosity — one coaching moment at a time.
               </p>
-              <SignUpDialog>
-                <motion.button
-                  whileHover={{ scale: 1.05, y: -2 }}
-                  whileTap={{ scale: 0.95 }}
-                  className="bg-[#E8846B] text-white px-10 py-4 rounded-2xl font-semibold hover:bg-[#D67358] transition-all inline-flex items-center gap-2 text-lg cursor-pointer"
-                  style={{ boxShadow: '0 8px 24px rgba(232, 132, 107, 0.3)' }}
-                >
-                  Join the Waitlist
-                  <ArrowRight className="w-5 h-5" />
-                </motion.button>
-              </SignUpDialog>
+              <AppStoreBadge size="lg" />
             </div>
           </motion.div>
         </div>

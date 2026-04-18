@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 import { Link } from "react-router";
-import { SignUpDialog } from "@/app/components/SignUpDialog";
+import { AppStoreBadge } from "@/app/components/AppStoreBadge";
 
 /* ───────── Data ───────── */
 
@@ -703,19 +703,7 @@ export function TheSciencePage() {
               grow in ways you can measure and trust.
             </p>
 
-            <SignUpDialog>
-              <motion.button
-                whileHover={{ scale: 1.04, y: -2 }}
-                whileTap={{ scale: 0.96 }}
-                className="bg-[#E8846B] text-white px-8 py-4 rounded-2xl font-semibold text-base inline-flex items-center gap-2 cursor-pointer relative z-10"
-                style={{
-                  boxShadow: "0 4px 14px rgba(232, 132, 107, 0.4)",
-                }}
-              >
-                Get Started
-                <ArrowRight className="w-5 h-5" />
-              </motion.button>
-            </SignUpDialog>
+            <AppStoreBadge size="lg" className="relative z-10" />
           </motion.div>
         </div>
       </section>

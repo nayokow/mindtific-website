@@ -1,8 +1,7 @@
 import { Link } from "react-router";
 import { motion, AnimatePresence } from "motion/react";
-import { Menu, X, ChevronDown } from "lucide-react";
+import { Menu, X, ChevronDown, Download } from "lucide-react";
 import { useState, useRef } from "react";
-import { SignUpDialog } from "@/app/components/SignUpDialog";
 
 function ApproachDropdown() {
   const [open, setOpen] = useState(false);
@@ -117,17 +116,18 @@ export function Navbar() {
             </a>
           </div>
 
-          {/* Sign Up Button - Desktop */}
-          <SignUpDialog>
+          {/* Download Button - Desktop */}
+          <Link to="/download">
             <motion.button
               whileHover={{ scale: 1.02, y: -1 }}
               whileTap={{ scale: 0.98 }}
-              className="hidden md:block bg-[#152A6E] text-white px-6 py-3 rounded-2xl hover:bg-[#2E4A8E] transition-all font-semibold text-sm cursor-pointer"
+              className="hidden md:inline-flex items-center gap-2 bg-[#152A6E] text-white px-6 py-3 rounded-2xl hover:bg-[#2E4A8E] transition-all font-semibold text-sm cursor-pointer"
               style={{ boxShadow: 'var(--shadow-button)' }}
             >
-              Sign Up
+              <Download className="w-4 h-4" />
+              Download App
             </motion.button>
-          </SignUpDialog>
+          </Link>
 
           {/* Mobile Menu Button */}
           <button
@@ -198,15 +198,20 @@ export function Navbar() {
             >
               Blog
             </a>
-            <SignUpDialog onSuccess={() => setMobileMenuOpen(false)}>
+            <Link
+              to="/download"
+              onClick={() => setMobileMenuOpen(false)}
+              className="mt-8 w-full max-w-xs"
+            >
               <motion.button
                 whileTap={{ scale: 0.95 }}
-                className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl hover:bg-[#2E4A8E] transition-all font-semibold mt-8 w-full max-w-xs cursor-pointer"
+                className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl hover:bg-[#2E4A8E] transition-all font-semibold w-full inline-flex items-center justify-center gap-2 cursor-pointer"
                 style={{ boxShadow: 'var(--shadow-button)' }}
               >
-                Sign Up
+                <Download className="w-5 h-5" />
+                Download App
               </motion.button>
-            </SignUpDialog>
+            </Link>
           </div>
         </motion.div>
       )}
