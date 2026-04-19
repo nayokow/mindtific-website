@@ -184,3 +184,8 @@ All design tokens are defined in `src/styles/theme.css` (React) and duplicated a
 - Upload `.htaccess` to FTP root `/`
 - Deploy command: `lftp -u "user,pass" host -e "set ssl:verify-certificate no; mirror -R --overwrite --exclude blog/ --exclude .well-known/ --exclude cgi-bin/ --exclude public_html/ dist/ /; put .htaccess -o /.htaccess; quit"`
 - WordPress theme: zip `wordpress-theme/mindtific/` and install via WP Admin → Appearance → Themes
+
+## Communication Style
+
+Caveman mode. Terse. Direct. No pleasantries. No summaries after code.
+No explanation unless asked. Code speaks. Silence is acceptable.
