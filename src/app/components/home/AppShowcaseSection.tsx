@@ -37,7 +37,7 @@ const appScreens = [
     alt: "Progress dashboard showing quality time stats, skill insights, and weekly chart",
     headline: "See honest growth over time",
     description:
-      "Track development across four pillars. Real trajectories, including plateaus — not just highlights. Your effort is visible.",
+      "Track development across five pillars. Real trajectories, including plateaus — not just highlights. Your effort is visible.",
   },
   {
     id: "history",

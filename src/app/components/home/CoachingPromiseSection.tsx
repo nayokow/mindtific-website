@@ -18,7 +18,7 @@ const promises = [
   {
     icon: TrendingUp,
     when: "When you wonder if it's working",
-    promise: "You'll see honest growth across four developmental pillars and 16 sub-domains — including plateaus, not just highlights.",
+    promise: "You'll see honest growth across five developmental pillars and 20 sub-domains — including plateaus, not just highlights.",
     gradient: "from-[#7CB98B] to-[#5A9E6F]",
   },
   {

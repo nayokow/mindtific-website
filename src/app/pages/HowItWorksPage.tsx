@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { ArrowRight, Smartphone, Compass, Award, Calendar, Users, Camera, BarChart3, Sparkles, Gamepad2, Wind, Layers } from "lucide-react";
+import { ArrowRight, Smartphone, Compass, Award, Calendar, Users, Camera, BarChart3, Sparkles, Gamepad2, Wind, Layers, MessageSquareQuote, Map, Zap } from "lucide-react";
 import { useState } from "react";
 import { AppStoreBadge } from "@/app/components/AppStoreBadge";
 import { AppShowcaseSection } from "@/app/components/home/AppShowcaseSection";
@@ -12,7 +12,7 @@ const timeline = [
     steps: [
       "Download the app and create your family profile",
       "Take the philosophy quiz to discover your parenting style",
-      "Complete a quick 20-question diagnostic to understand your child's starting point",
+      "Complete a short diagnostic to understand your child's starting point across all five pillars",
       "Receive your first mission — personalized to your child's needs and your values",
     ],
   },
@@ -21,7 +21,7 @@ const timeline = [
     icon: Compass,
     gradient: "from-[#E8846B] to-[#F5A623]",
     steps: [
-      "Build your child's baseline across 16 developmental sub-domains over four short sessions",
+      "Build your child's baseline across 20 developmental sub-domains over four short sessions",
       "Experience your first coaching script after a mission — tailored to what you observed",
       "Start the habit of observe, reflect, coach — 5 to 15 minutes a day",
       "See your child's initial developmental profile take shape",
@@ -34,7 +34,7 @@ const timeline = [
     steps: [
       "Weekly Bond missions — deeper activities designed for weekend quality time",
       "Earn badges for consistency and developmental breakthroughs",
-      "See honest progress across four pillars on your dashboard — including plateaus",
+      "See honest progress across five pillars on your dashboard — including plateaus",
       "Capture breakthrough moments with photos and coaching context",
     ],
   },
@@ -46,7 +46,7 @@ const timeline = [
       "Unlock growth insights as observations accumulate — real patterns, not platitudes",
       "Join a Curiosity Circle of parents with shared values and real accountability",
       "Seasonal challenges that grow with your child's developmental stage",
-      "Year-in-review showing your family's growth story across all four pillars",
+      "Year-in-review showing your family's growth story across all five pillars",
     ],
   },
 ];
@@ -65,12 +65,12 @@ const features = [
   {
     title: "Progress Dashboard",
     icon: BarChart3,
-    description: "Track growth across Emotional Intelligence, Critical Thinking, Adaptability, and Creativity — each with four sub-domains. Scores reflect recent behavior through weighted observations, and they can go up or down. Honest data, not flattering curves.",
+    description: "Track growth across all five pillars — Emotional Intelligence, Critical Thinking, Adaptability, Creativity, and Focus & Persistence — each with four sub-domains. Scores reflect recent behavior and can go up or down. Honest data, not flattering curves.",
   },
   {
     title: "Badge System",
     icon: Award,
-    description: "Earn badges for consistency (weekly streaks), growth (reaching new skill tiers), and cross-pillar development. Badges celebrate your parenting practice and your child's real progress — not perfection.",
+    description: "Earn badges for consistency (weekly streaks), growth (reaching new skill tiers), and cross-pillar development. Parent growth tiers run from Seed to Fruiting — marking your practice, not just your child's progress.",
   },
   {
     title: "Photo Reflections",
@@ -81,6 +81,21 @@ const features = [
     title: "Curiosity Circles",
     icon: Users,
     description: "Small groups of parents with shared values, monthly goals, and an Activity Wall. Real community and accountability — not a content feed or comparison engine.",
+  },
+  {
+    title: "Tiny Moments",
+    icon: Zap,
+    description: "Quick 3-minute micro-activities for everyday situations — waiting rooms, car rides, grocery lines. Every moment is an opportunity for a small developmental win.",
+  },
+  {
+    title: "Kid Quote Journal",
+    icon: MessageSquareQuote,
+    description: "Capture the things your child says that reveal how they're thinking. These quotes become a searchable record of how their mind is growing — and make beautiful memories.",
+  },
+  {
+    title: "Family Compass",
+    icon: Map,
+    description: "A living document of your family's values, mission, and parenting intentions. Keeps both parents aligned and gives your child a clear sense of who your family is.",
   },
 ];
 

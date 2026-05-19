@@ -44,7 +44,7 @@ const coachingLoop = [
     icon: MessageCircle,
     number: "3",
     title: "Coaching meets the moment",
-    description: "Based on what you observed, you receive a coaching script — personalized to the pillar, your child's mood, and your reflections.",
+    description: "Based on what you observed, the system matches your signals — pillar, mood, and reflection — to a coaching script designed for this exact moment.",
     gradient: "from-[#7CB98B] to-[#5A9E6F]",
   },
   {
@@ -84,6 +84,13 @@ const pillars = [
     subDomains: "Generating Ideas, Combining Concepts, Thriving Under Limits, Originality",
     description: "Do limitations spark your child's imagination or stall it? We track creative capacity under real constraints — because true creativity doesn't need a blank canvas.",
     gradient: "from-[#9333EA] to-[#E8846B]",
+  },
+  {
+    icon: Zap,
+    title: "Focus & Persistence",
+    subDomains: "Sustained Attention, Effort After Failure, Resisting Distraction, Task Completion",
+    description: "Can your child stay with a hard task when it stops being fun? We measure the ability to sustain effort, resist distraction, and return after giving up — the skill behind every other skill.",
+    gradient: "from-[#F5A623] to-[#E8846B]",
   },
 ];
 
@@ -143,7 +150,7 @@ const values = [
     icon: "🔒",
     title: "Privacy Over Profit",
     description: "Your family's moments are sacred. Your child's data belongs to you, period.",
-    behavior: "All data processing happens locally. We never sell or share family data.",
+    behavior: "We never sell or share family data. Your child's observations stay in your account, full stop.",
   },
   {
     icon: "🧠",
@@ -228,7 +235,7 @@ export function OurApproachPage() {
         </div>
       </section>
 
-      {/* The Four Pillars */}
+      {/* The Five Pillars */}
       <section className="py-16 md:py-24 bg-[#FDFBF7]">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
           <motion.div
@@ -238,10 +245,10 @@ export function OurApproachPage() {
             className="text-center mb-12 md:mb-16"
           >
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D3436] mb-4">
-              Four Pillars of Development
+              Five Pillars of Development
             </h2>
             <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
-              We track growth across four core pillars — each broken into four sub-domains — giving you a 360° view of your child's development where it matters most.
+              We track growth across five core pillars — each broken into four sub-domains — giving you a 360° view of your child's development where it matters most.
             </p>
           </motion.div>
 
@@ -372,13 +379,13 @@ export function OurApproachPage() {
                 {
                   step: "Phase 1",
                   title: "Diagnostic",
-                  description: "A quick assessment when you create your child's profile — 5 questions per pillar, age-adapted. Gives us an initial read on where to focus.",
-                  stat: "20 questions",
+                  description: "A quick assessment when you create your child's profile — a few age-adapted questions per pillar. Gives us an initial read on where to focus.",
+                  stat: "5 pillars",
                 },
                 {
                   step: "Phase 2",
                   title: "Baseline",
-                  description: "Over four short sessions across your first week, we build a detailed baseline across all 16 sub-domains. This sets the foundation for tracking real change.",
+                  description: "Over four short sessions across your first week, we build a detailed baseline across all 20 sub-domains. This sets the foundation for tracking real change.",
                   stat: "4 sessions",
                 },
                 {

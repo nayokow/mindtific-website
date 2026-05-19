@@ -10,12 +10,12 @@ const testimonials = [
   {
     quote: "The coaching scripts changed our evenings. Instead of homework battles, we have these incredible conversations I never thought possible.",
     name: "David L.",
-    role: "Dad of 1, Nurturer archetype",
+    role: "Dad of 1, Builder archetype",
   },
   {
     quote: "Joining a Curiosity Circle gave me 14 other parents who actually get it. We share wins, struggles, and real advice — not judgment.",
     name: "Priya K.",
-    role: "Mom of 3, Guide archetype",
+    role: "Mom of 3, Connector archetype",
   },
 ];
 

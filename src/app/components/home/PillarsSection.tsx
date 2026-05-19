@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { Lightbulb, Heart, Target, ArrowRight, RefreshCw } from "lucide-react";
+import { Lightbulb, Heart, Target, ArrowRight, RefreshCw, Zap } from "lucide-react";
 import { Link } from "react-router";
 
 const pillars = [
@@ -27,6 +27,12 @@ const pillars = [
     description: "Do limitations spark your child's imagination or stall it? We track creative capacity under real constraints — because true creativity doesn't need a blank canvas.",
     gradient: "from-[#9333EA] to-[#E8846B]",
   },
+  {
+    icon: Zap,
+    title: "Focus & Persistence",
+    description: "Can your child stay with a hard task when it stops being fun? We measure the ability to sustain effort, resist distraction, and return after giving up — the skill behind every other skill.",
+    gradient: "from-[#F5A623] to-[#E8846B]",
+  },
 ];
 
 export function PillarsSection() {
@@ -40,7 +46,7 @@ export function PillarsSection() {
           className="text-center mb-12 md:mb-16"
         >
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D3436] mb-4">
-            The Four Pillars We Track
+            The Five Pillars We Track
           </h2>
           <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
             AI can code, write, and answer questions. These are the skills your child actually needs — measured the way development actually works: under real conditions, not ideal ones.

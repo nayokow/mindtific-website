@@ -3,9 +3,9 @@ import { ArrowRight, Sparkles, Heart, Compass } from "lucide-react";
 import { Link } from "react-router";
 
 const archetypeCards = [
-  { icon: Sparkles, name: "The Explorer", color: "#F5A623" },
-  { icon: Heart, name: "The Nurturer", color: "#E8846B" },
-  { icon: Compass, name: "The Guide", color: "#7CB98B" },
+  { icon: Sparkles, name: "The Builder", color: "#F5A623" },
+  { icon: Heart, name: "The Humanist", color: "#E8846B" },
+  { icon: Compass, name: "The Connector", color: "#7CB98B" },
 ];
 
 export function QuizCTASection() {
