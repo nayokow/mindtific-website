@@ -151,7 +151,7 @@ export function SignUpDialog({ children, onSuccess }: SignUpDialogProps) {
                   Get Parenting Updates
                 </DialogTitle>
                 <DialogDescription className="text-[#6B7280] text-sm mt-2">
-                  Get parenting insights and updates from Mindtific. The app is live — download it free on iOS.
+                  Calm words for hard moments and honest parenting insights from Mindtific. The app is live — download it free on iOS.
                 </DialogDescription>
               </DialogHeader>
               <form onSubmit={handleSubmit} className="space-y-4">
@@ -183,7 +183,7 @@ export function SignUpDialog({ children, onSuccess }: SignUpDialogProps) {
                 </motion.button>
               </form>
               <p className="text-[#9CA3AF] text-xs text-center mt-4">
-                No spam, ever. Just one email when we launch.
+                No spam, ever. Unsubscribe any time.
               </p>
             </motion.div>
           )}

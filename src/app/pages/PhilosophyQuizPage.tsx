@@ -5,7 +5,7 @@ import { SignUpDialog } from "@/app/components/SignUpDialog";
 
 const values = [
   { id: "curiosity", label: "Curiosity", emoji: "🔍", description: "Following your child's questions wherever they lead" },
-  { id: "resilience", label: "Resilience", emoji: "💪", description: "Building strength through productive struggle" },
+  { id: "resilience", label: "Resilience", emoji: "💪", description: "Helping your child bounce back from hard things" },
   { id: "creativity", label: "Creativity", emoji: "🎨", description: "Encouraging original thinking and self-expression" },
   { id: "empathy", label: "Empathy", emoji: "❤️", description: "Understanding and sharing others' feelings" },
   { id: "independence", label: "Independence", emoji: "🦋", description: "Supporting your child's growing autonomy" },
@@ -126,7 +126,7 @@ export function PhilosophyQuizPage() {
               </h1>
 
               <p className="text-lg md:text-xl text-[#6B7280] leading-relaxed mb-10 max-w-xl mx-auto">
-                Discover your parenting style in 2 minutes. Choose the values that matter most to your family and see your personalized archetype.
+                Discover your parenting style in 2 minutes. No right answers, no score — just the values that matter most to your family, and a clear place to start.
               </p>
 
               <motion.button
@@ -270,6 +270,10 @@ export function PhilosophyQuizPage() {
 
                 <p className="text-lg md:text-xl text-[#6B7280] leading-relaxed mb-4 max-w-xl mx-auto">
                   {result.description}
+                </p>
+
+                <p className="text-base font-medium text-[#152A6E] mb-6 max-w-xl mx-auto">
+                  There's no best style. This is where you're already strong — and where to begin.
                 </p>
 
                 <div className="bg-white rounded-[20px] p-6 mb-8 max-w-md mx-auto" style={{ boxShadow: 'var(--shadow-card)' }}>

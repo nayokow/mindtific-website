@@ -64,11 +64,11 @@ export function AboutPage() {
               </h1>
 
               <p className="text-lg text-[#6B7280] leading-relaxed">
-                I saw the same pattern everywhere — at playgrounds, at dinner tables, in my own home. Parents who deeply care about their children's growth but freeze in the moment when their child struggles.
+                I saw the same pattern everywhere — at playgrounds, at dinner tables, in my own home. Parents who deeply care about their children's growth, but freeze in the moment when their child struggles — and quietly wonder whether they're doing enough.
               </p>
 
               <p className="text-lg text-[#6B7280] leading-relaxed">
-                They either give the answer (solving it for them), hand them a screen (outsourcing the moment), or get frustrated (breaking the connection). None of those build the skills that actually matter.
+                They either give the answer (solving it for them), hand them a screen (outsourcing the moment), or get frustrated (breaking the connection). None of those teach a child that they can handle hard things themselves.
               </p>
             </motion.div>
           </div>
@@ -106,7 +106,7 @@ export function AboutPage() {
                   But most parents don't have that language. They weren't trained as educators. They don't have a child psychologist on speed dial. They just have love — and love without language is a missed opportunity.
                 </p>
                 <p>
-                  <span className="text-[#2D3436] font-semibold">That's what Mindtific gives you: the language.</span> In 5 seconds. Personalized to your child. Grounded in your values. Backed by developmental science.
+                  <span className="text-[#2D3436] font-semibold">That's what Mindtific gives you: the language — and the confidence to use it.</span> In 5 seconds. Personalized to your child. Grounded in your values. Backed by developmental science.
                 </p>
               </div>
             </div>
@@ -132,7 +132,7 @@ export function AboutPage() {
                 The philosophical conviction
               </h3>
               <p className="text-[#6B7280] leading-relaxed">
-                The parent is the most powerful force in a child's development. Not the school, not the app, not the curriculum. When a parent is equipped with the right words at the right time, transformation happens — for both parent and child.
+                The parent is the most powerful force in a child's development. Not the school, not the app, not the curriculum. When a parent is equipped with the right words at the right time, both of them grow: the parent stops second-guessing, and the child learns to trust their own strength.
               </p>
             </motion.div>
 
@@ -151,7 +151,7 @@ export function AboutPage() {
                 Why now
               </h3>
               <p className="text-[#6B7280] leading-relaxed">
-                AI is changing everything. It can write code, answer questions, and solve problems instantly. The skills that matter most for the next generation — critical thinking, resilience, empathy, creativity — are the ones machines can't teach. They only come from working through hard things with someone who loves you.
+                AI is changing everything. It can write code, answer questions, and solve problems instantly. The skills that matter most for the next generation — critical thinking, resilience, empathy, creativity — are the ones machines can't teach. They only come from working through hard things with someone who loves you. A child who gets through small hard things with support builds an inner confidence that doesn't depend on anyone's applause.
               </p>
             </motion.div>
           </div>
@@ -194,10 +194,10 @@ export function AboutPage() {
 
             <div className="relative z-10">
               <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-                Discover Your Parenting Style
+                Start from what you already value
               </h2>
               <p className="text-lg text-white/80 mb-10 max-w-2xl mx-auto">
-                Take the 2-minute philosophy quiz and get coaching personalized to your values.
+                Take the 2-minute quiz — no right answers, no score — and get coaching that fits your family.
               </p>
               <Link to="/quiz">
                 <motion.button

@@ -95,12 +95,12 @@ export function InsightsPage() {
             </motion.div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#2D3436] leading-tight mb-6">
-              Coaching scripts, science, and{" "}
+              Words for hard moments, science, and{" "}
               <span className="text-[#E8846B]">real stories</span>
             </h1>
 
             <p className="text-lg md:text-xl text-[#6B7280] max-w-2xl mx-auto leading-relaxed">
-              Free resources to help you become the parent you want to be — starting today.
+              Free resources for the days you doubt yourself — and for raising a child who can bounce back from hard things.
             </p>
           </motion.div>
         </div>
@@ -184,10 +184,10 @@ export function InsightsPage() {
             className="bg-gradient-to-br from-[#E8ECF4] to-[#E8F5E9] rounded-[24px] p-8 md:p-12 text-center"
           >
             <h2 className="text-2xl md:text-3xl font-bold text-[#2D3436] mb-3">
-              Get coaching scripts delivered weekly
+              Calm words for hard moments, every week
             </h2>
             <p className="text-lg text-[#6B7280] mb-6 max-w-2xl mx-auto">
-              Join our community and receive practical parenting insights you can use today.
+              Practical scripts and honest insights that help you parent with more confidence and less guesswork.
             </p>
             <SignUpDialog>
               <motion.button

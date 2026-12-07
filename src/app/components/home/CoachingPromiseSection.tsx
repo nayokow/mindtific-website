@@ -1,30 +1,30 @@
 import { motion } from "motion/react";
-import { MessageCircle, Compass, TrendingUp, Users, ArrowRight } from "lucide-react";
+import { MessageCircle, Compass, TrendingUp, Sprout, ArrowRight } from "lucide-react";
 import { Link } from "react-router";
 
 const promises = [
   {
     icon: MessageCircle,
-    when: "When your child is stuck",
-    promise: "You'll know exactly what to say — in 5 seconds, personalized to your child's mood and your parenting values.",
+    when: "When your child is stuck or melting down",
+    promise: "You'll have one calm line to say, one thing to do, and one thing to watch for — matched to their mood. Connection first, then the challenge.",
     gradient: "from-[#152A6E] to-[#7CB98B]",
   },
   {
     icon: Compass,
-    when: "When weekends feel aimless",
-    promise: "You'll have a mission designed for your family's values and your child's developmental needs — across six different activity formats.",
+    when: "When you're not sure what to work on",
+    promise: "You'll have one focus and one next step, chosen from your family's values. Not a to-do list. Not a curriculum you can fall behind on.",
     gradient: "from-[#E8846B] to-[#F5A623]",
   },
   {
     icon: TrendingUp,
     when: "When you wonder if it's working",
-    promise: "You'll see honest growth across four developmental pillars and 16 sub-domains — including plateaus, not just highlights.",
+    promise: "You'll see honest evidence: what your child did with your support, and what they did on their own. \"Not yet\" is normal, and growth scores never go down.",
     gradient: "from-[#7CB98B] to-[#5A9E6F]",
   },
   {
-    icon: Users,
-    when: "When you feel alone in this",
-    promise: "You'll have a circle of parents on the same path, with shared values and real accountability.",
+    icon: Sprout,
+    when: "When you doubt yourself as a parent",
+    promise: "You'll see your own growth too — the moments you showed up, the words you tried, what you reflected on. Points and badges trace back to real moments, never a grade on you.",
     gradient: "from-[#9333EA] to-[#E8846B]",
   },
 ];
@@ -41,10 +41,10 @@ export function CoachingPromiseSection() {
           className="text-center mb-12 md:mb-16"
         >
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D3436] mb-4">
-            What Mindtific gives you
+            What changes when you stop guessing
           </h2>
           <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
-            Not features. A practice.
+            Four moments that used to feel shaky — and what you'll have instead.
           </p>
         </motion.div>
 

@@ -44,7 +44,7 @@ const steps = [
     number: "03",
     title: "We Coach You Through It",
     description:
-      "Every mission comes with structured guidance: what to say, what to do, what to watch for. If your child isn't settled, the coaching adapts to meet them where they are.",
+      "Every mission comes with structured guidance: what to say, what to do, what to watch for. If your child gets stuck, you help them work it out instead of rescuing them. If they aren't settled, the coaching adapts to meet them where they are.",
     icon: Sparkles,
     accent: "#7CB98B",
   },
@@ -95,6 +95,11 @@ const faqs = [
       "Why did the app suggest co-regulation instead of a mission?",
     answer:
       "Because your child needed you more than they needed an activity. When a child is emotionally overwhelmed they aren't in a state where learning can happen. Mindtific will always guide you to help your child feel safe first. This isn't a failure — it's the most important thing a parent can do.",
+  },
+  {
+    question: "Can Mindtific help a child who has been through something hard?",
+    answer:
+      "Mindtific isn't therapy and isn't a replacement for professional support. What it does is help you practise everyday skills with your child — naming feelings, calming down, asking for help, trying again — that help children cope when life gets hard. If you're worried about your child after a difficult experience, please talk to your paediatrician or a qualified child mental-health professional.",
   },
   {
     question: "What do 'accelerating', 'steady', and 'emerging' mean?",
@@ -189,12 +194,13 @@ export function TheSciencePage() {
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#2D3436] leading-tight mb-6 max-w-4xl mx-auto">
               The science behind{" "}
-              <span className="text-[#E8846B]">your quality time</span>
+              <span className="text-[#E8846B]">confidence you can trust</span>
             </h1>
 
             <p className="text-lg md:text-xl text-[#6B7280] max-w-2xl mx-auto leading-relaxed mb-8">
               Mindtific isn't a list of activities. It's a learning system that
-              gets smarter every time you and your child spend time together.
+              gets smarter every time you and your child spend time together —
+              and shows you, honestly, that what you're doing is working.
             </p>
 
             {/* Bridge to Our Approach */}
@@ -318,7 +324,9 @@ export function TheSciencePage() {
                 <p className="text-white/80 leading-relaxed">
                   Instead, it guides you through co-regulation: helping your
                   child feel safe and connected first. Research is clear — a
-                  dysregulated child cannot learn. This safety gate is the
+                  dysregulated child cannot learn. And every time a child
+                  calms down with you beside them, they learn that big feelings
+                  pass and they can get through them. This safety gate is the
                   single most important feature in the system.
                 </p>
               </div>
@@ -583,8 +591,8 @@ export function TheSciencePage() {
               Your progress as a parent
             </h2>
             <p className="text-[#6B7280] max-w-xl mx-auto text-base md:text-lg">
-              Every badge traces back to a real moment between you and your
-              child.
+              Proof for the days you doubt yourself. Every badge traces back to
+              a real moment between you and your child.
             </p>
           </motion.div>
 
@@ -699,8 +707,8 @@ export function TheSciencePage() {
               See the science in action
             </h2>
             <p className="text-white/70 text-base md:text-lg max-w-lg mx-auto mb-8 relative z-10">
-              Start your family's quality-time practice and watch your child
-              grow in ways you can measure and trust.
+              Start your family's quality-time practice, stop guessing, and
+              watch your child grow stronger in ways you can see and trust.
             </p>
 
             <AppStoreBadge size="lg" className="relative z-10" />

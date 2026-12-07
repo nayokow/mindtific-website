@@ -17,7 +17,7 @@ export function Footer() {
               MINDTIFIC
             </h3>
             <p className="text-white/70 text-sm leading-relaxed max-w-xs mb-6">
-              The platform parents trust to raise curious, resilient kids.
+              Confident parents. Resilient kids. Inner strength that doesn't need applause.
             </p>
             <AppStoreBadge size="sm" className="border border-white/10" />
           </div>

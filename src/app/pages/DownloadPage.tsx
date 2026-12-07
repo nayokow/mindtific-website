@@ -24,7 +24,7 @@ export function DownloadPage() {
               <span className="text-[#152A6E]">Mindtific</span>
             </h1>
             <p className="text-lg md:text-xl text-[#6B7280] max-w-xl mx-auto mb-12">
-              The parenting coaching app that tells you exactly what to say — and tracks how your child grows.
+              The parenting app that helps you stop second-guessing — with calm words for hard moments and an honest view of how your child is growing.
             </p>
           </motion.div>
 
@@ -97,10 +97,10 @@ export function DownloadPage() {
           <h3 className="text-xl font-bold text-[#2D3436] text-center mb-10">What's inside the app</h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
-              { icon: "🎯", title: "Daily Missions", desc: "Structured offline activities for kids aged 2–8" },
-              { icon: "💬", title: "Coaching Scripts", desc: "Exact words to say at every moment" },
-              { icon: "📈", title: "Skill Tracking", desc: "Watch 4 core soft skills develop over time" },
-              { icon: "🏆", title: "Gamification", desc: "Points, streaks, and 25 badges to keep it fun" },
+              { icon: "🎯", title: "Everyday Missions", desc: "Short, playful activities for kids aged 2–8, mostly away from the screen" },
+              { icon: "💬", title: "Words for Hard Moments", desc: "Say, Do, Watch — one calm line when you need it most" },
+              { icon: "📈", title: "Honest Progress", desc: "Watch four inner strengths grow. Growth scores never go down" },
+              { icon: "🏆", title: "Celebrate Showing Up", desc: "Points, streaks, and 25 badges that reward practice, not perfection" },
             ].map((item, i) => (
               <motion.div
                 key={item.title}

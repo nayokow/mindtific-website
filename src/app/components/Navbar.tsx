@@ -46,7 +46,7 @@ function ApproachDropdown() {
                 </div>
                 <div>
                   <span className="text-sm font-semibold text-[#2D3436] block">Methodology</span>
-                  <span className="text-xs text-[#9CA3AF]">Philosophy & coaching principles</span>
+                  <span className="text-xs text-[#9CA3AF]">How we build confident parents & resilient kids</span>
                 </div>
               </Link>
               <Link
@@ -58,7 +58,7 @@ function ApproachDropdown() {
                 </div>
                 <div>
                   <span className="text-sm font-semibold text-[#2D3436] block">The Science</span>
-                  <span className="text-xs text-[#9CA3AF]">How our learning system works</span>
+                  <span className="text-xs text-[#9CA3AF]">How progress is measured, honestly</span>
                 </div>
               </Link>
             </div>
