@@ -29,7 +29,7 @@ export function CouplesAuditSection() {
               </h2>
 
               <p className="text-lg md:text-xl text-white/80 mb-8 max-w-xl">
-                Most parenting disagreements come from unspoken differences in values. Take the Couples Parenting Audit and discover where you align — and where a conversation could change everything.
+                Most parenting friction comes from values you've never said out loud. Take the free Couples Parenting Audit to see where you already agree — and get a calm place to start on the rest. Kids feel safest when the adults around them pull in the same direction.
               </p>
 
               <a href="https://app.mindtific.com/couple-audit" target="_blank" rel="noopener noreferrer">

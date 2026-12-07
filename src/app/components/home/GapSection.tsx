@@ -24,36 +24,36 @@ export function GapSection() {
           </motion.div>
 
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D3436] mb-6 leading-tight">
-            Parents want to help,<br />
-            <span className="text-[#152A6E]">but don't know how</span>
+            You love them. And you still wonder,<br />
+            <span className="text-[#152A6E]">"Am I doing enough?"</span>
           </h2>
 
           <p className="text-lg md:text-xl text-[#6B7280] leading-relaxed max-w-2xl mx-auto mb-12">
-            It's 6 PM, you're exhausted from work, and your kid is stuck on a problem. You either give them the answer, hand them a tablet, or get frustrated. None of those build real thinking skills.
+            Nobody tells you whether it's working. So the gap fills with doubt, comparison and guilt — another family's highlight reel, a rule from a book, one rough evening that feels like a verdict. And when your child hits something hard, every option in the moment feels wrong.
           </p>
 
           {/* Feature highlights */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
             {[
               {
-                icon: "😩",
-                title: "Give them the answer",
-                description: "They finish fast, but they don't actually learn anything"
+                icon: "🤔",
+                title: "No honest feedback",
+                description: "You can't see whether what you do is working, so every bad day feels like proof you're failing"
               },
               {
-                icon: "📱",
-                title: "Hand them a screen",
-                description: "Buys you time, but builds dependency instead of skills"
+                icon: "👀",
+                title: "Comparison creeps in",
+                description: "Other kids, other milestones, other parents' posts. None of it tells you about your child"
               },
               {
-                icon: "😤",
-                title: "Get frustrated",
-                description: "You want to help, but you don't know the right way to guide them"
+                icon: "🛟",
+                title: "Rescuing feels kinder",
+                description: "Fixing it stops the tears today, but your child misses the proof that they can cope"
               },
               {
-                icon: "📲",
-                title: "Download another app",
-                description: "Your child uses it alone — you're still on the outside looking in"
+                icon: "⭐",
+                title: "Praise becomes the goal",
+                description: "Stickers and \"good job!\" teach kids to look outward for their worth instead of inward"
               },
             ].map((feature, index) => (
               <motion.div
@@ -70,6 +70,10 @@ export function GapSection() {
               </motion.div>
             ))}
           </div>
+
+          <p className="mt-12 text-lg md:text-xl font-semibold text-[#152A6E]">
+            Mindtific closes that gap — for you, and for them.
+          </p>
 
           {/* Decorative divider */}
           <motion.div

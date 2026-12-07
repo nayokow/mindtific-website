@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 import { Link } from "react-router";
-import { SignUpDialog } from "@/app/components/SignUpDialog";
+import { AppStoreBadge } from "@/app/components/AppStoreBadge";
 
 /* ───────── Data ───────── */
 
@@ -44,7 +44,7 @@ const steps = [
     number: "03",
     title: "We Coach You Through It",
     description:
-      "Every mission comes with structured guidance: what to say, what to do, what to watch for. If your child isn't settled, the coaching adapts to meet them where they are.",
+      "Every mission comes with structured guidance: what to say, what to do, what to watch for. If your child gets stuck, you help them work it out instead of rescuing them. If they aren't settled, the coaching adapts to meet them where they are.",
     icon: Sparkles,
     accent: "#7CB98B",
   },
@@ -78,12 +78,12 @@ const faqs = [
   {
     question: "Why didn't my child's score go up after our session?",
     answer:
-      "Your child's score only increases when we observe growth behaviours — and that's completely normal. A session where the answer is 'not yet' simply means we didn't see that particular skill in that particular moment. It doesn't mean your child went backwards. We measure the highest point your child has reached, not every step along the way.",
+      "Scores follow a pattern of recent observations, so one session rarely moves them much — and a 'not yet' is completely normal. It means that skill didn't show up in that moment, not that your child is failing. Consistent small moments are what shift the picture.",
   },
   {
     question: "Can my child's score go down?",
     answer:
-      "No. Mindtific scores only move upward. A difficult session or an off day means zero gain — never a decrease. Child development isn't linear, and we don't want a single hard moment to erase weeks of genuine progress.",
+      "Yes, a little — and that's by design. Scores reflect recent behaviour, so a run of harder weeks or a long gap without practising a skill can ease them back. One off day won't. Child development isn't linear, and an honest picture shows you where to lean in next — without ever grading your child or comparing them with anyone else.",
   },
   {
     question: "Why was this specific mission recommended?",
@@ -95,6 +95,11 @@ const faqs = [
       "Why did the app suggest co-regulation instead of a mission?",
     answer:
       "Because your child needed you more than they needed an activity. When a child is emotionally overwhelmed they aren't in a state where learning can happen. Mindtific will always guide you to help your child feel safe first. This isn't a failure — it's the most important thing a parent can do.",
+  },
+  {
+    question: "Can Mindtific help a child who has been through something hard?",
+    answer:
+      "Mindtific isn't therapy and isn't a replacement for professional support. What it does is help you practise everyday skills with your child — naming feelings, calming down, asking for help, trying again — that help children cope when life gets hard. If you're worried about your child after a difficult experience, please talk to your paediatrician or a qualified child mental-health professional.",
   },
   {
     question: "What do 'accelerating', 'steady', and 'emerging' mean?",
@@ -189,12 +194,13 @@ export function TheSciencePage() {
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#2D3436] leading-tight mb-6 max-w-4xl mx-auto">
               The science behind{" "}
-              <span className="text-[#E8846B]">your quality time</span>
+              <span className="text-[#E8846B]">confidence you can trust</span>
             </h1>
 
             <p className="text-lg md:text-xl text-[#6B7280] max-w-2xl mx-auto leading-relaxed mb-8">
               Mindtific isn't a list of activities. It's a learning system that
-              gets smarter every time you and your child spend time together.
+              gets smarter every time you and your child spend time together —
+              and shows you, honestly, that what you're doing is working.
             </p>
 
             {/* Bridge to Our Approach */}
@@ -203,7 +209,7 @@ export function TheSciencePage() {
                 whileHover={{ gap: "0.75rem" }}
                 className="inline-flex items-center gap-2 text-sm font-medium text-[#152A6E] hover:text-[#2E4A8E] transition-colors"
               >
-                Built on our approach and four developmental pillars
+                Built on our approach and five developmental pillars
                 <ArrowRight className="w-4 h-4" />
               </motion.span>
             </Link>
@@ -318,7 +324,9 @@ export function TheSciencePage() {
                 <p className="text-white/80 leading-relaxed">
                   Instead, it guides you through co-regulation: helping your
                   child feel safe and connected first. Research is clear — a
-                  dysregulated child cannot learn. This safety gate is the
+                  dysregulated child cannot learn. And every time a child
+                  calms down with you beside them, they learn that big feelings
+                  pass and they can get through them. This safety gate is the
                   single most important feature in the system.
                 </p>
               </div>
@@ -384,36 +392,36 @@ export function TheSciencePage() {
                 </span>
               </div>
               <h2 className="text-3xl md:text-4xl font-bold text-[#2D3436] mb-6">
-                Scores only go up
+                Honest scores, not flattering ones
               </h2>
               <p className="text-[#6B7280] mb-6 leading-relaxed">
-                Your child's skill scores reflect the best version of what they
-                can do — not the worst day. A single "not yet" observation
-                doesn't reduce their score. It simply means no new growth was
-                observed in that moment.
+                Your child's skill scores follow what you've actually seen
+                lately — a weighted picture of recent observations, not a single
+                snapshot. One rough day barely moves it. A real pattern does, in
+                either direction, because a plateau you can see is one you can
+                work with.
               </p>
               <p className="text-[#6B7280] mb-8 leading-relaxed">
-                Scores move upward as we see consistent evidence of growth —
-                factoring in how recently you've practised and the quality of
-                recent observations. Regular practice with strong observations
-                drives the fastest progress.
+                Recent, consistent practice counts most. Scores ease back a
+                little when a skill hasn't been practised for a while — a gentle
+                nudge to return to it, never a judgement on your child.
               </p>
 
               <div className="flex flex-col gap-4">
                 {[
                   {
                     label: "Independently",
-                    sublabel: "Full progress recorded",
+                    sublabel: "Strongest evidence of growth",
                     color: "#7CB98B",
                   },
                   {
                     label: "With support",
-                    sublabel: "Partial progress recorded",
+                    sublabel: "Real progress — skills grow with help first",
                     color: "#F5A623",
                   },
                   {
                     label: "Not yet",
-                    sublabel: "No change — not punishment",
+                    sublabel: "Normal, and part of the picture — never a verdict",
                     color: "#E8ECF4",
                   },
                 ].map((item, i) => (
@@ -583,8 +591,8 @@ export function TheSciencePage() {
               Your progress as a parent
             </h2>
             <p className="text-[#6B7280] max-w-xl mx-auto text-base md:text-lg">
-              Every badge traces back to a real moment between you and your
-              child.
+              Proof for the days you doubt yourself. Every badge traces back to
+              a real moment between you and your child.
             </p>
           </motion.div>
 
@@ -699,23 +707,11 @@ export function TheSciencePage() {
               See the science in action
             </h2>
             <p className="text-white/70 text-base md:text-lg max-w-lg mx-auto mb-8 relative z-10">
-              Start your family's quality-time practice and watch your child
-              grow in ways you can measure and trust.
+              Start your family's quality-time practice, stop guessing, and
+              watch your child grow stronger in ways you can see and trust.
             </p>
 
-            <SignUpDialog>
-              <motion.button
-                whileHover={{ scale: 1.04, y: -2 }}
-                whileTap={{ scale: 0.96 }}
-                className="bg-[#E8846B] text-white px-8 py-4 rounded-2xl font-semibold text-base inline-flex items-center gap-2 cursor-pointer relative z-10"
-                style={{
-                  boxShadow: "0 4px 14px rgba(232, 132, 107, 0.4)",
-                }}
-              >
-                Get Started
-                <ArrowRight className="w-5 h-5" />
-              </motion.button>
-            </SignUpDialog>
+            <AppStoreBadge size="lg" className="relative z-10" />
           </motion.div>
         </div>
       </section>

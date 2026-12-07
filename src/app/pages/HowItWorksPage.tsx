@@ -1,7 +1,7 @@
 import { motion } from "motion/react";
-import { ArrowRight, Smartphone, Compass, Award, Calendar, Users, Camera, BarChart3, Sparkles, Gamepad2, Wind, Layers } from "lucide-react";
+import { ArrowRight, Smartphone, Compass, Award, Calendar, Users, Camera, BarChart3, Sparkles, Gamepad2, Wind, Layers, MessageSquareQuote, Map, Zap } from "lucide-react";
 import { useState } from "react";
-import { SignUpDialog } from "@/app/components/SignUpDialog";
+import { AppStoreBadge } from "@/app/components/AppStoreBadge";
 import { AppShowcaseSection } from "@/app/components/home/AppShowcaseSection";
 
 const timeline = [
@@ -10,10 +10,9 @@ const timeline = [
     icon: Smartphone,
     gradient: "from-[#152A6E] to-[#5B7BC4]",
     steps: [
-      "Download the app and create your family profile",
-      "Take the philosophy quiz to discover your parenting style",
-      "Complete a quick 20-question diagnostic to understand your child's starting point",
-      "Receive your first mission — personalized to your child's needs and your values",
+      "Download the app and set up your family profile",
+      "Take the parenting-style quiz and choose the values that matter most to your family — there's no wrong answer",
+      "Get your first mission, with the exact words to say and what to watch for",
     ],
   },
   {
@@ -21,10 +20,10 @@ const timeline = [
     icon: Compass,
     gradient: "from-[#E8846B] to-[#F5A623]",
     steps: [
-      "Build your child's baseline across 16 developmental sub-domains over four short sessions",
-      "Experience your first coaching script after a mission — tailored to what you observed",
-      "Start the habit of observe, reflect, coach — 5 to 15 minutes a day",
-      "See your child's initial developmental profile take shape",
+      "Play a few short sessions together — 5 to 15 minutes is enough",
+      "Answer a few quick questions with each of your first five sessions, so we learn where your child is starting from across five inner strengths — not where they \"should\" be",
+      "Notice what your child did with your support, and what they did on their own",
+      "Get a coaching tip after each session, matched to what you actually saw",
     ],
   },
   {
@@ -32,10 +31,10 @@ const timeline = [
     icon: Award,
     gradient: "from-[#7CB98B] to-[#5A9E6F]",
     steps: [
-      "Weekly Bond missions — deeper activities designed for weekend quality time",
-      "Earn badges for consistency and developmental breakthroughs",
-      "See honest progress across four pillars on your dashboard — including plateaus",
-      "Capture breakthrough moments with photos and coaching context",
+      "Weekly Bond missions — deeper play designed for the weekend",
+      "See honest progress across five inner strengths — plateaus and dips included, never a grade",
+      "Earn badges that trace back to real moments, not perfection",
+      "Save the breakthroughs with a photo and a note — the first time they calmed down, or tried again, on their own",
     ],
   },
   {
@@ -43,44 +42,59 @@ const timeline = [
     icon: Calendar,
     gradient: "from-[#9333EA] to-[#E8846B]",
     steps: [
-      "Unlock growth insights as observations accumulate — real patterns, not platitudes",
-      "Join a Curiosity Circle of parents with shared values and real accountability",
-      "Seasonal challenges that grow with your child's developmental stage",
-      "Year-in-review showing your family's growth story across all four pillars",
+      "Growth insights as your observations add up: what you're seeing, what it means, what to try next",
+      "Join a Curiosity Circle of parents who share your values — and the wobbly days, not just the wins",
+      "Challenges that grow with your child, so the next hard thing feels a little less scary",
+      "A year-in-review of your family's growth story — proof of how far you've both come",
     ],
   },
 ];
 
 const features = [
   {
-    title: "Mission Formats",
+    title: "Ways to Play",
     icon: Layers,
-    description: "Six activity formats — Choice Cards, Story Paths, Calm Quests, Flashcard Flips, Sort Its, and Classic guided activities. Each designed to develop specific pillars through hands-on engagement, not screen time.",
+    description: "Eight short games to play side by side — What Would You Do?, Story Path, Calm Quest, Flip & Talk, Sort It, Spot It, What's Missing?, and Tap Along — plus hands-on missions away from the screen. No score screens, no countdowns, no \"wrong\" buzzer. When your child gets stuck, help arrives gently: a nudge, then a simpler version, then a tip for you.",
   },
   {
-    title: "Smart Coaching",
+    title: "Coaching in the Moment",
     icon: Sparkles,
-    description: "After each mission, you share what you observed — your child's mood, moments of struggle or connection. The system matches your input to a personalized coaching script based on the pillar, your reflections, and your child's current state.",
+    description: "Every mission comes with Say, Do, Watch: one line to say, one thing to do, one thing to look for. If your child is upset, the app helps you connect and calm down together first — no mission until they're ready. Afterwards, share what you saw and get a coaching tip matched to it.",
   },
   {
-    title: "Progress Dashboard",
+    title: "Honest Progress",
     icon: BarChart3,
-    description: "Track growth across Emotional Intelligence, Critical Thinking, Adaptability, and Creativity — each with four sub-domains. Scores reflect recent behavior through weighted observations, and they can go up or down. Honest data, not flattering curves.",
+    description: "See growth across Emotional Intelligence, Critical Thinking, Adaptability, Creativity, and Focus & Persistence, built only from what you actually observe. Scores follow recent moments, so they can rise, plateau or dip — that's honest, not failure. \"With support\" counts, \"not yet\" is normal, and your child is never compared with anyone else.",
   },
   {
-    title: "Badge System",
+    title: "Badges & Streaks",
     icon: Award,
-    description: "Earn badges for consistency (weekly streaks), growth (reaching new skill tiers), and cross-pillar development. Badges celebrate your parenting practice and your child's real progress — not perfection.",
+    description: "Badges celebrate your practice and your child's real moments — showing up, trying again, a new skill used on their own. Your own parent tier grows from Seed to Fruiting as you keep showing up, and streak freezes mean one busy week doesn't wipe out what you've built.",
   },
   {
     title: "Photo Reflections",
     icon: Camera,
-    description: "Capture moments during missions — a photo of your child working through a problem, a candid breakthrough. Paired with your coaching notes, these become a rich record of your family's growth journey.",
+    description: "Capture the moments that matter — a face working through something hard, the first time they tried again without being asked. Paired with your notes, they become proof you can look back on whenever you doubt yourself.",
   },
   {
     title: "Curiosity Circles",
     icon: Users,
-    description: "Small groups of parents with shared values, monthly goals, and an Activity Wall. Real community and accountability — not a content feed or comparison engine.",
+    description: "Small groups of parents with shared values, monthly goals, and an Activity Wall. A place to share the hard days as well as the good ones — not a content feed or a comparison engine.",
+  },
+  {
+    title: "Tiny Moments",
+    icon: Zap,
+    description: "Quick 3-minute activities for everyday in-between moments — waiting rooms, car rides, grocery lines. Small, real practice with no prep, so you never feel you have to carve out a perfect hour.",
+  },
+  {
+    title: "Kid Quote Journal",
+    icon: MessageSquareQuote,
+    description: "Capture the things your child says that reveal how they're thinking. These quotes become a searchable record of how their mind is growing — and make beautiful memories.",
+  },
+  {
+    title: "Family Compass",
+    icon: Map,
+    description: "A living document of your family's values, mission, and parenting intentions. Keeps both parents aligned and gives your child a clear sense of who your family is.",
   },
 ];
 
@@ -107,12 +121,12 @@ export function HowItWorksPage() {
             </motion.div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#2D3436] leading-tight mb-6 max-w-4xl mx-auto">
-              From your first day to{" "}
-              <span className="text-[#E8846B]">your family's journey</span>
+              How confidence builds —{" "}
+              <span className="text-[#E8846B]">for both of you</span>
             </h1>
 
             <p className="text-lg md:text-xl text-[#6B7280] max-w-2xl mx-auto leading-relaxed">
-              Mindtific grows with you. Here's what your practice looks like over time.
+              No big program to keep up with. Just a small, honest loop you can repeat: pick a focus, play together, notice what you saw, choose one next step. Here's what that looks like over time.
             </p>
           </motion.div>
         </div>
@@ -180,10 +194,10 @@ export function HowItWorksPage() {
             className="text-center mb-12 md:mb-16"
           >
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D3436] mb-4">
-              Everything in your toolkit
+              Everything you need to stop guessing
             </h2>
             <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
-              Each feature is designed to deepen your connection with your child and make growth visible.
+              Each part helps you show up with more confidence — and helps your child build strength from the inside.
             </p>
           </motion.div>
 
@@ -274,22 +288,12 @@ export function HowItWorksPage() {
 
             <div className="relative z-10">
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
-                Start Your Practice
+                Start small. Start today.
               </h2>
               <p className="text-lg md:text-xl text-white/80 mb-10 max-w-2xl mx-auto">
-                Join families who are building confidence, connection, and curiosity — one coaching moment at a time.
+                A few minutes together, the right words, and an honest look at what you saw. That's enough — and it adds up to a child who trusts their own strength.
               </p>
-              <SignUpDialog>
-                <motion.button
-                  whileHover={{ scale: 1.05, y: -2 }}
-                  whileTap={{ scale: 0.95 }}
-                  className="bg-[#E8846B] text-white px-10 py-4 rounded-2xl font-semibold hover:bg-[#D67358] transition-all inline-flex items-center gap-2 text-lg cursor-pointer"
-                  style={{ boxShadow: '0 8px 24px rgba(232, 132, 107, 0.3)' }}
-                >
-                  Join the Waitlist
-                  <ArrowRight className="w-5 h-5" />
-                </motion.button>
-              </SignUpDialog>
+              <AppStoreBadge size="lg" />
             </div>
           </motion.div>
         </div>

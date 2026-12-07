@@ -7,20 +7,20 @@ const founderPhoto = "/founder.jpg";
 const commitments = [
   {
     icon: Heart,
-    title: "The Parent is the Expert",
-    description: "You know your child better than any algorithm. We give you the language and timing — you bring the love and intuition.",
+    title: "You Already Know Your Child",
+    description: "You know your child better than any app. We give you the words, the timing and an honest mirror — so you can trust what you see.",
     gradient: "from-[#E8846B] to-[#F5A623]",
   },
   {
     icon: Sparkles,
-    title: "Struggle is the Curriculum",
-    description: "When kids get stuck, that's not a bug — it's the feature. Productive struggle builds the neural pathways that matter most.",
+    title: "Hard Things Build Strength",
+    description: "When your child gets stuck, frustrated or upset, that isn't failure — it's practice. Small hard moments, with you beside them, teach kids they can handle bigger ones.",
     gradient: "from-[#152A6E] to-[#7CB98B]",
   },
   {
     icon: Shield,
     title: "Technology Protects the Human Space",
-    description: "Our AI works behind the scenes so you can be fully present. Technology serves the relationship, never replaces it.",
+    description: "The app coaches you quietly so you can be fully present with your child. Technology serves the relationship — it never replaces it.",
     gradient: "from-[#7CB98B] to-[#5A9E6F]",
   },
 ];
@@ -30,28 +30,28 @@ const coachingLoop = [
     icon: Target,
     number: "1",
     title: "Mission begins",
-    description: "Your child starts a hands-on activity — chosen based on their developmental needs and your family's values.",
+    description: "Your child starts a short, hands-on activity — chosen for their needs and your family's values. 5 to 15 minutes is enough.",
     gradient: "from-[#152A6E] to-[#5B7BC4]",
   },
   {
     icon: Eye,
     number: "2",
-    title: "You observe and reflect",
-    description: "After the activity, you share what you noticed — mood, behavior, moments of struggle or connection.",
+    title: "You notice what happened",
+    description: "Afterwards, you note what you saw — did they manage on their own, with support, or not yet? \"Not yet\" is normal, not a failure.",
     gradient: "from-[#E8846B] to-[#F5A623]",
   },
   {
     icon: MessageCircle,
     number: "3",
     title: "Coaching meets the moment",
-    description: "Based on what you observed, you receive a coaching script — personalized to the pillar, your child's mood, and your reflections.",
+    description: "Based on what you saw, you get calm, specific coaching — what to say, what to do, what to watch for — matched to your child's mood and your reflections.",
     gradient: "from-[#7CB98B] to-[#5A9E6F]",
   },
   {
     icon: TrendingUp,
     number: "4",
     title: "Growth becomes visible",
-    description: "Each observation feeds into your child's developmental profile. Over time, you see honest trajectories — including plateaus.",
+    description: "Each observation adds to your child's picture. Over time you see honest progress — plateaus included — and proof that your effort is working.",
     gradient: "from-[#9333EA] to-[#E8846B]",
   },
 ];
@@ -61,29 +61,36 @@ const pillars = [
     icon: Heart,
     title: "Emotional Intelligence",
     subDomains: "Self-Regulation, Empathy, Emotion Vocabulary, Conflict & Repair",
-    description: "Can your child name what they're feeling? Can they recover connection after a disagreement? We measure emotional skill under real conditions — not just when things are calm.",
+    description: "Can your child name what they're feeling, calm down, and repair after a disagreement? These are the skills that help kids cope when life gets hard — so we look at them in real moments, not just calm ones.",
     gradient: "from-[#E8846B] to-[#F5A623]",
   },
   {
     icon: Target,
     title: "Critical Thinking",
     subDomains: "Questioning Assumptions, Evaluating Evidence, Logical Reasoning, Independent Judgment",
-    description: "Does your child question instructions before following them? Can they spot when something doesn't add up? We look for thinking that challenges, not just thinking that complies.",
+    description: "Can your child spot when something doesn't add up, and make their own judgement instead of waiting to be told? Kids who trust their own thinking need less outside approval.",
     gradient: "from-[#152A6E] to-[#7CB98B]",
   },
   {
     icon: RefreshCw,
     title: "Adaptability",
     subDomains: "Bounce-Back Speed, Accepting Constraints, Navigating New Situations, Flexible Problem-Solving",
-    description: "How quickly does your child shift from frustration to problem-solving when the rules change? We measure resilience when things break — not when everything goes smoothly.",
+    description: "How quickly does your child move from frustration to trying again when plans change? This is resilience in practice — and we look for it when things break, not when everything goes smoothly.",
     gradient: "from-[#7CB98B] to-[#5A9E6F]",
   },
   {
     icon: Lightbulb,
     title: "Creativity",
     subDomains: "Generating Ideas, Combining Concepts, Thriving Under Limits, Originality",
-    description: "Do limitations spark your child's imagination or stall it? We track creative capacity under real constraints — because true creativity doesn't need a blank canvas.",
+    description: "Do limits spark your child's imagination or stall it? Finding a new way through teaches kids that a setback isn't the end of the road.",
     gradient: "from-[#9333EA] to-[#E8846B]",
+  },
+  {
+    icon: Zap,
+    title: "Focus & Persistence",
+    subDomains: "Sustained Attention, Effort After Failure, Resisting Distraction, Task Completion",
+    description: "Can your child stay with something hard after it stops being fun — and come back to it after walking away? Every return is proof, built from their own effort, that hard doesn't mean impossible.",
+    gradient: "from-[#F5A623] to-[#E8846B]",
   },
 ];
 
@@ -91,22 +98,22 @@ const sciencePrinciples = [
   {
     icon: Layers,
     title: "Scaffolded Challenge",
-    description: "Activities are matched to your child's current ability — not too easy, not overwhelming. As they grow, the challenge grows with them. This is how lasting skill development works: just beyond reach, with support.",
+    description: "Activities are matched to your child's current ability — not too easy, not overwhelming. As they grow, the challenge grows with them. Small wins just beyond reach, with support, are how kids learn \"I can do hard things.\"",
   },
   {
     icon: Zap,
     title: "Measurement Under Disruption",
-    description: "We don't measure how your child performs when everything goes smoothly. We measure what happens when the plan breaks — when rules change, resources disappear, or something unexpected happens. That's where real growth shows.",
+    description: "We don't measure how your child performs when everything goes smoothly. We measure what happens when the plan breaks — when rules change, resources disappear, or something unexpected happens. That's where resilience shows.",
   },
   {
     icon: Eye,
     title: "Observation-Based Assessment",
-    description: "No standardized tests. No child-facing screens scoring answers. Instead, you observe your child's real behavior across everyday situations, and those observations build a developmental picture over time.",
+    description: "No standardized tests. No child-facing screens scoring answers. Your child is never graded. Instead, you observe real behavior in everyday situations, and those observations build a picture over time.",
   },
   {
     icon: TrendingUp,
     title: "Honest Progress",
-    description: "Scores can go up and down. Plateaus are normal and visible. We show you your child's actual trajectory, not an artificially upward curve. Because honest data builds better parenting instincts than flattering data.",
+    description: "Scores follow your recent observations, so one rough day barely moves them — and a real plateau or dip shows up honestly instead of being hidden. We show the real trajectory, not a flattering curve, because honest data builds parenting confidence that lasts.",
   },
   {
     icon: RefreshCw,
@@ -116,7 +123,7 @@ const sciencePrinciples = [
   {
     icon: Brain,
     title: "Parent as Practitioner",
-    description: "You're not following a script blindly. The coaching adapts to what you observe, what you feel, and how your child is showing up that day. Over time, you internalize the patterns — the app becomes less necessary, not more.",
+    description: "You're not following a script blindly. The coaching adapts to what you observe, what you feel, and how your child is showing up that day. Over time, you internalize the patterns and trust your own instincts — the app becomes less necessary, not more.",
   },
 ];
 
@@ -130,8 +137,8 @@ const values = [
   {
     icon: "🌱",
     title: "Growth Over Perfection",
-    description: "Every child develops at their own pace, and that's beautiful.",
-    behavior: "Progress tracking shows honest trajectories — including plateaus — never rankings.",
+    description: "Every child grows at their own pace — and so does every parent.",
+    behavior: "Progress shows honest trajectories — including plateaus — never rankings or comparisons.",
   },
   {
     icon: "🤲",
@@ -143,7 +150,7 @@ const values = [
     icon: "🔒",
     title: "Privacy Over Profit",
     description: "Your family's moments are sacred. Your child's data belongs to you, period.",
-    behavior: "All data processing happens locally. We never sell or share family data.",
+    behavior: "We never sell your data or show ads, and you can delete everything from inside the app.",
   },
   {
     icon: "🧠",
@@ -154,7 +161,7 @@ const values = [
   {
     icon: "🫱🏽‍🫲🏻",
     title: "Partnership Over Platform",
-    description: "We're here to support your intuition and walk alongside your family's journey.",
+    description: "We're here to strengthen your intuition, not replace it.",
     behavior: "Coaching adapts to your reflections and observations — it learns from you, not just about your child.",
   },
 ];
@@ -180,12 +187,12 @@ export function OurApproachPage() {
             </motion.div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#2D3436] leading-tight mb-6 max-w-4xl mx-auto">
-              Coaching that starts from your values, measures what matters, and{" "}
-              <span className="text-[#E8846B]">shows the honest truth.</span>
+              Confident parents raise resilient kids.{" "}
+              <span className="text-[#E8846B]">Here's how we help.</span>
             </h1>
 
             <p className="text-lg md:text-xl text-[#6B7280] max-w-2xl mx-auto leading-relaxed">
-              We believe parents are the most powerful force in a child's development. Our approach equips you with the right words at the right time — and tracks growth the way it actually happens.
+              Parents are the most powerful force in a child's life. Our approach gives you the right words at the right time and an honest view of how your child is growing — so you stop second-guessing, and your child builds a strength that doesn't depend on praise.
             </p>
           </motion.div>
         </div>
@@ -228,7 +235,7 @@ export function OurApproachPage() {
         </div>
       </section>
 
-      {/* The Four Pillars */}
+      {/* The Five Pillars */}
       <section className="py-16 md:py-24 bg-[#FDFBF7]">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
           <motion.div
@@ -238,10 +245,10 @@ export function OurApproachPage() {
             className="text-center mb-12 md:mb-16"
           >
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D3436] mb-4">
-              Four Pillars of Development
+              Five Inner Strengths
             </h2>
             <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
-              We track growth across four core pillars — each broken into four sub-domains — giving you a 360° view of your child's development where it matters most.
+              The strengths that help a child get through hard things — each broken into four sub-skills, so you can see exactly where your child is growing.
             </p>
           </motion.div>
 
@@ -282,7 +289,7 @@ export function OurApproachPage() {
               The Coaching Loop
             </h2>
             <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
-              Every session follows the same pattern — activity, observation, coaching, growth.
+              Every session follows the same calm pattern — play, notice, coach, grow.
             </p>
           </motion.div>
 
@@ -364,27 +371,27 @@ export function OurApproachPage() {
               How We Measure Growth
             </h2>
             <p className="text-lg text-[#6B7280] max-w-3xl mb-10">
-              No one-time test. No child-facing quizzes. Our assessment unfolds naturally over the first week and deepens with every session.
+              No one-time test. No child-facing quizzes. Nothing your child can fail. The picture builds naturally across your first few sessions and deepens with every one after.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {[
                 {
                   step: "Phase 1",
-                  title: "Diagnostic",
-                  description: "A quick assessment when you create your child's profile — 5 questions per pillar, age-adapted. Gives us an initial read on where to focus.",
-                  stat: "20 questions",
+                  title: "Getting Started",
+                  description: "Your child's age and your family's values shape the first missions, so you can start playing together right away — no test first.",
+                  stat: "Day 1",
                 },
                 {
                   step: "Phase 2",
                   title: "Baseline",
-                  description: "Over four short sessions across your first week, we build a detailed baseline across all 16 sub-domains. This sets the foundation for tracking real change.",
-                  stat: "4 sessions",
+                  description: "With each of your first five sessions — one a day — you answer a few quick questions. Together they build a starting picture across all 20 sub-domains, the foundation for seeing real change.",
+                  stat: "5 sessions",
                 },
                 {
                   step: "Phase 3",
                   title: "Ongoing Observation",
-                  description: "After missions, you answer brief observation questions about what you noticed. These feed into a weighted system that reflects recent behavior — not a single snapshot.",
+                  description: "After missions, you answer brief observation questions about what you noticed. These feed into a weighted system that reflects recent behavior — not a single snapshot or one bad day.",
                   stat: "Continuous",
                 },
               ].map((item, index) => (
@@ -480,7 +487,7 @@ export function OurApproachPage() {
                 </p>
               </blockquote>
               <p className="text-[#6B7280] leading-relaxed">
-                Nayoko Wicaksono founded Mindtific after seeing the same pattern everywhere: parents who deeply care but lack the language and timing to guide their children through struggle.
+                Nayoko Wicaksono founded Mindtific after seeing the same pattern everywhere: parents who deeply care but are left guessing whether they're doing enough — and without the words to guide their children through hard moments.
               </p>
               <Link to="/about">
                 <motion.button
@@ -511,10 +518,10 @@ export function OurApproachPage() {
 
             <div className="relative z-10">
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
-                Discover Your Parenting Style
+                Start from what you already value
               </h2>
               <p className="text-lg md:text-xl text-white/80 mb-10 max-w-2xl mx-auto">
-                Take our 2-minute philosophy quiz and get coaching personalized to your values.
+                Take the 2-minute quiz — no right answers, no score — and get coaching that fits your family.
               </p>
               <Link to="/quiz">
                 <motion.button

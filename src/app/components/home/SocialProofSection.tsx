@@ -10,19 +10,19 @@ const testimonials = [
   {
     quote: "The coaching scripts changed our evenings. Instead of homework battles, we have these incredible conversations I never thought possible.",
     name: "David L.",
-    role: "Dad of 1, Nurturer archetype",
+    role: "Dad of 1, Builder archetype",
   },
   {
     quote: "Joining a Curiosity Circle gave me 14 other parents who actually get it. We share wins, struggles, and real advice — not judgment.",
     name: "Priya K.",
-    role: "Mom of 3, Guide archetype",
+    role: "Mom of 3, Connector archetype",
   },
 ];
 
 const metrics = [
-  { value: "10,000+", label: "Families" },
-  { value: "50,000+", label: "Missions Completed" },
-  { value: "143", label: "Avg. Quality Hours/Year" },
+  { value: "0", label: "Comparisons with other kids" },
+  { value: "0", label: "Pass-or-fail tests" },
+  { value: "1", label: "Clear next step at a time" },
 ];
 
 export function SocialProofSection() {
@@ -38,10 +38,10 @@ export function SocialProofSection() {
           className="text-center mb-12 md:mb-16"
         >
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D3436] mb-4">
-            Real families, real transformation
+            What changes at home
           </h2>
           <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
-            Hear from parents who've made Mindtific part of their daily practice
+            Parents on what shifted once they stopped guessing
           </p>
         </motion.div>
 

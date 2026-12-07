@@ -8,9 +8,9 @@ const appScreens = [
     label: "Your Dashboard",
     screenshot: "/app-screenshots/home-screen.png",
     alt: "Mindtific home dashboard showing greeting, level, points, and weekly goal",
-    headline: "Your coaching home base",
+    headline: "Always know where you are",
     description:
-      "See your weekly goal, track your practice streak, and pick up right where you left off. Everything starts here.",
+      "Your focus for the week, what you've already done, and what's next — on one calm screen. No backlog. No guilt.",
   },
   {
     id: "missions",
@@ -19,16 +19,16 @@ const appScreens = [
     alt: "Mission library showing available journeys and activities",
     headline: "Missions designed for your family",
     description:
-      "Browse activities matched to your child's developmental needs and your parenting values. Six different formats keep things fresh.",
+      "Short activities matched to your child and your family's values — from calming down after big feelings to trying again when something's hard. Plenty of ways to play keep it fresh.",
   },
   {
     id: "coaching",
     label: "Coaching Moments",
     screenshot: "/app-screenshots/mission-briefing.png",
     alt: "Mission briefing with coaching prompts showing what to say and do",
-    headline: "Know exactly what to say",
+    headline: "Know what to say in the moment",
     description:
-      "Each mission comes with a coaching script — what to read to your child, what to observe, and how to guide the moment. No guesswork.",
+      "Each mission comes with Say, Do, Watch — what to say to your child, what to do, and what to look for. Help them work it out instead of handing them the answer.",
   },
   {
     id: "progress",
@@ -37,16 +37,16 @@ const appScreens = [
     alt: "Progress dashboard showing quality time stats, skill insights, and weekly chart",
     headline: "See honest growth over time",
     description:
-      "Track development across four pillars. Real trajectories, including plateaus — not just highlights. Your effort is visible.",
+      "Growth across five inner strengths, built from what you actually saw. Real trajectories — plateaus and dips included, comparisons never. Your effort is visible.",
   },
   {
     id: "history",
     label: "Session History",
     screenshot: "/app-screenshots/insights-screen.png",
     alt: "Session history showing dates and durations of past sessions",
-    headline: "Your practice, documented",
+    headline: "Proof for the days you doubt yourself",
     description:
-      "Every session captured. See your consistency, review past coaching moments, and watch your family's story unfold week by week.",
+      "Every session captured. Look back at how often you showed up, the moments you noticed, and how far your family has come.",
   },
 ];
 
@@ -67,7 +67,7 @@ export function AppShowcaseSection() {
             A look inside the app
           </h2>
           <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
-            Here's what your daily practice actually looks like.
+            Here's what a calmer, more confident practice actually looks like.
           </p>
         </motion.div>
 

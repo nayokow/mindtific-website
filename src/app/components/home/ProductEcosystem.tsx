@@ -1,7 +1,7 @@
 import { motion } from "motion/react";
 import { useRef } from "react";
 import { Book, Smartphone, Users, ArrowRight, BookOpen, Heart, Star, Play, CheckCircle } from "lucide-react";
-import { SignUpDialog } from "@/app/components/SignUpDialog";
+import { AppStoreBadge, APP_STORE_QR_URL } from "@/app/components/AppStoreBadge";
 
 const products = [
   {
@@ -414,20 +414,23 @@ export function ProductEcosystem() {
             <h3 className="text-2xl md:text-3xl font-semibold text-[#2D3436] mb-3">
               Stop guessing. Start coaching.
             </h3>
-            <p className="text-lg text-[#6B7280] mb-6">
+            <p className="text-lg text-[#6B7280] mb-8">
               Give your child the skills AI can't replace — with the guidance you need to help them get there
             </p>
-            <SignUpDialog>
-              <motion.button
-                whileHover={{ scale: 1.02, y: -2 }}
-                whileTap={{ scale: 0.98 }}
-                className="bg-[#152A6E] text-white px-8 py-4 rounded-2xl font-semibold hover:bg-[#2E4A8E] transition-all inline-flex items-center gap-2 cursor-pointer"
-                style={{ boxShadow: 'var(--shadow-button)' }}
-              >
-                Get Early Access
-                <ArrowRight className="w-5 h-5" />
-              </motion.button>
-            </SignUpDialog>
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-5">
+              <AppStoreBadge size="lg" />
+              <div className="flex items-center gap-3">
+                <img
+                  src={APP_STORE_QR_URL}
+                  alt="QR code to download Mindtific on the App Store"
+                  className="w-16 h-16 rounded-xl border border-[#D1D5DB]"
+                />
+                <div className="text-left">
+                  <div className="text-sm font-semibold text-[#2D3436]">Scan to download</div>
+                  <div className="text-sm text-[#6B7280]">Free · iOS</div>
+                </div>
+              </div>
+            </div>
           </div>
         </motion.div>
       </div>

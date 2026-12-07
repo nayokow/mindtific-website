@@ -3,9 +3,9 @@ import { ArrowRight, Sparkles, Heart, Compass } from "lucide-react";
 import { Link } from "react-router";
 
 const archetypeCards = [
-  { icon: Sparkles, name: "The Explorer", color: "#F5A623" },
-  { icon: Heart, name: "The Nurturer", color: "#E8846B" },
-  { icon: Compass, name: "The Guide", color: "#7CB98B" },
+  { icon: Sparkles, name: "The Builder", color: "#F5A623" },
+  { icon: Heart, name: "The Humanist", color: "#E8846B" },
+  { icon: Compass, name: "The Connector", color: "#7CB98B" },
 ];
 
 export function QuizCTASection() {
@@ -25,11 +25,11 @@ export function QuizCTASection() {
 
           <div className="relative z-10">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
-              What kind of parent are you?
+              Start from what you already value
             </h2>
 
             <p className="text-lg md:text-xl text-white/80 mb-10 max-w-2xl mx-auto">
-              Discover your parenting philosophy in 2 minutes. Get personalized mission recommendations.
+              No right answers, no score. Pick the values that matter to your family and get a clear place to begin — in 2 minutes.
             </p>
 
             {/* Archetype preview cards */}
@@ -62,7 +62,7 @@ export function QuizCTASection() {
                 className="bg-[#E8846B] text-white px-10 py-4 rounded-2xl font-semibold hover:bg-[#D67358] transition-all inline-flex items-center gap-2 text-lg"
                 style={{ boxShadow: '0 8px 24px rgba(232, 132, 107, 0.3)' }}
               >
-                Take the Quiz
+                Take the 2-Minute Quiz
                 <ArrowRight className="w-5 h-5" />
               </motion.button>
             </Link>

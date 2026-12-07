@@ -1,7 +1,8 @@
 import { motion } from "motion/react";
-import { Heart, BarChart3, Fingerprint, ArrowRight, Smartphone } from "lucide-react";
+import { Heart, BarChart3, Compass, ArrowRight, Sparkles } from "lucide-react";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { Link } from "react-router";
+import { AppStoreBadge, APP_STORE_QR_URL } from "@/app/components/AppStoreBadge";
 
 export function HeroSection() {
   return (
@@ -22,16 +23,16 @@ export function HeroSection() {
               className="inline-flex items-center gap-2 bg-[#E8F5E9] px-4 py-2 rounded-full"
             >
               <span className="w-2 h-2 bg-[#7CB98B] rounded-full animate-pulse" />
-              <span className="text-sm font-semibold text-[#2D3436]">The Trusted Platform for Parents</span>
+              <span className="text-sm font-semibold text-[#2D3436]">Confidence for parents. Resilience for kids.</span>
             </motion.div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#2D3436] leading-tight">
-              The platform parents trust to raise<br />
-              <span className="text-[#E8846B]">curious, resilient kids.</span>
+              Know you're doing enough.<br />
+              <span className="text-[#E8846B]">Raise a kid who can handle hard things.</span>
             </h1>
 
             <p className="text-lg md:text-xl text-[#6B7280] leading-relaxed max-w-xl">
-              Data-driven coaching personalized to your family. Hands-on workbooks. Daily rituals. A community of families on the same path.
+              Mindtific ends the guessing. Everyday moments of play give you the words to say, an honest record of what you actually saw, and one clear next step. You stop second-guessing — and your child builds a strength that doesn't depend on applause.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
@@ -58,6 +59,27 @@ export function HeroSection() {
               </Link>
             </div>
 
+            {/* App Store download */}
+            <motion.div
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.4, duration: 0.5 }}
+              className="flex items-center gap-5 pt-2"
+            >
+              <AppStoreBadge size="md" />
+              <div className="hidden md:flex items-center gap-3">
+                <img
+                  src={APP_STORE_QR_URL}
+                  alt="QR code to download Mindtific on the App Store"
+                  className="w-20 h-20 rounded-lg border border-[#E8ECF4]"
+                />
+                <div>
+                  <div className="text-xs font-semibold text-[#2D3436]">Scan to download</div>
+                  <div className="text-xs text-[#6B7280]">Free · iOS</div>
+                </div>
+              </div>
+            </motion.div>
+
             {/* Key differentiators */}
             <div className="flex items-center gap-6 pt-6 flex-wrap">
               <div className="flex items-center gap-3">
@@ -65,18 +87,18 @@ export function HeroSection() {
                   <BarChart3 className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <div className="text-sm font-bold text-[#2D3436]">Data-Driven Coaching</div>
-                  <div className="text-sm text-[#6B7280]">Personalized to your family</div>
+                  <div className="text-sm font-bold text-[#2D3436]">Honest Progress</div>
+                  <div className="text-sm text-[#6B7280]">Never graded or compared</div>
                 </div>
               </div>
 
               <div className="flex items-center gap-3">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#152A6E] to-[#7CB98B] flex items-center justify-center">
-                  <Fingerprint className="w-6 h-6 text-white" />
+                  <Compass className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <div className="text-sm font-bold text-[#2D3436]">Personalized to Your Values</div>
-                  <div className="text-sm text-[#6B7280]">Philosophy-first approach</div>
+                  <div className="text-sm font-bold text-[#2D3436]">One Next Step</div>
+                  <div className="text-sm text-[#6B7280]">Not another to-do list</div>
                 </div>
               </div>
 
@@ -85,8 +107,8 @@ export function HeroSection() {
                   <Heart className="w-6 h-6 text-white" fill="white" />
                 </div>
                 <div>
-                  <div className="text-sm font-bold text-[#2D3436]">5-Second Scripts</div>
-                  <div className="text-sm text-[#6B7280]">Know what to say</div>
+                  <div className="text-sm font-bold text-[#2D3436]">Words for Hard Moments</div>
+                  <div className="text-sm text-[#6B7280]">Say · Do · Watch</div>
                 </div>
               </div>
             </div>
@@ -128,11 +150,11 @@ export function HeroSection() {
             >
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#E8846B] to-[#F5A623] flex items-center justify-center">
-                  <Smartphone className="w-5 h-5 text-white" />
+                  <Sparkles className="w-5 h-5 text-white" />
                 </div>
                 <div>
-                  <div className="text-xs text-[#6B7280]">Parent Alert</div>
-                  <div className="text-sm font-bold text-[#2D3436]">Emma is stuck on #3</div>
+                  <div className="text-xs text-[#6B7280]">You noticed this week</div>
+                  <div className="text-sm font-bold text-[#2D3436]">Calmed down on her own</div>
                 </div>
               </div>
             </motion.div>
@@ -150,7 +172,7 @@ export function HeroSection() {
                 </div>
                 <div>
                   <div className="text-xs text-[#6B7280]">Try saying</div>
-                  <div className="text-sm font-bold text-[#2D3436]">"What did you try first?"</div>
+                  <div className="text-sm font-bold text-[#2D3436]">"That was hard. What could you try?"</div>
                 </div>
               </div>
             </motion.div>

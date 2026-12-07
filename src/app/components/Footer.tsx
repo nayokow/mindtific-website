@@ -1,5 +1,6 @@
 import { Link } from "react-router";
 import { Heart, Mail, Phone, MapPin } from "lucide-react";
+import { AppStoreBadge } from "@/app/components/AppStoreBadge";
 
 const scrollToTop = () => {
   window.scrollTo({ top: 0, behavior: 'instant' });
@@ -15,9 +16,10 @@ export function Footer() {
             <h3 className="text-white text-2xl font-bold mb-4">
               MINDTIFIC
             </h3>
-            <p className="text-white/70 text-sm leading-relaxed max-w-xs">
-              The platform parents trust to raise curious, resilient kids.
+            <p className="text-white/70 text-sm leading-relaxed max-w-xs mb-6">
+              Confident parents. Resilient kids. Inner strength that doesn't need applause.
             </p>
+            <AppStoreBadge size="sm" className="border border-white/10" />
           </div>
 
           {/* Quick Links */}

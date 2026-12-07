@@ -1,31 +1,37 @@
 import { motion } from "motion/react";
-import { Lightbulb, Heart, Target, ArrowRight, RefreshCw } from "lucide-react";
+import { Lightbulb, Heart, Target, ArrowRight, RefreshCw, Zap } from "lucide-react";
 import { Link } from "react-router";
 
 const pillars = [
   {
     icon: Heart,
     title: "Emotional Intelligence",
-    description: "Can your child name what they're feeling and recover after a disagreement? We measure emotional skill under real conditions — not just when things are calm.",
+    description: "Can your child name what they feel — not just \"mad,\" but frustrated, disappointed, left out — and find their way back to calm? A feeling they can name is a feeling they can start to manage.",
     gradient: "from-[#E8846B] to-[#F5A623]",
   },
   {
     icon: Target,
     title: "Critical Thinking",
-    description: "Does your child question instructions before following them? We look for thinking that challenges assumptions, evaluates evidence, and reasons independently.",
+    description: "Can your child pause, look at what's in front of them, and trust their own reasoning instead of waiting to be told? That's the root of confidence that doesn't need a crowd.",
     gradient: "from-[#152A6E] to-[#7CB98B]",
   },
   {
     icon: RefreshCw,
     title: "Adaptability",
-    description: "How quickly does your child shift from frustration to problem-solving when the rules change? We measure resilience when things break — not when everything goes smoothly.",
+    description: "When plans fall apart, how quickly does your child move from frustration to \"what else could I try?\" That's resilience — practised in small, safe doses so it's there when life gets hard.",
     gradient: "from-[#7CB98B] to-[#5A9E6F]",
   },
   {
     icon: Lightbulb,
     title: "Creativity",
-    description: "Do limitations spark your child's imagination or stall it? We track creative capacity under real constraints — because true creativity doesn't need a blank canvas.",
+    description: "Do limits spark your child's ideas or stop them? A child who can imagine another way forward has more options when the obvious one fails.",
     gradient: "from-[#9333EA] to-[#E8846B]",
+  },
+  {
+    icon: Zap,
+    title: "Focus & Persistence",
+    description: "Can your child stay with something hard after it stops being fun — and come back to it after walking away? Every return is proof, built from their own effort, that hard doesn't mean impossible.",
+    gradient: "from-[#F5A623] to-[#E8846B]",
   },
 ];
 
@@ -40,10 +46,10 @@ export function PillarsSection() {
           className="text-center mb-12 md:mb-16"
         >
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D3436] mb-4">
-            The Four Pillars We Track
+            The inner strengths we help you grow
           </h2>
           <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
-            AI can code, write, and answer questions. These are the skills your child actually needs — measured the way development actually works: under real conditions, not ideal ones.
+            Hard things will happen — a lost friendship, a big move, a frightening day. You can't stop them. You can help your child build the inner tools to get through them, one small practice at a time.
           </p>
         </motion.div>
 
