@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { Lightbulb, Heart, Target, ArrowRight, RefreshCw } from "lucide-react";
+import { Lightbulb, Heart, Target, ArrowRight, RefreshCw, Zap } from "lucide-react";
 import { Link } from "react-router";
 
 const pillars = [
@@ -26,6 +26,12 @@ const pillars = [
     title: "Creativity",
     description: "Do limits spark your child's ideas or stop them? A child who can imagine another way forward has more options when the obvious one fails.",
     gradient: "from-[#9333EA] to-[#E8846B]",
+  },
+  {
+    icon: Zap,
+    title: "Focus & Persistence",
+    description: "Can your child stay with something hard after it stops being fun — and come back to it after walking away? Every return is proof, built from their own effort, that hard doesn't mean impossible.",
+    gradient: "from-[#F5A623] to-[#E8846B]",
   },
 ];
 

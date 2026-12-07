@@ -81,6 +81,7 @@ export function TermsOfServicePage() {
               <div>
                 <h2 className="text-2xl font-bold text-[#2D3436] mb-4">7. Subscriptions & Refunds</h2>
                 <ul className="space-y-3 list-disc pl-5">
+                  <li>Mindtific offers a 30-day free trial. No credit card required during the trial period.</li>
                   <li>If we charge a fee for the service (SaaS) or physical goods, terms of payment will be presented at checkout.</li>
                   <li>We reserve the right to change our pricing with reasonable notice.</li>
                   <li>Refunds are handled on a case-by-case basis.</li>

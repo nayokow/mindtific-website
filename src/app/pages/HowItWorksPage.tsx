@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { ArrowRight, Smartphone, Compass, Award, Calendar, Users, Camera, BarChart3, Sparkles, Gamepad2, Wind, Layers } from "lucide-react";
+import { ArrowRight, Smartphone, Compass, Award, Calendar, Users, Camera, BarChart3, Sparkles, Gamepad2, Wind, Layers, MessageSquareQuote, Map, Zap } from "lucide-react";
 import { useState } from "react";
 import { AppStoreBadge } from "@/app/components/AppStoreBadge";
 import { AppShowcaseSection } from "@/app/components/home/AppShowcaseSection";
@@ -11,8 +11,7 @@ const timeline = [
     gradient: "from-[#152A6E] to-[#5B7BC4]",
     steps: [
       "Download the app and set up your family profile",
-      "Choose the values that matter most to your family — there's no wrong answer",
-      "Answer a short 20-question check-in so we know where your child is starting from — not where they \"should\" be",
+      "Take the parenting-style quiz and choose the values that matter most to your family — there's no wrong answer",
       "Get your first mission, with the exact words to say and what to watch for",
     ],
   },
@@ -22,9 +21,9 @@ const timeline = [
     gradient: "from-[#E8846B] to-[#F5A623]",
     steps: [
       "Play a few short sessions together — 5 to 15 minutes is enough",
+      "Answer a few quick questions with each of your first five sessions, so we learn where your child is starting from across five inner strengths — not where they \"should\" be",
       "Notice what your child did with your support, and what they did on their own",
       "Get a coaching tip after each session, matched to what you actually saw",
-      "Watch your child's starting picture take shape — no rankings, no comparisons",
     ],
   },
   {
@@ -33,9 +32,9 @@ const timeline = [
     gradient: "from-[#7CB98B] to-[#5A9E6F]",
     steps: [
       "Weekly Bond missions — deeper play designed for the weekend",
-      "See honest progress across four inner strengths, plateaus included. Growth scores never go down",
+      "See honest progress across five inner strengths — plateaus and dips included, never a grade",
       "Earn badges that trace back to real moments, not perfection",
-      "Save the breakthroughs — the first time they calmed down, or tried again, on their own",
+      "Save the breakthroughs with a photo and a note — the first time they calmed down, or tried again, on their own",
     ],
   },
   {
@@ -65,12 +64,12 @@ const features = [
   {
     title: "Honest Progress",
     icon: BarChart3,
-    description: "See growth across Emotional Intelligence, Critical Thinking, Adaptability, and Creativity, built only from what you actually observe. \"With support\" counts. \"Not yet\" is normal, never a penalty. Growth scores never go down, and your child is never compared with anyone else.",
+    description: "See growth across Emotional Intelligence, Critical Thinking, Adaptability, Creativity, and Focus & Persistence, built only from what you actually observe. Scores follow recent moments, so they can rise, plateau or dip — that's honest, not failure. \"With support\" counts, \"not yet\" is normal, and your child is never compared with anyone else.",
   },
   {
     title: "Badges & Streaks",
     icon: Award,
-    description: "Badges celebrate your practice and your child's real moments — showing up, trying again, a new skill used on their own. Streak freezes mean one busy week doesn't wipe out what you've built.",
+    description: "Badges celebrate your practice and your child's real moments — showing up, trying again, a new skill used on their own. Your own parent tier grows from Seed to Fruiting as you keep showing up, and streak freezes mean one busy week doesn't wipe out what you've built.",
   },
   {
     title: "Photo Reflections",
@@ -81,6 +80,21 @@ const features = [
     title: "Curiosity Circles",
     icon: Users,
     description: "Small groups of parents with shared values, monthly goals, and an Activity Wall. A place to share the hard days as well as the good ones — not a content feed or a comparison engine.",
+  },
+  {
+    title: "Tiny Moments",
+    icon: Zap,
+    description: "Quick 3-minute activities for everyday in-between moments — waiting rooms, car rides, grocery lines. Small, real practice with no prep, so you never feel you have to carve out a perfect hour.",
+  },
+  {
+    title: "Kid Quote Journal",
+    icon: MessageSquareQuote,
+    description: "Capture the things your child says that reveal how they're thinking. These quotes become a searchable record of how their mind is growing — and make beautiful memories.",
+  },
+  {
+    title: "Family Compass",
+    icon: Map,
+    description: "A living document of your family's values, mission, and parenting intentions. Keeps both parents aligned and gives your child a clear sense of who your family is.",
   },
 ];
 

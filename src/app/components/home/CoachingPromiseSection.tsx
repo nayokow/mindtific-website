@@ -18,7 +18,7 @@ const promises = [
   {
     icon: TrendingUp,
     when: "When you wonder if it's working",
-    promise: "You'll see honest evidence: what your child did with your support, and what they did on their own. \"Not yet\" is normal, and growth scores never go down.",
+    promise: "You'll see honest evidence across five inner strengths: what your child did with your support, and what they did on their own. Plateaus and \"not yet\" are normal — and visible, not hidden.",
     gradient: "from-[#7CB98B] to-[#5A9E6F]",
   },
   {

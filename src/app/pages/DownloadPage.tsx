@@ -99,7 +99,7 @@ export function DownloadPage() {
             {[
               { icon: "🎯", title: "Everyday Missions", desc: "Short, playful activities for kids aged 2–8, mostly away from the screen" },
               { icon: "💬", title: "Words for Hard Moments", desc: "Say, Do, Watch — one calm line when you need it most" },
-              { icon: "📈", title: "Honest Progress", desc: "Watch four inner strengths grow. Growth scores never go down" },
+              { icon: "📈", title: "Honest Progress", desc: "Watch five inner strengths grow — plateaus included, never a grade" },
               { icon: "🏆", title: "Celebrate Showing Up", desc: "Points, streaks, and 25 badges that reward practice, not perfection" },
             ].map((item, i) => (
               <motion.div

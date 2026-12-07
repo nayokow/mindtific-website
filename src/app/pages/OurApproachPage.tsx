@@ -85,6 +85,13 @@ const pillars = [
     description: "Do limits spark your child's imagination or stall it? Finding a new way through teaches kids that a setback isn't the end of the road.",
     gradient: "from-[#9333EA] to-[#E8846B]",
   },
+  {
+    icon: Zap,
+    title: "Focus & Persistence",
+    subDomains: "Sustained Attention, Effort After Failure, Resisting Distraction, Task Completion",
+    description: "Can your child stay with something hard after it stops being fun — and come back to it after walking away? Every return is proof, built from their own effort, that hard doesn't mean impossible.",
+    gradient: "from-[#F5A623] to-[#E8846B]",
+  },
 ];
 
 const sciencePrinciples = [
@@ -106,7 +113,7 @@ const sciencePrinciples = [
   {
     icon: TrendingUp,
     title: "Honest Progress",
-    description: "Growth scores never go down — one hard week doesn't erase what your child has already shown. Plateaus are normal and visible. We show the real trajectory, not a flattering curve, because honest data builds parenting confidence that lasts.",
+    description: "Scores follow your recent observations, so one rough day barely moves them — and a real plateau or dip shows up honestly instead of being hidden. We show the real trajectory, not a flattering curve, because honest data builds parenting confidence that lasts.",
   },
   {
     icon: RefreshCw,
@@ -228,7 +235,7 @@ export function OurApproachPage() {
         </div>
       </section>
 
-      {/* The Four Pillars */}
+      {/* The Five Pillars */}
       <section className="py-16 md:py-24 bg-[#FDFBF7]">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
           <motion.div
@@ -238,7 +245,7 @@ export function OurApproachPage() {
             className="text-center mb-12 md:mb-16"
           >
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D3436] mb-4">
-              Four Inner Strengths
+              Five Inner Strengths
             </h2>
             <p className="text-lg text-[#6B7280] max-w-2xl mx-auto">
               The strengths that help a child get through hard things — each broken into four sub-skills, so you can see exactly where your child is growing.
@@ -364,22 +371,22 @@ export function OurApproachPage() {
               How We Measure Growth
             </h2>
             <p className="text-lg text-[#6B7280] max-w-3xl mb-10">
-              No one-time test. No child-facing quizzes. Nothing your child can fail. Our assessment unfolds naturally over the first week and deepens with every session.
+              No one-time test. No child-facing quizzes. Nothing your child can fail. The picture builds naturally across your first few sessions and deepens with every one after.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {[
                 {
                   step: "Phase 1",
-                  title: "Diagnostic",
-                  description: "A quick assessment when you create your child's profile — 5 questions per pillar, age-adapted. Gives us an initial read on where to focus.",
-                  stat: "20 questions",
+                  title: "Getting Started",
+                  description: "Your child's age and your family's values shape the first missions, so you can start playing together right away — no test first.",
+                  stat: "Day 1",
                 },
                 {
                   step: "Phase 2",
                   title: "Baseline",
-                  description: "Over four short sessions across your first week, we build a detailed baseline across all 16 sub-domains. This sets the foundation for tracking real change.",
-                  stat: "4 sessions",
+                  description: "With each of your first five sessions — one a day — you answer a few quick questions. Together they build a starting picture across all 20 sub-domains, the foundation for seeing real change.",
+                  stat: "5 sessions",
                 },
                 {
                   step: "Phase 3",

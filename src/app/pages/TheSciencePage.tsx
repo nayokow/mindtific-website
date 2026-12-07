@@ -78,12 +78,12 @@ const faqs = [
   {
     question: "Why didn't my child's score go up after our session?",
     answer:
-      "Your child's score only increases when we observe growth behaviours — and that's completely normal. A session where the answer is 'not yet' simply means we didn't see that particular skill in that particular moment. It doesn't mean your child went backwards. We measure the highest point your child has reached, not every step along the way.",
+      "Scores follow a pattern of recent observations, so one session rarely moves them much — and a 'not yet' is completely normal. It means that skill didn't show up in that moment, not that your child is failing. Consistent small moments are what shift the picture.",
   },
   {
     question: "Can my child's score go down?",
     answer:
-      "No. Mindtific scores only move upward. A difficult session or an off day means zero gain — never a decrease. Child development isn't linear, and we don't want a single hard moment to erase weeks of genuine progress.",
+      "Yes, a little — and that's by design. Scores reflect recent behaviour, so a run of harder weeks or a long gap without practising a skill can ease them back. One off day won't. Child development isn't linear, and an honest picture shows you where to lean in next — without ever grading your child or comparing them with anyone else.",
   },
   {
     question: "Why was this specific mission recommended?",
@@ -209,7 +209,7 @@ export function TheSciencePage() {
                 whileHover={{ gap: "0.75rem" }}
                 className="inline-flex items-center gap-2 text-sm font-medium text-[#152A6E] hover:text-[#2E4A8E] transition-colors"
               >
-                Built on our approach and four developmental pillars
+                Built on our approach and five developmental pillars
                 <ArrowRight className="w-4 h-4" />
               </motion.span>
             </Link>
@@ -392,36 +392,36 @@ export function TheSciencePage() {
                 </span>
               </div>
               <h2 className="text-3xl md:text-4xl font-bold text-[#2D3436] mb-6">
-                Scores only go up
+                Honest scores, not flattering ones
               </h2>
               <p className="text-[#6B7280] mb-6 leading-relaxed">
-                Your child's skill scores reflect the best version of what they
-                can do — not the worst day. A single "not yet" observation
-                doesn't reduce their score. It simply means no new growth was
-                observed in that moment.
+                Your child's skill scores follow what you've actually seen
+                lately — a weighted picture of recent observations, not a single
+                snapshot. One rough day barely moves it. A real pattern does, in
+                either direction, because a plateau you can see is one you can
+                work with.
               </p>
               <p className="text-[#6B7280] mb-8 leading-relaxed">
-                Scores move upward as we see consistent evidence of growth —
-                factoring in how recently you've practised and the quality of
-                recent observations. Regular practice with strong observations
-                drives the fastest progress.
+                Recent, consistent practice counts most. Scores ease back a
+                little when a skill hasn't been practised for a while — a gentle
+                nudge to return to it, never a judgement on your child.
               </p>
 
               <div className="flex flex-col gap-4">
                 {[
                   {
                     label: "Independently",
-                    sublabel: "Full progress recorded",
+                    sublabel: "Strongest evidence of growth",
                     color: "#7CB98B",
                   },
                   {
                     label: "With support",
-                    sublabel: "Partial progress recorded",
+                    sublabel: "Real progress — skills grow with help first",
                     color: "#F5A623",
                   },
                   {
                     label: "Not yet",
-                    sublabel: "No change — not punishment",
+                    sublabel: "Normal, and part of the picture — never a verdict",
                     color: "#E8ECF4",
                   },
                 ].map((item, i) => (

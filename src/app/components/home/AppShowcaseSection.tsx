@@ -37,7 +37,7 @@ const appScreens = [
     alt: "Progress dashboard showing quality time stats, skill insights, and weekly chart",
     headline: "See honest growth over time",
     description:
-      "Growth across four inner strengths, built from what you actually saw. Plateaus included, comparisons never. Your effort is visible — and scores never go down.",
+      "Growth across five inner strengths, built from what you actually saw. Real trajectories — plateaus and dips included, comparisons never. Your effort is visible.",
   },
   {
     id: "history",

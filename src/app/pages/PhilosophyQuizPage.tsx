@@ -35,14 +35,14 @@ const archetypes: Record<string, Archetype> = {
     color: "#F5A623",
   },
   nurturer: {
-    name: "The Nurturer",
+    name: "The Humanist",
     emoji: "🌱",
     description: "You lead with warmth and emotional safety. You know that a child who feels deeply loved will take the risks needed to grow. Connection is your superpower.",
     priority: "Emotional development through secure attachment",
     color: "#7CB98B",
   },
   guide: {
-    name: "The Guide",
+    name: "The Connector",
     emoji: "🏔️",
     description: "You believe in gentle structure and purposeful challenge. You set the conditions for growth and trust your child to rise to the occasion. Resilience is your north star.",
     priority: "Character development through guided struggle",
